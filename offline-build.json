@@ -1,9 +1,9 @@
 {
-  "buildId": "6b90954c3525a9950882c497cf7b0369",
-  "manifest": "offline-manifest-6b90954c3525a9950882c497cf7b0369.json",
+  "buildId": "f1d9fee2ba7c5bd0463389cd932a7a59",
+  "manifest": "offline-manifest-f1d9fee2ba7c5bd0463389cd932a7a59.json",
   "precacheCount": 143,
-  "precacheBytes": 17298179,
-  "knownStaticAssets": 487,
+  "precacheBytes": 12668585,
+  "knownStaticAssets": 489,
   "bootRoots": [
     "index.html",
     "src/app/pages/Content.jsx",
@@ -15,5 +15,10 @@
     "src/data/minna-lessons.json",
     "src/data/game-content.json"
   ],
-  "publicCssAssets": []
+  "publicCssAssets": [
+    "assets/library-vocab-mountain-hiking-CXb3IS_d.webp",
+    "assets/this-is-my-dictionary-BldZkaWK.webp",
+    "assets/a-quiet-park-TiPQzIwq.webp",
+    "assets/skill-diary-after-school-DbNHa71H.webp"
+  ]
 }

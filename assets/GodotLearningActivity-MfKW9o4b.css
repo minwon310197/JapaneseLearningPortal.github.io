@@ -1,0 +1,264 @@
+.n4-godot-learning-launcher {
+  margin-block: 0.65rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.n4-godot-learning-launcher > button {
+  min-height: 44px;
+}
+
+.n4-practice-ticket__actions .n4-godot-learning-launcher {
+  margin: 0;
+}
+
+.n4-practice-ticket__actions .n4-godot-learning-launcher > button {
+  flex: 1;
+}
+
+.n4-godot-learning {
+  width: min(48rem, calc(100% - 1rem));
+  max-height: calc(100% - 1rem);
+  padding: 0;
+  border: 1px solid var(--n4-border, #cad3d5);
+  border-radius: 1rem;
+  color: var(--n4-text, #182a2c);
+  background: var(--n4-surface, #fff);
+}
+
+.n4-godot-learning::backdrop {
+  background: rgb(10 24 29 / 62%);
+}
+
+.n4-godot-learning[open] {
+  display: flex;
+  flex-direction: column;
+  overscroll-behavior: contain;
+}
+
+.n4-godot-learning__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0.85rem;
+}
+
+.n4-godot-learning__header h2 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.n4-godot-learning__header button,
+.n4-godot-learning__result-actions button {
+  min-height: 44px;
+}
+
+.n4-godot-learning__notice {
+  margin: 0;
+  padding: 1rem;
+}
+
+.n4-godot-learning__notice p {
+  white-space: pre-wrap;
+}
+
+.n4-godot-learning__frame {
+  display: block;
+  width: 100%;
+  height: min(37rem, calc(100dvh - 5rem));
+  min-height: 0;
+  border: 0;
+}
+
+.n4-godot-learning__audio-fallback {
+  flex: none;
+  max-height: 28dvh;
+  overflow: auto;
+}
+
+.n4-godot-learning__result {
+  padding: clamp(1rem, 5vw, 2rem);
+}
+
+.n4-godot-learning__result h3 {
+  margin: 0;
+}
+
+.n4-godot-learning__result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+@media (max-width: 640px) {
+  .n4-godot-learning {
+    position: fixed;
+    inset: 0;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right)
+      env(safe-area-inset-bottom) env(safe-area-inset-left);
+    border: 0;
+    border-radius: 0;
+  }
+
+  .n4-godot-learning__frame {
+    flex: 1;
+  }
+
+  .n4-godot-learning__result-actions {
+    display: grid;
+  }
+}
+
+
+.n4-godot-arcade,
+.n4-godot-arcade-player {
+  min-width: 0;
+  margin-block: 0 1rem;
+  border: 1px solid #395e52;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  color: #f8f4e7;
+  background: #142c28;
+}
+
+.n4-godot-arcade {
+  background-image:
+    linear-gradient(90deg, #142c28 8%, #142c28f5 27%, #142c2880 64%, #142c280f),
+    url('./library-vocab-mountain-hiking-CXb3IS_d.webp');
+  background-position: center, right center;
+  background-size: cover;
+  box-shadow: 0 12px 28px rgb(12 31 22 / 18%);
+}
+
+.n4-godot-arcade__copy {
+  display: grid;
+  justify-items: start;
+  gap: .35rem;
+  width: min(25rem, 100%);
+  padding: clamp(.85rem, 3vw, 1.6rem);
+  text-shadow: 0 1px 7px #142c28;
+}
+
+.n4-godot-arcade__lesson {
+  color: #faded0;
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.n4-godot-arcade__copy h2 {
+  margin: 0;
+  color: #fff7e4;
+  font-size: clamp(1.3rem, 5vw, 2.1rem);
+  line-height: 1.12;
+}
+
+.n4-godot-arcade__copy p {
+  margin: 0;
+  color: #fff5df;
+  font-size: .9rem;
+  line-height: 1.45;
+}
+
+.n4-godot-arcade__play {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: .9rem;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: .7rem;
+  background: #ffe2a7;
+  color: #243022;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.n4-godot-arcade__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: .5rem;
+  margin-top: .35rem;
+}
+
+.n4-godot-arcade__actions .v5-button--primary {
+  min-height: 44px;
+  border: 1px solid #e8dabd;
+  background: #172e29;
+  color: #fff5df;
+  box-shadow: none;
+}
+
+.n4-godot-arcade__actions .v5-button--primary:hover {
+  background: #28483b;
+}
+
+.n4-godot-more {
+  margin-block: 0 .8rem;
+}
+
+.n4-godot-more > summary {
+  min-height: 44px;
+  padding-block: .5rem;
+  cursor: pointer;
+}
+
+.n4-godot-arcade__play:hover {
+  background: #fff0c8;
+}
+
+.n4-godot-arcade__play:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.n4-godot-arcade-player .n4-godot-learning__header {
+  border-block-end: 1px solid #49655a;
+}
+
+.n4-godot-arcade-player {
+  scroll-margin-block-start: .35rem;
+}
+
+.n4-godot-arcade-player .n4-godot-learning__header h2,
+.n4-godot-arcade-player .n4-godot-learning__result h3 {
+  color: #fff7e4;
+}
+
+.n4-godot-arcade-player .n4-btn-ghost {
+  color: #fff7e4;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.n4-godot-arcade-player .n4-godot-learning__frame {
+  height: clamp(36rem, 79dvh, 46rem);
+}
+
+@media (max-width: 767px) {
+  .n4-godot-arcade {
+    background-image:
+      linear-gradient(90deg, #142c28 8%, #142c28e8 52%, #142c2838),
+      url('./library-vocab-mountain-hiking-CXb3IS_d.webp');
+    background-position: center, 65% center;
+  }
+
+  .n4-godot-arcade__actions {
+    width: 100%;
+  }
+
+  .n4-godot-arcade__actions > button {
+    min-width: 0;
+    padding-inline: .55rem;
+    font-size: .86rem;
+  }
+}

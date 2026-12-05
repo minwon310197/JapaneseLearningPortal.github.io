@@ -1,0 +1,156 @@
+.n4-profile-page[data-profile-entry="compact"] {
+  width: min(calc(100% - 1.5rem), 720px);
+  gap: .65rem;
+  padding-block: 1rem;
+}
+
+[data-profile-entry="compact"] .n4-profile-hero {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  justify-items: stretch;
+  gap: .75rem;
+  padding: clamp(.85rem, 4vw, 1.4rem);
+  text-align: start;
+  color: #fff5df;
+  background:
+    linear-gradient(90deg, #142c28 15%, #142c28eb 57%, #142c2880),
+    #142c28 url('./skill-diary-after-school-DbNHa71H.webp') center 42% / cover;
+  border: 1px solid #395e52;
+  border-radius: 1.25rem;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+[data-profile-entry="compact"] .n4-profile-hero__avatar {
+  width: 48px;
+  height: 48px;
+  color: #243022;
+  background: #ffe2a7;
+  border: 0;
+  box-shadow: none;
+  font-size: 1.2rem;
+}
+
+.n4-profile-account__identity {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.n4-profile-account__identity > span,
+.n4-profile-account__identity p {
+  margin: .15rem 0 0;
+  color: #f0e9d7;
+  font-size: .82rem;
+}
+
+.n4-profile-account__identity h1 {
+  margin: .1rem 0;
+  color: #fff7e4;
+  font-size: clamp(1.25rem, 4vw, 1.85rem);
+  line-height: 1.2;
+}
+
+[data-profile-entry="compact"] .n4-profile-login {
+  grid-column: 1 / -1;
+  justify-self: start;
+  min-height: 44px;
+  color: #243022;
+  background: #ffe2a7;
+  box-shadow: none;
+}
+
+.n4-profile-overview,
+.n4-profile-disclosure {
+  min-width: 0;
+  border: 1px solid var(--ui-divider, var(--n4-border));
+  border-radius: .85rem;
+  background: var(--ui-surface, var(--n4-bg-card));
+}
+
+.n4-profile-overview {
+  padding: .8rem;
+}
+
+.n4-profile-overview__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem .5rem;
+  align-items: center;
+}
+
+.n4-profile-overview h2,
+.n4-profile-disclosure__body h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.n4-profile-analysis {
+  min-height: 44px;
+  padding-inline: .55rem;
+  font-size: .875rem;
+}
+
+[data-profile-entry="compact"] .n4-profile-hero__metrics {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .4rem;
+  margin-block: .2rem .7rem;
+}
+
+[data-profile-entry="compact"] .n4-profile-metric {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: .2rem;
+  min-width: 0;
+  padding: .45rem .5rem;
+  overflow-wrap: anywhere;
+}
+
+.n4-profile-metric dt {
+  color: var(--ui-text-secondary, var(--n4-text-muted));
+  font-size: .75rem;
+  line-height: 1.2;
+}
+
+.n4-profile-metric dd {
+  margin: 0;
+  font-size: .95rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.n4-profile-disclosure > summary {
+  min-height: 44px;
+  padding: .75rem .85rem;
+  font-size: .9rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.n4-profile-disclosure__body {
+  display: grid;
+  gap: .8rem;
+  padding: 0 .85rem .85rem;
+}
+
+[data-profile-entry="compact"] .n4-profile-link-grid {
+  grid-template-columns: 1fr;
+  gap: .4rem;
+}
+
+[data-profile-entry="compact"] .n4-profile-link-grid > a {
+  min-height: 44px;
+  padding: .45rem .65rem;
+  font-size: .9rem;
+}
+
+[data-profile-entry="compact"] .n4-profile-weekly__days {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+
+[data-profile-entry="compact"] .n4-profile-weekly__day {
+  min-width: 0;
+  padding-inline: 0;
+}
