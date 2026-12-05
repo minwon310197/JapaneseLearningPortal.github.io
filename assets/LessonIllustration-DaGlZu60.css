@@ -1,0 +1,37 @@
+.n4-lesson-illustration {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 0 0 1.25rem;
+  padding: 0 0 1rem;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.n4-lesson-illustration img {
+  flex: 1 1 15rem;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+  max-height: 15rem;
+  border-radius: 0.65rem;
+  object-fit: contain;
+}
+
+.n4-lesson-illustration figcaption {
+  flex: 1 1 12rem;
+  min-width: 0;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.n4-lesson-illustration p {
+  margin: 0;
+}
+
+.n4-lesson-illustration p[lang="ja"] {
+  margin-bottom: 0.3rem;
+  font-weight: 650;
+}

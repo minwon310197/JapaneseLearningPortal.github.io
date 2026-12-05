@@ -1,16 +1,19 @@
 {
-  "buildId": "b10069f814a455e6709ca94442a79aac",
-  "manifest": "offline-manifest-b10069f814a455e6709ca94442a79aac.json",
-  "precacheCount": 35,
-  "precacheBytes": 82605470,
-  "knownStaticAssets": 269,
+  "buildId": "6b90954c3525a9950882c497cf7b0369",
+  "manifest": "offline-manifest-6b90954c3525a9950882c497cf7b0369.json",
+  "precacheCount": 143,
+  "precacheBytes": 17298179,
+  "knownStaticAssets": 487,
   "bootRoots": [
     "index.html",
-    "src/app/components/world-godot/WorldExperience.jsx",
-    "src/app/components/world-godot/WorldExperience.jsx",
-    "src/app/components/world-godot/WorldExperience.jsx",
-    "_haru-world-storage-Bz8JSmmG.js",
-    "_haru-world-storage-Bz8JSmmG.js"
+    "src/app/pages/Content.jsx",
+    "src/data/loader.js",
+    "src/data/kanji.v2.json",
+    "src/data/vocab.v2.json",
+    "src/data/grammar.v2.json",
+    "src/data/minna.json",
+    "src/data/minna-lessons.json",
+    "src/data/game-content.json"
   ],
   "publicCssAssets": []
 }

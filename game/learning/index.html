@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>N4 Learning</title>
+  <style>
+    html,body { margin:0; width:100%; height:100%; overflow:hidden; background:#090e1a; color:#eaf2ff; font:16px system-ui,sans-serif; }
+    #canvas { display:block; width:100%; height:100%; outline:none; touch-action:none; }
+    #status { position:absolute; inset:0; display:grid; place-content:center; gap:12px; padding:24px; text-align:center; pointer-events:none; }
+    #status[hidden] { display:none; }
+    #status small { color:#aab7ce; }
+  </style>
+  
+</head>
+<body>
+  <canvas id="canvas" tabindex="0" aria-label="Bài luyện tiếng Nhật tương tác"></canvas>
+  <div id="status" role="status"><span>Đang mở bài luyện…</span><small>Lần đầu có thể mất vài giây.</small></div>
+  <script src="index.js"></script>
+  <script>
+    const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":2356236,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+    config.ensureCrossOriginIsolationHeaders = false;
+    const engine = new Engine(config);
+    const status = document.getElementById('status');
+    engine.startGame({canvas:document.getElementById('canvas')}).then(() => {
+      status.hidden = true;
+    }).catch(error => {
+      status.replaceChildren(document.createTextNode('Không thể mở bài luyện. Hãy quay lại và thử lại.'));
+      window.parent.postMessage({type:'n4-learning:error',message:'Godot initialization failed'}, window.location.origin);
+      console.error('Learning engine initialization failed', error);
+    });
+  </script>
+</body>
+</html>
+

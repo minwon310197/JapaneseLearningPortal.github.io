@@ -1,13 +1,13 @@
 {
-  "_AIGameHelper-465CloKx.js": {
-    "file": "assets/AIGameHelper-465CloKx.js",
+  "_AIGameHelper-m985lcEs.js": {
+    "file": "assets/AIGameHelper-m985lcEs.js",
     "name": "AIGameHelper",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "index.html",
-      "_index-DREXiM2t.js"
+      "_index-CKRLph-U.js"
     ]
   },
   "_CelebrationOverlay-Bp4zKmPo.js": {
@@ -32,42 +32,60 @@
       "_vendor-react-DMamQVB4.js"
     ]
   },
-  "_FillBlankMode-DF4kRUUS.js": {
-    "file": "assets/FillBlankMode-DF4kRUUS.js",
+  "_FillBlankMode-DBxH6XbX.js": {
+    "file": "assets/FillBlankMode-DBxH6XbX.js",
     "name": "FillBlankMode",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_useScoreEngine-DxNWmRgg.js",
+      "_useScoreEngine-BxvjdOnA.js",
       "index.html",
-      "_AIGameHelper-465CloKx.js",
-      "_QuizMode-Dm8U7Q5i.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_QuizFeedback-CM2LtCfl.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_ScaffoldingLayer-DL7CNmew.js"
+      "_AIGameHelper-m985lcEs.js",
+      "_QuizMode-CRXk5EzR.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_ScaffoldingLayer-Cy3XOtVg.js"
     ]
   },
-  "_FlashcardMode-Dnt-Zluw.js": {
-    "file": "assets/FlashcardMode-Dnt-Zluw.js",
+  "_FlashcardMode-DI6gik2_.js": {
+    "file": "assets/FlashcardMode-DI6gik2_.js",
     "name": "FlashcardMode",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_useScoreEngine-DxNWmRgg.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_useScoreEngine-BxvjdOnA.js",
       "index.html",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js"
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_QualityContext-B1d1SRnC.js"
     ]
   },
-  "_GameplayEffects-D092olco.js": {
-    "file": "assets/GameplayEffects-D092olco.js",
+  "_GameplayEffects-CuBmkUMo.js": {
+    "file": "assets/GameplayEffects-CuBmkUMo.js",
     "name": "GameplayEffects",
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html"
     ]
+  },
+  "_GodotLearningActivity-C9zY3PMS.js": {
+    "file": "assets/GodotLearningActivity-C9zY3PMS.js",
+    "name": "GodotLearningActivity",
+    "imports": [
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-react-DMamQVB4.js",
+      "index.html"
+    ],
+    "dynamicImports": [
+      "src/app/services/godot-learning-questions.js"
+    ],
+    "css": [
+      "assets/GodotLearningActivity-Q47PI8OZ.css"
+    ]
+  },
+  "_GodotLearningActivity-Q47PI8OZ.css": {
+    "file": "assets/GodotLearningActivity-Q47PI8OZ.css",
+    "src": "_GodotLearningActivity-Q47PI8OZ.css"
   },
   "_HitPause-BEzg5i-7.js": {
     "file": "assets/HitPause-BEzg5i-7.js",
@@ -76,61 +94,75 @@
       "_vendor-react-DMamQVB4.js"
     ]
   },
-  "_IOSGroupedList-BHK-O6Db.js": {
-    "file": "assets/IOSGroupedList-BHK-O6Db.js",
+  "_IOSGroupedList-BoQvmsas.js": {
+    "file": "assets/IOSGroupedList-BoQvmsas.js",
     "name": "IOSGroupedList",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js"
     ]
   },
-  "_KanjiBattleMode-BdLbMB8I.js": {
-    "file": "assets/KanjiBattleMode-BdLbMB8I.js",
+  "_KanjiBattleMode-DJI3ZIqC.js": {
+    "file": "assets/KanjiBattleMode-DJI3ZIqC.js",
     "name": "KanjiBattleMode",
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_ajl-rewards-7kihHp0g.js",
-      "_ScaffoldingLayer-DL7CNmew.js",
-      "_QuizFeedback-CM2LtCfl.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_useScoreEngine-DxNWmRgg.js",
+      "_ajl-rewards-CzuMjCfG.js",
+      "_ScaffoldingLayer-Cy3XOtVg.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_useScoreEngine-BxvjdOnA.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js"
     ]
   },
-  "_MatchMode-Dg8wfpQN.js": {
-    "file": "assets/MatchMode-Dg8wfpQN.js",
+  "_LessonIllustration-CNVI4p03.js": {
+    "file": "assets/LessonIllustration-CNVI4p03.js",
+    "name": "LessonIllustration",
+    "imports": [
+      "_vendor-react-DMamQVB4.js"
+    ],
+    "css": [
+      "assets/LessonIllustration-DaGlZu60.css"
+    ]
+  },
+  "_LessonIllustration-DaGlZu60.css": {
+    "file": "assets/LessonIllustration-DaGlZu60.css",
+    "src": "_LessonIllustration-DaGlZu60.css"
+  },
+  "_MatchMode-BOOTYEt-.js": {
+    "file": "assets/MatchMode-BOOTYEt-.js",
     "name": "MatchMode",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_useScoreEngine-DxNWmRgg.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_useScoreEngine-BxvjdOnA.js",
       "index.html",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_ScaffoldingLayer-DL7CNmew.js"
-    ]
-  },
-  "_ModeResultsScreen-Bo-u20lA.js": {
-    "file": "assets/ModeResultsScreen-Bo-u20lA.js",
-    "name": "ModeResultsScreen",
-    "imports": [
-      "_vendor-react-DMamQVB4.js",
-      "_index-DREXiM2t.js",
-      "index.html",
-      "_useDialogFocus-DDCOraXF.js",
-      "_AIGameHelper-465CloKx.js"
-    ],
-    "css": [
-      "assets/ModeResultsScreen-BvhueovD.css"
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_ScaffoldingLayer-Cy3XOtVg.js"
     ]
   },
   "_ModeResultsScreen-BvhueovD.css": {
     "file": "assets/ModeResultsScreen-BvhueovD.css",
     "src": "_ModeResultsScreen-BvhueovD.css"
   },
-  "_ModelViewer-C6Zs5y0x.js": {
-    "file": "assets/ModelViewer-C6Zs5y0x.js",
+  "_ModeResultsScreen-C81bX9sI.js": {
+    "file": "assets/ModeResultsScreen-C81bX9sI.js",
+    "name": "ModeResultsScreen",
+    "imports": [
+      "_vendor-react-DMamQVB4.js",
+      "_index-CKRLph-U.js",
+      "index.html",
+      "_useDialogFocus-DDCOraXF.js",
+      "_AIGameHelper-m985lcEs.js"
+    ],
+    "css": [
+      "assets/ModeResultsScreen-BvhueovD.css"
+    ]
+  },
+  "_ModelViewer-veKJAfcP.js": {
+    "file": "assets/ModelViewer-veKJAfcP.js",
     "name": "ModelViewer",
     "imports": [
       "_vendor-runtime-BbOs9S9B.js",
@@ -141,48 +173,48 @@
       "src/app/world3d/components/ModelViewerRenderer.jsx"
     ]
   },
-  "_PhaseRibbon-BcqktmD8.js": {
-    "file": "assets/PhaseRibbon-BcqktmD8.js",
+  "_PhaseRibbon-CByERMYi.js": {
+    "file": "assets/PhaseRibbon-CByERMYi.js",
     "name": "PhaseRibbon",
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_TrainerTopBar-CAvV_6Pe.js"
+      "_TrainerTopBar-DMCUXGBV.js"
     ]
   },
-  "_QualityContext-onI2IHQC.js": {
-    "file": "assets/QualityContext-onI2IHQC.js",
+  "_QualityContext-B1d1SRnC.js": {
+    "file": "assets/QualityContext-B1d1SRnC.js",
     "name": "QualityContext",
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html"
     ]
   },
-  "_QuizFeedback-CM2LtCfl.js": {
-    "file": "assets/QuizFeedback-CM2LtCfl.js",
+  "_QuizFeedback-C2r8f1eS.js": {
+    "file": "assets/QuizFeedback-C2r8f1eS.js",
     "name": "QuizFeedback",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_AIGameHelper-465CloKx.js",
+      "_AIGameHelper-m985lcEs.js",
       "index.html",
-      "_ModeResultsScreen-Bo-u20lA.js"
+      "_ModeResultsScreen-C81bX9sI.js"
     ]
   },
-  "_QuizMode-Dm8U7Q5i.js": {
-    "file": "assets/QuizMode-Dm8U7Q5i.js",
+  "_QuizMode-CRXk5EzR.js": {
+    "file": "assets/QuizMode-CRXk5EzR.js",
     "name": "QuizMode",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_PhaseRibbon-BcqktmD8.js",
+      "_PhaseRibbon-CByERMYi.js",
       "index.html",
-      "_index-DREXiM2t.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_AIGameHelper-465CloKx.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
-      "_QuizFeedback-CM2LtCfl.js"
+      "_adapter-L3YvGQg1.js",
+      "_index-CKRLph-U.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_QuizFeedback-C2r8f1eS.js"
     ]
   },
   "_RarityAura-BCgqmSY0.js": {
@@ -193,12 +225,12 @@
       "_rarity-tokens-i3-fv4xK.js"
     ]
   },
-  "_ScaffoldingLayer-DL7CNmew.js": {
-    "file": "assets/ScaffoldingLayer-DL7CNmew.js",
+  "_ScaffoldingLayer-Cy3XOtVg.js": {
+    "file": "assets/ScaffoldingLayer-Cy3XOtVg.js",
     "name": "ScaffoldingLayer",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
+      "_ModeResultsScreen-C81bX9sI.js",
       "index.html"
     ]
   },
@@ -206,8 +238,8 @@
     "file": "assets/SentenceBuildMode-BckzqNHP.css",
     "src": "_SentenceBuildMode-BckzqNHP.css"
   },
-  "_SentenceBuildMode-DJ0W8D2M.js": {
-    "file": "assets/SentenceBuildMode-DJ0W8D2M.js",
+  "_SentenceBuildMode-BnmTNP0U.js": {
+    "file": "assets/SentenceBuildMode-BnmTNP0U.js",
     "name": "SentenceBuildMode",
     "imports": [
       "_vendor-react-DMamQVB4.js",
@@ -224,8 +256,8 @@
       "_vendor-react-DMamQVB4.js"
     ]
   },
-  "_SubgameCanvas-CC4Wsfu1.js": {
-    "file": "assets/SubgameCanvas-CC4Wsfu1.js",
+  "_SubgameCanvas-BsOc1W5e.js": {
+    "file": "assets/SubgameCanvas-BsOc1W5e.js",
     "name": "SubgameCanvas",
     "imports": [
       "_vendor-runtime-BbOs9S9B.js",
@@ -243,16 +275,16 @@
       "_vendor-react-DMamQVB4.js"
     ]
   },
-  "_ToolsPanel-DVKf06Y4.js": {
-    "file": "assets/ToolsPanel-DVKf06Y4.js",
+  "_ToolsPanel-BylBgm7V.js": {
+    "file": "assets/ToolsPanel-BylBgm7V.js",
     "name": "ToolsPanel",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
+      "_IOSGroupedList-BoQvmsas.js",
       "index.html",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js"
+      "_vendor-router-D8ruK48X.js"
     ],
     "dynamicImports": [
       "src/features/study-tools.js",
@@ -281,46 +313,45 @@
       "src/features/game-hints.js"
     ]
   },
-  "_TrainerTopBar-CAvV_6Pe.js": {
-    "file": "assets/TrainerTopBar-CAvV_6Pe.js",
+  "_TrainerTopBar-DMCUXGBV.js": {
+    "file": "assets/TrainerTopBar-DMCUXGBV.js",
     "name": "TrainerTopBar",
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "_useDialogFocus-DDCOraXF.js",
       "index.html",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
+      "_study-results-Dja2VJiG.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js"
+      "_QualityContext-B1d1SRnC.js"
     ]
   },
-  "_TrueFalseMode-CiGK2AZ1.js": {
-    "file": "assets/TrueFalseMode-CiGK2AZ1.js",
+  "_TrueFalseMode-2paQP2e3.js": {
+    "file": "assets/TrueFalseMode-2paQP2e3.js",
     "name": "TrueFalseMode",
     "imports": [
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-react-DMamQVB4.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_PhaseRibbon-BcqktmD8.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_PhaseRibbon-CByERMYi.js",
       "index.html",
-      "_AIGameHelper-465CloKx.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_ScaffoldingLayer-DL7CNmew.js",
-      "_QuizMode-Dm8U7Q5i.js"
+      "_AIGameHelper-m985lcEs.js",
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_ScaffoldingLayer-Cy3XOtVg.js",
+      "_QuizMode-CRXk5EzR.js"
     ],
     "dynamicImports": [
       "src/app/components/interactions/SwipeGesture.jsx"
     ]
   },
-  "_VisibilityPauseBinder-OX2mp4L5.js": {
-    "file": "assets/VisibilityPauseBinder-OX2mp4L5.js",
+  "_VisibilityPauseBinder-evK5BXOG.js": {
+    "file": "assets/VisibilityPauseBinder-evK5BXOG.js",
     "name": "VisibilityPauseBinder",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_feature-3d-BsCVfJIV.js"
+      "_feature-3d-DXpjyCOM.js"
     ]
   },
   "_WorldSurfaceContext-4twqImdW.js": {
@@ -330,12 +361,20 @@
       "_vendor-react-DMamQVB4.js"
     ]
   },
+  "_adapter-L3YvGQg1.js": {
+    "file": "assets/adapter-L3YvGQg1.js",
+    "name": "adapter",
+    "imports": [
+      "index.html",
+      "_keys-G9tknHef.js"
+    ]
+  },
   "_ai-cache-BWre2oCi.js": {
     "file": "assets/ai-cache-BWre2oCi.js",
     "name": "ai-cache"
   },
-  "_ajl-rewards-7kihHp0g.js": {
-    "file": "assets/ajl-rewards-7kihHp0g.js",
+  "_ajl-rewards-CzuMjCfG.js": {
+    "file": "assets/ajl-rewards-CzuMjCfG.js",
     "name": "ajl-rewards",
     "imports": [
       "index.html"
@@ -345,26 +384,34 @@
     "file": "assets/api-BAg1LJRR.js",
     "name": "api"
   },
-  "_challenges-D_uUxwgx.js": {
-    "file": "assets/challenges-D_uUxwgx.js",
+  "_challenges-CVNfbR8C.js": {
+    "file": "assets/challenges-CVNfbR8C.js",
     "name": "challenges",
     "imports": [
       "index.html"
     ]
   },
-  "_client-fWjULwdk.js": {
-    "file": "assets/client-fWjULwdk.js",
+  "_client-BCcoL5SF.js": {
+    "file": "assets/client-BCcoL5SF.js",
     "name": "client",
     "imports": [
       "_api-BAg1LJRR.js",
       "index.html"
     ]
   },
-  "_cosmetic-registry-MYVlsipI.js": {
-    "file": "assets/cosmetic-registry-MYVlsipI.js",
+  "_cosmetic-registry-xUj-XJhG.js": {
+    "file": "assets/cosmetic-registry-xUj-XJhG.js",
     "name": "cosmetic-registry",
     "imports": [
       "index.html"
+    ]
+  },
+  "_daily-practice-selection-DrpLp_sx.js": {
+    "file": "assets/daily-practice-selection-DrpLp_sx.js",
+    "name": "daily-practice-selection",
+    "imports": [
+      "index.html",
+      "_keys-G9tknHef.js"
     ]
   },
   "_economy-DVMjYxeq.css": {
@@ -375,57 +422,191 @@
     "file": "assets/empty-Bvm-mx50.js",
     "name": "empty"
   },
-  "_feature-3d-BsCVfJIV.js": {
-    "file": "assets/feature-3d-BsCVfJIV.js",
+  "_feature-3d-DXpjyCOM.js": {
+    "file": "assets/feature-3d-DXpjyCOM.js",
     "name": "feature-3d",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_vendor-three-DYjRxPnd.js"
+      "_vendor-three-DqkPfKji.js"
     ]
   },
-  "_game-feedback-BZyNsKsq.js": {
-    "file": "assets/game-feedback-BZyNsKsq.js",
+  "_game-feedback-ByhtUGc2.js": {
+    "file": "assets/game-feedback-ByhtUGc2.js",
     "name": "game-feedback",
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html"
     ]
   },
-  "_haru-world-activity-catalog-5ZfG2j7n.js": {
-    "file": "assets/haru-world-activity-catalog-5ZfG2j7n.js",
-    "name": "haru-world-activity-catalog"
-  },
-  "_haru-world-admin-tabs-CMe6y1wi.js": {
-    "file": "assets/haru-world-admin-tabs-CMe6y1wi.js",
-    "name": "haru-world-admin-tabs"
-  },
-  "_haru-world-storage-Bz8JSmmG.js": {
-    "file": "assets/haru-world-storage-Bz8JSmmG.js",
-    "name": "haru-world-storage",
-    "imports": [
-      "index.html"
-    ]
-  },
-  "_index-DREXiM2t.js": {
-    "file": "assets/index-DREXiM2t.js",
+  "_index-CKRLph-U.js": {
+    "file": "assets/index-CKRLph-U.js",
     "name": "index",
     "imports": [
+      "_keys-G9tknHef.js",
       "index.html"
     ]
   },
-  "_legacy-tool-assessment-BVcKwGKj.js": {
-    "file": "assets/legacy-tool-assessment-BVcKwGKj.js",
+  "_keys-G9tknHef.js": {
+    "file": "assets/keys-G9tknHef.js",
+    "name": "keys"
+  },
+  "_legacy-tool-assessment-Ch6-WUEb.js": {
+    "file": "assets/legacy-tool-assessment-Ch6-WUEb.js",
     "name": "legacy-tool-assessment",
     "imports": [
-      "_index-DREXiM2t.js"
+      "_index-CKRLph-U.js"
     ]
   },
-  "_lesson-filter-CyRaViLc.js": {
-    "file": "assets/lesson-filter-CyRaViLc.js",
+  "_lesson-filter-BJHpZyjp.js": {
+    "file": "assets/lesson-filter-BJHpZyjp.js",
     "name": "lesson-filter",
     "imports": [
       "index.html"
     ]
+  },
+  "_n4-reference-illustrations-CMcpjO8O.js": {
+    "file": "assets/n4-reference-illustrations-CMcpjO8O.js",
+    "name": "n4-reference-illustrations",
+    "assets": [
+      "assets/skill-a-letter-to-host-family-By-7TrrR.webp",
+      "assets/skill-apartment-policy-change-OjM32uuv.webp",
+      "assets/skill-apartment-resident-guidance-DxroLtQp.webp",
+      "assets/skill-birthday-invitation-email-CZZKBneu.webp",
+      "assets/skill-business-email-with-report-B6VEDOCD.webp",
+      "assets/skill-cherry-blossom-picnic-chat-XABGawdU.webp",
+      "assets/skill-company-job-interview-CyjVapv6.webp",
+      "assets/skill-diary-after-school-4vbIrfYz.webp",
+      "assets/skill-email-to-a-teacher-BUmlwJlH.webp",
+      "assets/skill-friends-plan-an-anime-movie-CAET9LDH.webp",
+      "assets/skill-group-chat-movie-plan-Ck8CWuZN.webp",
+      "assets/skill-japanese-class-notice-B05zx6-w.webp",
+      "assets/skill-kyoto-trip-itinerary-DGUISyHX.webp",
+      "assets/skill-landscape-photo-hobby-BtA-A9ix.webp",
+      "assets/skill-language-exam-notice-DezXM1jD.webp",
+      "assets/skill-library-hours-notice--SAI3y60.webp",
+      "assets/skill-moving-into-a-bright-room-23JaKwWZ.webp",
+      "assets/skill-new-apartment-email-BdR7yzGi.webp",
+      "assets/skill-new-white-kitten-Cg05mb62.webp",
+      "assets/skill-office-parking-announcement-MDw8VfN9.webp",
+      "assets/skill-robot-serving-restaurant-RG5-iRAM.webp",
+      "assets/skill-school-day-breakfast-Cv4tFdqe.webp",
+      "assets/skill-station-during-cherry-festival-BVbePKXa.webp",
+      "assets/skill-supermarket-sale-notice-BjJ0ntXw.webp",
+      "assets/skill-three-lunch-sets-Dq247MQx.webp",
+      "assets/skill-weekend-picnic-language-practice-BMm42pDX.webp",
+      "assets/skill-conversation-asking-way-to-station-ClZLGrhK.webp",
+      "assets/skill-conversation-at-clinic-COoraV3w.webp",
+      "assets/skill-conversation-at-ramen-shop-D0Xsk-eR.webp",
+      "assets/skill-conversation-finding-platform-DCn9D2Ye.webp",
+      "assets/skill-conversation-hotel-check-in-CG_XgKyn.webp",
+      "assets/skill-conversation-making-appointment-by-phone-dW4olZSe.webp",
+      "assets/skill-conversation-shopping-for-shirt-Boeyhw1s.webp",
+      "assets/skill-conversation-ticket-machine-at-station-3abx2taH.webp",
+      "assets/reference-ln4-01-RHNn-Snh.webp",
+      "assets/reference-ln4-02-DS8GMvsn.webp",
+      "assets/reference-ln4-03-eZ0Si6eY.webp",
+      "assets/reference-ln4-04-NT5xIV6K.webp",
+      "assets/reference-ln4-05-CGSb4Ene.webp",
+      "assets/reference-ln4-06-BSJP3Rns.webp",
+      "assets/reference-ln4-07-DjNuUJ3F.webp",
+      "assets/reference-ln4-08-CzvsNVXn.webp",
+      "assets/reference-ln4-09-Cu83J-nq.webp",
+      "assets/reference-ln4-10-u33aP2ap.webp",
+      "assets/reference-ln4-11-BFeY0Z6w.webp",
+      "assets/reference-ln4-12-C2SBLQZc.webp",
+      "assets/reference-ln4-13-BVM_2vNZ.webp",
+      "assets/reference-ln4-14-CkWjbpbO.webp",
+      "assets/reference-ln4-15-CzVF9gFl.webp",
+      "assets/reference-ln4-16-OZJfmUjx.webp",
+      "assets/reference-ln4-17-CR7wLOYq.webp",
+      "assets/reference-ln4-18-DCwHzIfT.webp",
+      "assets/reference-ln4-19-g4e3AXV-.webp",
+      "assets/reference-ln4-20-CQUEVG0B.webp",
+      "assets/reference-ln4-21-DoFIkL61.webp",
+      "assets/reference-ln4-22-DGDUeve3.webp",
+      "assets/reference-ln4-23-CBmyqls6.webp",
+      "assets/reference-ln4-24-gar4Zqy1.webp",
+      "assets/reference-ln4-25-CPQDYZZN.webp",
+      "assets/reference-ln4-26-ClzRZV38.webp",
+      "assets/reference-ln4-27-D7cr8Lsm.webp",
+      "assets/reference-ln4-28-Ct7yMN_p.webp",
+      "assets/reference-ln4-29-BksBF7A1.webp",
+      "assets/reference-ln4-30-B9_nICsJ.webp",
+      "assets/reference-ln4-31-CnBvHnbG.webp",
+      "assets/reference-ln4-32-7O1PofX-.webp",
+      "assets/reference-ln4-33-DIQeSlsK.webp",
+      "assets/reference-ln4-34-BLY99CGf.webp",
+      "assets/reference-ln4-35-DStIQkB1.webp",
+      "assets/reference-ln4-36-BuU1Slox.webp",
+      "assets/reference-ln4-37-BCDik5bN.webp",
+      "assets/reference-ln4-38-CyXpQl_N.webp",
+      "assets/reference-ln4-39-Bn9GiaVd.webp",
+      "assets/reference-ln4-40-g1ZZZuZL.webp",
+      "assets/reference-ln4-41-CdxiAGLt.webp",
+      "assets/reference-ln4-42-B6Fc-f3v.webp",
+      "assets/reference-ln4-43-Caz2kOpY.webp",
+      "assets/reference-ln4-44-B9U4gPnz.webp",
+      "assets/reference-ln4-45-DE95s82y.webp",
+      "assets/reference-ln4-46-QlZLSZYM.webp",
+      "assets/reference-ln4-47-vbaoQpo0.webp",
+      "assets/reference-ln4-48-DD6fkh3T.webp",
+      "assets/reference-ln4-49-DmZCsv3K.webp",
+      "assets/reference-ln4-50-BURNN0vh.webp",
+      "assets/reference-ln4-51-DN5YjqTJ.webp",
+      "assets/reference-ln4-52-VXW2Zghi.webp",
+      "assets/reference-ln4-53-qSYwWnlC.webp",
+      "assets/reference-ln4-54-CnqB13GD.webp",
+      "assets/reference-ln4-55-CWJS8cg8.webp",
+      "assets/reference-ln4-56-CR2k-dW1.webp",
+      "assets/reference-ln4-57-vl2rbtva.webp",
+      "assets/reference-ln4-58-CKXPfqym.webp",
+      "assets/reference-ln4-59-B_4FbHk8.webp",
+      "assets/reference-ln4-60-ChlZP4gL.webp",
+      "assets/reference-rn4-01-PYZfK93F.webp",
+      "assets/reference-rn4-02-Csbliwkh.webp",
+      "assets/reference-rn4-03-DxeQXQyy.webp",
+      "assets/reference-rn4-04-Ci3J5l1O.webp",
+      "assets/reference-rn4-05-DSwQrgCF.webp",
+      "assets/reference-rn4-06-LvRoc_XF.webp",
+      "assets/reference-rn4-07-DBjf6uLc.webp",
+      "assets/reference-rn4-08-4OsYkRrj.webp",
+      "assets/reference-rn4-09-BVNtuPge.webp",
+      "assets/reference-rn4-10-BSzIbHsH.webp",
+      "assets/reference-rn4-11-DkrfuaIE.webp",
+      "assets/reference-rn4-12-DLz5IFm8.webp",
+      "assets/reference-rn4-13-L6bD23j6.webp",
+      "assets/reference-rn4-14-vCJiV3Ip.webp",
+      "assets/reference-rn4-15-DFI-aohd.webp",
+      "assets/reference-rn4-16-DAOZNkyj.webp",
+      "assets/reference-rn4-17-D4bP2mjC.webp",
+      "assets/reference-rn4-18-CSl9a5s0.webp",
+      "assets/reference-rn4-19-DvF5arxB.webp",
+      "assets/reference-rn4-20-Bs94OPxi.webp",
+      "assets/reference-rn4-21-CoaLU67C.webp",
+      "assets/reference-rn4-22-0_752YbR.webp",
+      "assets/reference-rn4-23-Do5NM_CK.webp",
+      "assets/reference-rn4-24-DOXInWJU.webp",
+      "assets/reference-rn4-25-DCWcWLTa.webp",
+      "assets/reference-rn4-26-D7D1rg8-.webp",
+      "assets/reference-rn4-27-DP6h01CM.webp",
+      "assets/reference-rn4-28-C2ykvKcG.webp",
+      "assets/reference-rn4-29-CKBjwLKv.webp",
+      "assets/reference-rn4-30-DF9nzTMX.webp",
+      "assets/reference-rn4-31-DCl0TuVu.webp",
+      "assets/reference-rn4-32-Cg0-koId.webp",
+      "assets/reference-rn4-33-B2oZ1VdE.webp",
+      "assets/reference-rn4-34-Dfset-95.webp",
+      "assets/reference-rn4-35-CugOz_wB.webp",
+      "assets/reference-rn4-36-CZtm_Ab-.webp",
+      "assets/reference-rn4-37-LH7NJStj.webp",
+      "assets/reference-rn4-38-CWzu_nTH.webp",
+      "assets/reference-rn4-39-C-5I8t2L.webp",
+      "assets/reference-rn4-40-CgOXv3QA.webp"
+    ]
+  },
+  "_passages-n4-C4gYh1pi.js": {
+    "file": "assets/passages-n4-C4gYh1pi.js",
+    "name": "passages-n4"
   },
   "_quest-chains-CiwzmCpJ.js": {
     "file": "assets/quest-chains-CiwzmCpJ.js",
@@ -435,32 +616,12 @@
     "file": "assets/rarity-tokens-i3-fv4xK.js",
     "name": "rarity-tokens"
   },
-  "_registry-_uT3Sksb.js": {
-    "file": "assets/registry-_uT3Sksb.js",
-    "name": "registry",
-    "imports": [
-      "_vendor-runtime-BbOs9S9B.js"
-    ],
-    "dynamicImports": [
-      "src/app/pages/trainers/DailyPractice.jsx",
-      "src/app/pages/trainers/VocabDojo.jsx",
-      "src/app/pages/trainers/KanjiAcademy.jsx",
-      "src/app/pages/trainers/GrammarArena.jsx",
-      "src/app/pages/trainers/ParticleDojo/index.jsx",
-      "src/app/pages/trainers/ConjugationDojo.jsx",
-      "src/app/pages/trainers/ListeningLab.jsx",
-      "src/app/pages/trainers/ReadingRoom.jsx",
-      "src/app/pages/trainers/JLPTMock.jsx",
-      "src/app/pages/trainers/MinnaLessons.jsx",
-      "src/app/pages/trainers/PuzzleWorld.jsx",
-      "src/app/pages/trainers/MindTricks.jsx",
-      "src/app/pages/trainers/StoryMode.jsx",
-      "src/app/pages/trainers/AdventureArena.jsx",
-      "src/app/pages/trainers/BossBattle/index.jsx"
-    ]
+  "_scripts-n4-CT-HHwBu.js": {
+    "file": "assets/scripts-n4-CT-HHwBu.js",
+    "name": "scripts-n4"
   },
-  "_sfx-catalog-DddWdT0M.js": {
-    "file": "assets/sfx-catalog-DddWdT0M.js",
+  "_sfx-catalog-CfQt-gf9.js": {
+    "file": "assets/sfx-catalog-CfQt-gf9.js",
     "name": "sfx-catalog",
     "imports": [
       "index.html"
@@ -470,18 +631,18 @@
     "file": "assets/study-os-CuE3FXdC.css",
     "src": "_study-os-CuE3FXdC.css"
   },
-  "_study-results-B4gud3j9.js": {
-    "file": "assets/study-results-B4gud3j9.js",
+  "_study-results-Dja2VJiG.js": {
+    "file": "assets/study-results-Dja2VJiG.js",
     "name": "study-results",
     "imports": [
-      "_index-DREXiM2t.js"
+      "_index-CKRLph-U.js"
     ]
   },
-  "_toast-DEahGrhn.js": {
-    "file": "assets/toast-DEahGrhn.js",
+  "_toast-B9ZTX-11.js": {
+    "file": "assets/toast-B9ZTX-11.js",
     "name": "toast",
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js"
+      "_ToolsPanel-BylBgm7V.js"
     ],
     "css": [
       "assets/toast-GCW1Wd_t.css"
@@ -491,19 +652,19 @@
     "file": "assets/toast-GCW1Wd_t.css",
     "src": "_toast-GCW1Wd_t.css"
   },
-  "_useAIKey-us_vhYUQ.js": {
-    "file": "assets/useAIKey-us_vhYUQ.js",
+  "_useAIKey-C2UvicNg.js": {
+    "file": "assets/useAIKey-C2UvicNg.js",
     "name": "useAIKey",
     "imports": [
       "index.html"
     ]
   },
-  "_useDataHelper-Cp25MioW.js": {
-    "file": "assets/useDataHelper-Cp25MioW.js",
+  "_useDataHelper-BzBL4xFf.js": {
+    "file": "assets/useDataHelper-BzBL4xFf.js",
     "name": "useDataHelper",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_lesson-filter-CyRaViLc.js",
+      "_lesson-filter-BJHpZyjp.js",
       "index.html"
     ]
   },
@@ -514,44 +675,44 @@
       "_vendor-react-DMamQVB4.js"
     ]
   },
-  "_useEnsureLegacyDataLoaded-Dkt39hfj.js": {
-    "file": "assets/useEnsureLegacyDataLoaded-Dkt39hfj.js",
+  "_useEnsureLegacyDataLoaded-9QrA_p_S.js": {
+    "file": "assets/useEnsureLegacyDataLoaded-9QrA_p_S.js",
     "name": "useEnsureLegacyDataLoaded",
     "imports": [
       "_vendor-react-DMamQVB4.js"
     ]
   },
-  "_useGameEngine-Bh2e78w0.js": {
-    "file": "assets/useGameEngine-Bh2e78w0.js",
+  "_useGameEngine-BIQlU5HX.js": {
+    "file": "assets/useGameEngine-BIQlU5HX.js",
     "name": "useGameEngine",
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_QualityContext-onI2IHQC.js"
+      "_QualityContext-B1d1SRnC.js"
     ]
   },
-  "_useGrammarQuiz-Ctfk5Xcj.js": {
-    "file": "assets/useGrammarQuiz-Ctfk5Xcj.js",
+  "_useGrammarQuiz-D7s3kqVV.js": {
+    "file": "assets/useGrammarQuiz-D7s3kqVV.js",
     "name": "useGrammarQuiz",
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html"
     ]
   },
-  "_useScoreEngine-DxNWmRgg.js": {
-    "file": "assets/useScoreEngine-DxNWmRgg.js",
+  "_useScoreEngine-BxvjdOnA.js": {
+    "file": "assets/useScoreEngine-BxvjdOnA.js",
     "name": "useScoreEngine",
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html"
     ]
   },
-  "_useStudySession-D27mCsZ6.js": {
-    "file": "assets/useStudySession-D27mCsZ6.js",
+  "_useStudySession-BGfhg_BR.js": {
+    "file": "assets/useStudySession-BGfhg_BR.js",
     "name": "useStudySession",
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_index-DREXiM2t.js"
+      "_index-CKRLph-U.js"
     ]
   },
   "_useTodayKey-DgwtiiG2.js": {
@@ -561,8 +722,8 @@
       "_vendor-react-DMamQVB4.js"
     ]
   },
-  "_vendor-icons-MeSkysD6.js": {
-    "file": "assets/vendor-icons-MeSkysD6.js",
+  "_vendor-icons-DMD1brv6.js": {
+    "file": "assets/vendor-icons-DMD1brv6.js",
     "name": "vendor-icons",
     "imports": [
       "_vendor-react-DMamQVB4.js"
@@ -579,8 +740,8 @@
     "file": "assets/vendor-react-DMamQVB4.js",
     "name": "vendor-react"
   },
-  "_vendor-router-udyIeVgQ.js": {
-    "file": "assets/vendor-router-udyIeVgQ.js",
+  "_vendor-router-D8ruK48X.js": {
+    "file": "assets/vendor-router-D8ruK48X.js",
     "name": "vendor-router",
     "imports": [
       "_vendor-react-DMamQVB4.js"
@@ -594,43 +755,57 @@
     "file": "assets/vendor-supabase-DTEAj5J1.js",
     "name": "vendor-supabase"
   },
-  "_vendor-three-DYjRxPnd.js": {
-    "file": "assets/vendor-three-DYjRxPnd.js",
+  "_vendor-three-DqkPfKji.js": {
+    "file": "assets/vendor-three-DqkPfKji.js",
     "name": "vendor-three",
     "isDynamicEntry": true
   },
-  "_vendor-three-webgpu-BdYvwAyu.js": {
-    "file": "assets/vendor-three-webgpu-BdYvwAyu.js",
+  "_vendor-three-webgpu-BRkbFnNI.js": {
+    "file": "assets/vendor-three-webgpu-BRkbFnNI.js",
     "name": "vendor-three-webgpu",
     "isDynamicEntry": true,
     "imports": [
-      "_vendor-three-DYjRxPnd.js"
+      "_vendor-three-DqkPfKji.js"
     ]
   },
   "index.html": {
-    "file": "assets/index-BgvNAguN.js",
+    "file": "assets/index-D8aT1YBU.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "dynamicImports": [
       "src/data/loader.js",
-      "src/app/components/world-godot/WorldExperience.jsx",
+      "src/app/pages/Content.jsx",
       "src/app/pages/Content.jsx",
       "src/app/pages/PracticeHub.jsx",
-      "src/app/components/world-godot/WorldExperience.jsx",
       "src/app/pages/ProfilePage.jsx",
       "src/app/pages/Settings.jsx",
+      "src/app/pages/trainers/DailyPractice.jsx",
+      "src/app/pages/trainers/VocabDojo.jsx",
+      "src/app/pages/trainers/KanjiAcademy.jsx",
+      "src/app/pages/trainers/GrammarArena.jsx",
+      "src/app/pages/trainers/ParticleDojo/index.jsx",
+      "src/app/pages/trainers/ConjugationDojo.jsx",
+      "src/app/pages/trainers/ListeningLab.jsx",
+      "src/app/pages/trainers/ReadingRoom.jsx",
+      "src/app/pages/trainers/JLPTMock.jsx",
+      "src/app/pages/trainers/MinnaLessons.jsx",
+      "src/app/pages/trainers/PuzzleWorld.jsx",
+      "src/app/pages/trainers/MindTricks.jsx",
+      "src/app/pages/trainers/StoryMode.jsx",
+      "src/app/pages/trainers/AdventureArena.jsx",
+      "src/app/pages/trainers/BossBattle/index.jsx",
       "src/app/pages/QuestChainPage.jsx",
       "src/app/pages/TrainerPage.jsx",
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "src/app/features/lookup.jsx",
       "src/app/features/ai-tutor.jsx",
       "src/app/features/tatoeba.jsx",
@@ -671,26 +846,1005 @@
       "src/app/pages/StoryQuestPage.jsx",
       "src/app/pages/DailyStudySession.jsx",
       "src/app/pages/DailyStudyResults.jsx",
-      "src/app/pages/NotFound.jsx",
-      "src/app/components/world-godot/WorldExperience.jsx"
+      "src/app/pages/NotFound.jsx"
     ],
     "css": [
-      "assets/index-9fUQtPyz.css"
+      "assets/index-CeFmTPdQ.css"
     ]
   },
+  "src/app/assets/lesson-illustrations/a-quiet-park.webp": {
+    "file": "assets/a-quiet-park-DCQgJXPM.webp",
+    "src": "src/app/assets/lesson-illustrations/a-quiet-park.webp"
+  },
+  "src/app/assets/lesson-illustrations/bread-just-baked.webp": {
+    "file": "assets/bread-just-baked-DCkjVaZ9.webp",
+    "src": "src/app/assets/lesson-illustrations/bread-just-baked.webp"
+  },
+  "src/app/assets/lesson-illustrations/cake-my-mother-made.webp": {
+    "file": "assets/cake-my-mother-made-kJAA1mq9.webp",
+    "src": "src/app/assets/lesson-illustrations/cake-my-mother-made.webp"
+  },
+  "src/app/assets/lesson-illustrations/call-when-you-arrive.webp": {
+    "file": "assets/call-when-you-arrive-C9v2E_3G.webp",
+    "src": "src/app/assets/lesson-illustrations/call-when-you-arrive.webp"
+  },
+  "src/app/assets/lesson-illustrations/can-play-the-guitar.webp": {
+    "file": "assets/can-play-the-guitar-B6NMcnEX.webp",
+    "src": "src/app/assets/lesson-illustrations/can-play-the-guitar.webp"
+  },
+  "src/app/assets/lesson-illustrations/casual-school-question.webp": {
+    "file": "assets/casual-school-question-BAKV4_-p.webp",
+    "src": "src/app/assets/lesson-illustrations/casual-school-question.webp"
+  },
+  "src/app/assets/lesson-illustrations/cat-under-the-desk.webp": {
+    "file": "assets/cat-under-the-desk-bCHDEOWg.webp",
+    "src": "src/app/assets/lesson-illustrations/cat-under-the-desk.webp"
+  },
+  "src/app/assets/lesson-illustrations/checking-weather.webp": {
+    "file": "assets/checking-weather-DhZhgQ0A.webp",
+    "src": "src/app/assets/lesson-illustrations/checking-weather.webp"
+  },
+  "src/app/assets/lesson-illustrations/cook-with-music.webp": {
+    "file": "assets/cook-with-music-CMUgo2YE.webp",
+    "src": "src/app/assets/lesson-illustrations/cook-with-music.webp"
+  },
+  "src/app/assets/lesson-illustrations/daily-japanese-journal.webp": {
+    "file": "assets/daily-japanese-journal-B-DBGL7g.webp",
+    "src": "src/app/assets/lesson-illustrations/daily-japanese-journal.webp"
+  },
+  "src/app/assets/lesson-illustrations/easy-to-cut.webp": {
+    "file": "assets/easy-to-cut-CiwscFKj.webp",
+    "src": "src/app/assets/lesson-illustrations/easy-to-cut.webp"
+  },
+  "src/app/assets/lesson-illustrations/eat-lunch-in-the-park.webp": {
+    "file": "assets/eat-lunch-in-the-park-BEivKgyo.webp",
+    "src": "src/app/assets/lesson-illustrations/eat-lunch-in-the-park.webp"
+  },
+  "src/app/assets/lesson-illustrations/first-introduction.webp": {
+    "file": "assets/first-introduction-DtNEul76.webp",
+    "src": "src/app/assets/lesson-illustrations/first-introduction.webp"
+  },
+  "src/app/assets/lesson-illustrations/follow-instructions.webp": {
+    "file": "assets/follow-instructions-Daqe-UlJ.webp",
+    "src": "src/app/assets/lesson-illustrations/follow-instructions.webp"
+  },
+  "src/app/assets/lesson-illustrations/give-a-friend-flowers.webp": {
+    "file": "assets/give-a-friend-flowers-DilBRAwV.webp",
+    "src": "src/app/assets/lesson-illustrations/give-a-friend-flowers.webp"
+  },
+  "src/app/assets/lesson-illustrations/i-think-the-painting-is-beautiful.webp": {
+    "file": "assets/i-think-the-painting-is-beautiful-CquhtRpB.webp",
+    "src": "src/app/assets/lesson-illustrations/i-think-the-painting-is-beautiful.webp"
+  },
+  "src/app/assets/lesson-illustrations/last-night-fireworks.webp": {
+    "file": "assets/last-night-fireworks-BU77NTRX.webp",
+    "src": "src/app/assets/lesson-illustrations/last-night-fireworks.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-card-when-going-to-library.webp": {
+    "file": "assets/library-card-when-going-to-library-BT-V5XTX.webp",
+    "src": "src/app/assets/lesson-illustrations/library-card-when-going-to-library.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-buy-bread-on-our-way.webp": {
+    "file": "assets/library-grammar-buy-bread-on-our-way-DaC6DH8s.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-buy-bread-on-our-way.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-cat-stole-fish.webp": {
+    "file": "assets/library-grammar-cat-stole-fish-BzIybUBO.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-cat-stole-fish.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-check-the-window-latch.webp": {
+    "file": "assets/library-grammar-check-the-window-latch-CB3AeL2X.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-check-the-window-latch.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-choosing-the-stairs.webp": {
+    "file": "assets/library-grammar-choosing-the-stairs-Cdi1Gnxy.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-choosing-the-stairs.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-fell-asleep-with-light-on.webp": {
+    "file": "assets/library-grammar-fell-asleep-with-light-on-Cldmr7tb.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-fell-asleep-with-light-on.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-finished-writing-a-letter.webp": {
+    "file": "assets/library-grammar-finished-writing-a-letter-Bo1xRyLx.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-finished-writing-a-letter.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-folding-paper-by-example.webp": {
+    "file": "assets/library-grammar-folding-paper-by-example-CO-aU7Pc.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-folding-paper-by-example.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-knit-scarf-for-sister.webp": {
+    "file": "assets/library-grammar-knit-scarf-for-sister-DTZI4XFR.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-knit-scarf-for-sister.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-polite-afternoon-visit.webp": {
+    "file": "assets/library-grammar-polite-afternoon-visit-YGW1noAt.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-polite-afternoon-visit.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-said-the-cake-was-good.webp": {
+    "file": "assets/library-grammar-said-the-cake-was-good-BwNJAnEZ.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-said-the-cake-was-good.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-study-for-study-abroad.webp": {
+    "file": "assets/library-grammar-study-for-study-abroad-B4Wbcs0I.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-study-for-study-abroad.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-walk-after-rain.webp": {
+    "file": "assets/library-grammar-walk-after-rain-BOwOqr2o.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-walk-after-rain.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-grammar-wants-to-adopt-puppy.webp": {
+    "file": "assets/library-grammar-wants-to-adopt-puppy-D-Qup5cl.webp",
+    "src": "src/app/assets/lesson-illustrations/library-grammar-wants-to-adopt-puppy.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-answer-in-class.webp": {
+    "file": "assets/library-kanji-answer-in-class-ZDDR7YAt.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-answer-in-class.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-boat-under-bridge.webp": {
+    "file": "assets/library-kanji-boat-under-bridge-B48RgZvi.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-boat-under-bridge.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-borrowing-book-from-friend.webp": {
+    "file": "assets/library-kanji-borrowing-book-from-friend-DvYHzV_a.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-borrowing-book-from-friend.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-children-playing-in-park.webp": {
+    "file": "assets/library-kanji-children-playing-in-park-CAEfUZbd.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-children-playing-in-park.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-cool-breeze-through-window.webp": {
+    "file": "assets/library-kanji-cool-breeze-through-window-Cb19Ig6B.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-cool-breeze-through-window.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-deciding-trip-date.webp": {
+    "file": "assets/library-kanji-deciding-trip-date-BLgHRrWB.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-deciding-trip-date.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-factory-worker.webp": {
+    "file": "assets/library-kanji-factory-worker-DBcpnivS.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-factory-worker.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-making-breakfast.webp": {
+    "file": "assets/library-kanji-making-breakfast-DpKOs67i.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-making-breakfast.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-new-town-building.webp": {
+    "file": "assets/library-kanji-new-town-building-TNhT5EY1.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-new-town-building.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-putting-on-sunhat.webp": {
+    "file": "assets/library-kanji-putting-on-sunhat-DuFMlQw8.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-putting-on-sunhat.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-rehearsing-presentation.webp": {
+    "file": "assets/library-kanji-rehearsing-presentation-D3YHsmiB.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-rehearsing-presentation.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-setting-evening-sun.webp": {
+    "file": "assets/library-kanji-setting-evening-sun-6v7NPgq4.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-setting-evening-sun.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-voice-from-next-room.webp": {
+    "file": "assets/library-kanji-voice-from-next-room-CLluLajy.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-voice-from-next-room.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-kanji-walk-dog-instead.webp": {
+    "file": "assets/library-kanji-walk-dog-instead-CyjDcOcI.webp",
+    "src": "src/app/assets/lesson-illustrations/library-kanji-walk-dog-instead.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-n5-grammar-chair-by-window.webp": {
+    "file": "assets/library-n5-grammar-chair-by-window-DsDoN2hd.webp",
+    "src": "src/app/assets/lesson-illustrations/library-n5-grammar-chair-by-window.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-n5-grammar-cold-so-wear-a-coat.webp": {
+    "file": "assets/library-n5-grammar-cold-so-wear-a-coat-DscIVmpf.webp",
+    "src": "src/app/assets/lesson-illustrations/library-n5-grammar-cold-so-wear-a-coat.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-n5-grammar-compare-red-and-blue-bags.webp": {
+    "file": "assets/library-n5-grammar-compare-red-and-blue-bags-BKoJhflX.webp",
+    "src": "src/app/assets/lesson-illustrations/library-n5-grammar-compare-red-and-blue-bags.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-n5-grammar-going-to-fish.webp": {
+    "file": "assets/library-n5-grammar-going-to-fish-V7AL_R1J.webp",
+    "src": "src/app/assets/lesson-illustrations/library-n5-grammar-going-to-fish.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-n5-grammar-invitation-to-tea.webp": {
+    "file": "assets/library-n5-grammar-invitation-to-tea-dK6mkWgm.webp",
+    "src": "src/app/assets/lesson-illustrations/library-n5-grammar-invitation-to-tea.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-n5-grammar-swam-yesterday.webp": {
+    "file": "assets/library-n5-grammar-swam-yesterday-gU_oq-LL.webp",
+    "src": "src/app/assets/lesson-illustrations/library-n5-grammar-swam-yesterday.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-n5-kanji-apple-halves.webp": {
+    "file": "assets/library-n5-kanji-apple-halves-DIcP1BIn.webp",
+    "src": "src/app/assets/lesson-illustrations/library-n5-kanji-apple-halves.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-n5-kanji-dog-outside.webp": {
+    "file": "assets/library-n5-kanji-dog-outside-B8XydUKd.webp",
+    "src": "src/app/assets/lesson-illustrations/library-n5-kanji-dog-outside.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-n5-kanji-heavy-bag.webp": {
+    "file": "assets/library-n5-kanji-heavy-bag-D4dGejHd.webp",
+    "src": "src/app/assets/lesson-illustrations/library-n5-kanji-heavy-bag.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-n5-kanji-water-the-flowers.webp": {
+    "file": "assets/library-n5-kanji-water-the-flowers-WzDVofKW.webp",
+    "src": "src/app/assets/lesson-illustrations/library-n5-kanji-water-the-flowers.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-counting-five.webp": {
+    "file": "assets/library-vocab-counting-five-DdOAJTOV.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-counting-five.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-dinner-reservation.webp": {
+    "file": "assets/library-vocab-dinner-reservation-Fpj_AQIe.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-dinner-reservation.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-door-opens-and-close-it.webp": {
+    "file": "assets/library-vocab-door-opens-and-close-it-CsS0NHSK.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-door-opens-and-close-it.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-dropped-apple.webp": {
+    "file": "assets/library-vocab-dropped-apple-SwAQumQI.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-dropped-apple.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-evening-dog-walk.webp": {
+    "file": "assets/library-vocab-evening-dog-walk-BCaK_p2y.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-evening-dog-walk.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-finally-finished.webp": {
+    "file": "assets/library-vocab-finally-finished-DEUlQ-MF.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-finally-finished.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-grandmother-gardening.webp": {
+    "file": "assets/library-vocab-grandmother-gardening-CSA_6c8x.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-grandmother-gardening.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-happy-with-gift.webp": {
+    "file": "assets/library-vocab-happy-with-gift-BLE2TWXf.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-happy-with-gift.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-kind-stranger.webp": {
+    "file": "assets/library-vocab-kind-stranger-CI0wkZpp.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-kind-stranger.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-kitchen-location.webp": {
+    "file": "assets/library-vocab-kitchen-location-DBEF6af0.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-kitchen-location.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-listening-in-class.webp": {
+    "file": "assets/library-vocab-listening-in-class-BOHAmCCt.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-listening-in-class.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-mailing-a-parcel.webp": {
+    "file": "assets/library-vocab-mailing-a-parcel-DvqiR3jx.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-mailing-a-parcel.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-moored-in-harbor.webp": {
+    "file": "assets/library-vocab-moored-in-harbor-BUm30tIj.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-moored-in-harbor.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-mountain-hiking.webp": {
+    "file": "assets/library-vocab-mountain-hiking-Dvg0SFP9.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-mountain-hiking.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-rain-so-read.webp": {
+    "file": "assets/library-vocab-rain-so-read-w4wT5JAd.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-rain-so-read.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-sore-shoulder.webp": {
+    "file": "assets/library-vocab-sore-shoulder-CHHO0upl.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-sore-shoulder.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-summer-festival.webp": {
+    "file": "assets/library-vocab-summer-festival-Dw66koQV.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-summer-festival.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-two-books-counter.webp": {
+    "file": "assets/library-vocab-two-books-counter-KQA6kbEB.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-two-books-counter.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-violin-practice.webp": {
+    "file": "assets/library-vocab-violin-practice-D0pVlp0x.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-violin-practice.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-visiting-a-home.webp": {
+    "file": "assets/library-vocab-visiting-a-home-N1MuEsto.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-visiting-a-home.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-which-cap.webp": {
+    "file": "assets/library-vocab-which-cap-C4hOfTwS.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-which-cap.webp"
+  },
+  "src/app/assets/lesson-illustrations/library-vocab-white-socks.webp": {
+    "file": "assets/library-vocab-white-socks-MaBETqJj.webp",
+    "src": "src/app/assets/lesson-illustrations/library-vocab-white-socks.webp"
+  },
+  "src/app/assets/lesson-illustrations/liking-music.webp": {
+    "file": "assets/liking-music-ODRHiYlR.webp",
+    "src": "src/app/assets/lesson-illustrations/liking-music.webp"
+  },
+  "src/app/assets/lesson-illustrations/looks-delicious.webp": {
+    "file": "assets/looks-delicious-DGv8dTAE.webp",
+    "src": "src/app/assets/lesson-illustrations/looks-delicious.webp"
+  },
+  "src/app/assets/lesson-illustrations/may-i-take-a-photo.webp": {
+    "file": "assets/may-i-take-a-photo-Be_ZjlA8.webp",
+    "src": "src/app/assets/lesson-illustrations/may-i-take-a-photo.webp"
+  },
+  "src/app/assets/lesson-illustrations/morning-running-plan.webp": {
+    "file": "assets/morning-running-plan-BNB0_OO9.webp",
+    "src": "src/app/assets/lesson-illustrations/morning-running-plan.webp"
+  },
+  "src/app/assets/lesson-illustrations/neighbor-lends-umbrella.webp": {
+    "file": "assets/neighbor-lends-umbrella-MlFSOSRc.webp",
+    "src": "src/app/assets/lesson-illustrations/neighbor-lends-umbrella.webp"
+  },
+  "src/app/assets/lesson-illustrations/no-swimming.webp": {
+    "file": "assets/no-swimming-CTdiSBNj.webp",
+    "src": "src/app/assets/lesson-illustrations/no-swimming.webp"
+  },
+  "src/app/assets/lesson-illustrations/offer-to-carry-luggage.webp": {
+    "file": "assets/offer-to-carry-luggage-sNjbcwsn.webp",
+    "src": "src/app/assets/lesson-illustrations/offer-to-carry-luggage.webp"
+  },
+  "src/app/assets/lesson-illustrations/pack-in-advance.webp": {
+    "file": "assets/pack-in-advance-DGZilByj.webp",
+    "src": "src/app/assets/lesson-illustrations/pack-in-advance.webp"
+  },
+  "src/app/assets/lesson-illustrations/photographing-flowers.webp": {
+    "file": "assets/photographing-flowers-D2IMJjYb.webp",
+    "src": "src/app/assets/lesson-illustrations/photographing-flowers.webp"
+  },
+  "src/app/assets/lesson-illustrations/picnic-if-fine.webp": {
+    "file": "assets/picnic-if-fine-CUN7wf3Y.webp",
+    "src": "src/app/assets/lesson-illustrations/picnic-if-fine.webp"
+  },
+  "src/app/assets/lesson-illustrations/please-do-not-eat-here.webp": {
+    "file": "assets/please-do-not-eat-here-C1YqSwYL.webp",
+    "src": "src/app/assets/lesson-illustrations/please-do-not-eat-here.webp"
+  },
+  "src/app/assets/lesson-illustrations/praised-for-essay.webp": {
+    "file": "assets/praised-for-essay-D7K_KRCO.webp",
+    "src": "src/app/assets/lesson-illustrations/praised-for-essay.webp"
+  },
+  "src/app/assets/lesson-illustrations/rain-forecast.webp": {
+    "file": "assets/rain-forecast-G_wSdtdz.webp",
+    "src": "src/app/assets/lesson-illustrations/rain-forecast.webp"
+  },
+  "src/app/assets/lesson-illustrations/rain-indoor-practice.webp": {
+    "file": "assets/rain-indoor-practice-1bkLFsIE.webp",
+    "src": "src/app/assets/lesson-illustrations/rain-indoor-practice.webp"
+  },
+  "src/app/assets/lesson-illustrations/reading-and-walking-on-sunday.webp": {
+    "file": "assets/reading-and-walking-on-sunday-7Rb88buM.webp",
+    "src": "src/app/assets/lesson-illustrations/reading-and-walking-on-sunday.webp"
+  },
+  "src/app/assets/lesson-illustrations/reception-over-there.webp": {
+    "file": "assets/reception-over-there-q0uIFzM8.webp",
+    "src": "src/app/assets/lesson-illustrations/reception-over-there.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-01.webp": {
+    "file": "assets/reference-ln4-01-RHNn-Snh.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-01.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-02.webp": {
+    "file": "assets/reference-ln4-02-DS8GMvsn.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-02.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-03.webp": {
+    "file": "assets/reference-ln4-03-eZ0Si6eY.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-03.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-04.webp": {
+    "file": "assets/reference-ln4-04-NT5xIV6K.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-04.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-05.webp": {
+    "file": "assets/reference-ln4-05-CGSb4Ene.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-05.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-06.webp": {
+    "file": "assets/reference-ln4-06-BSJP3Rns.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-06.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-07.webp": {
+    "file": "assets/reference-ln4-07-DjNuUJ3F.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-07.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-08.webp": {
+    "file": "assets/reference-ln4-08-CzvsNVXn.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-08.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-09.webp": {
+    "file": "assets/reference-ln4-09-Cu83J-nq.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-09.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-10.webp": {
+    "file": "assets/reference-ln4-10-u33aP2ap.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-10.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-11.webp": {
+    "file": "assets/reference-ln4-11-BFeY0Z6w.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-11.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-12.webp": {
+    "file": "assets/reference-ln4-12-C2SBLQZc.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-12.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-13.webp": {
+    "file": "assets/reference-ln4-13-BVM_2vNZ.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-13.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-14.webp": {
+    "file": "assets/reference-ln4-14-CkWjbpbO.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-14.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-15.webp": {
+    "file": "assets/reference-ln4-15-CzVF9gFl.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-15.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-16.webp": {
+    "file": "assets/reference-ln4-16-OZJfmUjx.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-16.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-17.webp": {
+    "file": "assets/reference-ln4-17-CR7wLOYq.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-17.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-18.webp": {
+    "file": "assets/reference-ln4-18-DCwHzIfT.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-18.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-19.webp": {
+    "file": "assets/reference-ln4-19-g4e3AXV-.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-19.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-20.webp": {
+    "file": "assets/reference-ln4-20-CQUEVG0B.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-20.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-21.webp": {
+    "file": "assets/reference-ln4-21-DoFIkL61.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-21.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-22.webp": {
+    "file": "assets/reference-ln4-22-DGDUeve3.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-22.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-23.webp": {
+    "file": "assets/reference-ln4-23-CBmyqls6.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-23.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-24.webp": {
+    "file": "assets/reference-ln4-24-gar4Zqy1.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-24.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-25.webp": {
+    "file": "assets/reference-ln4-25-CPQDYZZN.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-25.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-26.webp": {
+    "file": "assets/reference-ln4-26-ClzRZV38.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-26.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-27.webp": {
+    "file": "assets/reference-ln4-27-D7cr8Lsm.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-27.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-28.webp": {
+    "file": "assets/reference-ln4-28-Ct7yMN_p.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-28.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-29.webp": {
+    "file": "assets/reference-ln4-29-BksBF7A1.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-29.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-30.webp": {
+    "file": "assets/reference-ln4-30-B9_nICsJ.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-30.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-31.webp": {
+    "file": "assets/reference-ln4-31-CnBvHnbG.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-31.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-32.webp": {
+    "file": "assets/reference-ln4-32-7O1PofX-.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-32.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-33.webp": {
+    "file": "assets/reference-ln4-33-DIQeSlsK.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-33.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-34.webp": {
+    "file": "assets/reference-ln4-34-BLY99CGf.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-34.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-35.webp": {
+    "file": "assets/reference-ln4-35-DStIQkB1.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-35.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-36.webp": {
+    "file": "assets/reference-ln4-36-BuU1Slox.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-36.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-37.webp": {
+    "file": "assets/reference-ln4-37-BCDik5bN.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-37.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-38.webp": {
+    "file": "assets/reference-ln4-38-CyXpQl_N.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-38.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-39.webp": {
+    "file": "assets/reference-ln4-39-Bn9GiaVd.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-39.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-40.webp": {
+    "file": "assets/reference-ln4-40-g1ZZZuZL.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-40.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-41.webp": {
+    "file": "assets/reference-ln4-41-CdxiAGLt.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-41.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-42.webp": {
+    "file": "assets/reference-ln4-42-B6Fc-f3v.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-42.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-43.webp": {
+    "file": "assets/reference-ln4-43-Caz2kOpY.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-43.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-44.webp": {
+    "file": "assets/reference-ln4-44-B9U4gPnz.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-44.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-45.webp": {
+    "file": "assets/reference-ln4-45-DE95s82y.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-45.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-46.webp": {
+    "file": "assets/reference-ln4-46-QlZLSZYM.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-46.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-47.webp": {
+    "file": "assets/reference-ln4-47-vbaoQpo0.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-47.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-48.webp": {
+    "file": "assets/reference-ln4-48-DD6fkh3T.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-48.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-49.webp": {
+    "file": "assets/reference-ln4-49-DmZCsv3K.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-49.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-50.webp": {
+    "file": "assets/reference-ln4-50-BURNN0vh.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-50.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-51.webp": {
+    "file": "assets/reference-ln4-51-DN5YjqTJ.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-51.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-52.webp": {
+    "file": "assets/reference-ln4-52-VXW2Zghi.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-52.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-53.webp": {
+    "file": "assets/reference-ln4-53-qSYwWnlC.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-53.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-54.webp": {
+    "file": "assets/reference-ln4-54-CnqB13GD.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-54.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-55.webp": {
+    "file": "assets/reference-ln4-55-CWJS8cg8.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-55.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-56.webp": {
+    "file": "assets/reference-ln4-56-CR2k-dW1.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-56.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-57.webp": {
+    "file": "assets/reference-ln4-57-vl2rbtva.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-57.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-58.webp": {
+    "file": "assets/reference-ln4-58-CKXPfqym.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-58.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-59.webp": {
+    "file": "assets/reference-ln4-59-B_4FbHk8.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-59.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-ln4-60.webp": {
+    "file": "assets/reference-ln4-60-ChlZP4gL.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-ln4-60.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-01.webp": {
+    "file": "assets/reference-rn4-01-PYZfK93F.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-01.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-02.webp": {
+    "file": "assets/reference-rn4-02-Csbliwkh.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-02.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-03.webp": {
+    "file": "assets/reference-rn4-03-DxeQXQyy.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-03.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-04.webp": {
+    "file": "assets/reference-rn4-04-Ci3J5l1O.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-04.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-05.webp": {
+    "file": "assets/reference-rn4-05-DSwQrgCF.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-05.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-06.webp": {
+    "file": "assets/reference-rn4-06-LvRoc_XF.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-06.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-07.webp": {
+    "file": "assets/reference-rn4-07-DBjf6uLc.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-07.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-08.webp": {
+    "file": "assets/reference-rn4-08-4OsYkRrj.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-08.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-09.webp": {
+    "file": "assets/reference-rn4-09-BVNtuPge.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-09.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-10.webp": {
+    "file": "assets/reference-rn4-10-BSzIbHsH.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-10.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-11.webp": {
+    "file": "assets/reference-rn4-11-DkrfuaIE.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-11.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-12.webp": {
+    "file": "assets/reference-rn4-12-DLz5IFm8.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-12.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-13.webp": {
+    "file": "assets/reference-rn4-13-L6bD23j6.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-13.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-14.webp": {
+    "file": "assets/reference-rn4-14-vCJiV3Ip.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-14.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-15.webp": {
+    "file": "assets/reference-rn4-15-DFI-aohd.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-15.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-16.webp": {
+    "file": "assets/reference-rn4-16-DAOZNkyj.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-16.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-17.webp": {
+    "file": "assets/reference-rn4-17-D4bP2mjC.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-17.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-18.webp": {
+    "file": "assets/reference-rn4-18-CSl9a5s0.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-18.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-19.webp": {
+    "file": "assets/reference-rn4-19-DvF5arxB.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-19.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-20.webp": {
+    "file": "assets/reference-rn4-20-Bs94OPxi.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-20.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-21.webp": {
+    "file": "assets/reference-rn4-21-CoaLU67C.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-21.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-22.webp": {
+    "file": "assets/reference-rn4-22-0_752YbR.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-22.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-23.webp": {
+    "file": "assets/reference-rn4-23-Do5NM_CK.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-23.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-24.webp": {
+    "file": "assets/reference-rn4-24-DOXInWJU.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-24.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-25.webp": {
+    "file": "assets/reference-rn4-25-DCWcWLTa.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-25.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-26.webp": {
+    "file": "assets/reference-rn4-26-D7D1rg8-.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-26.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-27.webp": {
+    "file": "assets/reference-rn4-27-DP6h01CM.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-27.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-28.webp": {
+    "file": "assets/reference-rn4-28-C2ykvKcG.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-28.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-29.webp": {
+    "file": "assets/reference-rn4-29-CKBjwLKv.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-29.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-30.webp": {
+    "file": "assets/reference-rn4-30-DF9nzTMX.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-30.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-31.webp": {
+    "file": "assets/reference-rn4-31-DCl0TuVu.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-31.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-32.webp": {
+    "file": "assets/reference-rn4-32-Cg0-koId.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-32.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-33.webp": {
+    "file": "assets/reference-rn4-33-B2oZ1VdE.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-33.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-34.webp": {
+    "file": "assets/reference-rn4-34-Dfset-95.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-34.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-35.webp": {
+    "file": "assets/reference-rn4-35-CugOz_wB.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-35.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-36.webp": {
+    "file": "assets/reference-rn4-36-CZtm_Ab-.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-36.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-37.webp": {
+    "file": "assets/reference-rn4-37-LH7NJStj.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-37.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-38.webp": {
+    "file": "assets/reference-rn4-38-CWzu_nTH.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-38.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-39.webp": {
+    "file": "assets/reference-rn4-39-C-5I8t2L.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-39.webp"
+  },
+  "src/app/assets/lesson-illustrations/reference-rn4-40.webp": {
+    "file": "assets/reference-rn4-40-CgOXv3QA.webp",
+    "src": "src/app/assets/lesson-illustrations/reference-rn4-40.webp"
+  },
+  "src/app/assets/lesson-illustrations/rent-a-bicycle.webp": {
+    "file": "assets/rent-a-bicycle-cVkFimQn.webp",
+    "src": "src/app/assets/lesson-illustrations/rent-a-bicycle.webp"
+  },
+  "src/app/assets/lesson-illustrations/saving-for-trip.webp": {
+    "file": "assets/saving-for-trip-DfSVIgkN.webp",
+    "src": "src/app/assets/lesson-illustrations/saving-for-trip.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-a-letter-to-host-family.webp": {
+    "file": "assets/skill-a-letter-to-host-family-By-7TrrR.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-a-letter-to-host-family.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-apartment-policy-change.webp": {
+    "file": "assets/skill-apartment-policy-change-OjM32uuv.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-apartment-policy-change.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-apartment-resident-guidance.webp": {
+    "file": "assets/skill-apartment-resident-guidance-DxroLtQp.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-apartment-resident-guidance.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-birthday-invitation-email.webp": {
+    "file": "assets/skill-birthday-invitation-email-CZZKBneu.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-birthday-invitation-email.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-business-email-with-report.webp": {
+    "file": "assets/skill-business-email-with-report-B6VEDOCD.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-business-email-with-report.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-cherry-blossom-picnic-chat.webp": {
+    "file": "assets/skill-cherry-blossom-picnic-chat-XABGawdU.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-cherry-blossom-picnic-chat.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-company-job-interview.webp": {
+    "file": "assets/skill-company-job-interview-CyjVapv6.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-company-job-interview.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-conversation-asking-way-to-station.webp": {
+    "file": "assets/skill-conversation-asking-way-to-station-ClZLGrhK.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-conversation-asking-way-to-station.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-conversation-at-clinic.webp": {
+    "file": "assets/skill-conversation-at-clinic-COoraV3w.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-conversation-at-clinic.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-conversation-at-ramen-shop.webp": {
+    "file": "assets/skill-conversation-at-ramen-shop-D0Xsk-eR.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-conversation-at-ramen-shop.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-conversation-finding-platform.webp": {
+    "file": "assets/skill-conversation-finding-platform-DCn9D2Ye.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-conversation-finding-platform.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-conversation-hotel-check-in.webp": {
+    "file": "assets/skill-conversation-hotel-check-in-CG_XgKyn.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-conversation-hotel-check-in.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-conversation-making-appointment-by-phone.webp": {
+    "file": "assets/skill-conversation-making-appointment-by-phone-dW4olZSe.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-conversation-making-appointment-by-phone.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-conversation-shopping-for-shirt.webp": {
+    "file": "assets/skill-conversation-shopping-for-shirt-Boeyhw1s.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-conversation-shopping-for-shirt.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-conversation-ticket-machine-at-station.webp": {
+    "file": "assets/skill-conversation-ticket-machine-at-station-3abx2taH.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-conversation-ticket-machine-at-station.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-diary-after-school.webp": {
+    "file": "assets/skill-diary-after-school-4vbIrfYz.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-diary-after-school.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-email-to-a-teacher.webp": {
+    "file": "assets/skill-email-to-a-teacher-BUmlwJlH.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-email-to-a-teacher.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-friends-plan-an-anime-movie.webp": {
+    "file": "assets/skill-friends-plan-an-anime-movie-CAET9LDH.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-friends-plan-an-anime-movie.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-group-chat-movie-plan.webp": {
+    "file": "assets/skill-group-chat-movie-plan-Ck8CWuZN.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-group-chat-movie-plan.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-japanese-class-notice.webp": {
+    "file": "assets/skill-japanese-class-notice-B05zx6-w.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-japanese-class-notice.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-kyoto-trip-itinerary.webp": {
+    "file": "assets/skill-kyoto-trip-itinerary-DGUISyHX.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-kyoto-trip-itinerary.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-landscape-photo-hobby.webp": {
+    "file": "assets/skill-landscape-photo-hobby-BtA-A9ix.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-landscape-photo-hobby.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-language-exam-notice.webp": {
+    "file": "assets/skill-language-exam-notice-DezXM1jD.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-language-exam-notice.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-library-hours-notice.webp": {
+    "file": "assets/skill-library-hours-notice--SAI3y60.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-library-hours-notice.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-moving-into-a-bright-room.webp": {
+    "file": "assets/skill-moving-into-a-bright-room-23JaKwWZ.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-moving-into-a-bright-room.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-new-apartment-email.webp": {
+    "file": "assets/skill-new-apartment-email-BdR7yzGi.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-new-apartment-email.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-new-white-kitten.webp": {
+    "file": "assets/skill-new-white-kitten-Cg05mb62.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-new-white-kitten.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-office-parking-announcement.webp": {
+    "file": "assets/skill-office-parking-announcement-MDw8VfN9.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-office-parking-announcement.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-robot-serving-restaurant.webp": {
+    "file": "assets/skill-robot-serving-restaurant-RG5-iRAM.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-robot-serving-restaurant.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-school-day-breakfast.webp": {
+    "file": "assets/skill-school-day-breakfast-Cv4tFdqe.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-school-day-breakfast.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-station-during-cherry-festival.webp": {
+    "file": "assets/skill-station-during-cherry-festival-BVbePKXa.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-station-during-cherry-festival.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-supermarket-sale-notice.webp": {
+    "file": "assets/skill-supermarket-sale-notice-BjJ0ntXw.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-supermarket-sale-notice.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-three-lunch-sets.webp": {
+    "file": "assets/skill-three-lunch-sets-Dq247MQx.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-three-lunch-sets.webp"
+  },
+  "src/app/assets/lesson-illustrations/skill-weekend-picnic-language-practice.webp": {
+    "file": "assets/skill-weekend-picnic-language-practice-BMm42pDX.webp",
+    "src": "src/app/assets/lesson-illustrations/skill-weekend-picnic-language-practice.webp"
+  },
+  "src/app/assets/lesson-illustrations/snow-on-radio.webp": {
+    "file": "assets/snow-on-radio-_kPbHPy4.webp",
+    "src": "src/app/assets/lesson-illustrations/snow-on-radio.webp"
+  },
+  "src/app/assets/lesson-illustrations/station-cover.webp": {
+    "file": "assets/station-cover-Bs0EIoZc.webp",
+    "src": "src/app/assets/lesson-illustrations/station-cover.webp"
+  },
+  "src/app/assets/lesson-illustrations/station-grammar.webp": {
+    "file": "assets/station-grammar-C_3IlhRt.webp",
+    "src": "src/app/assets/lesson-illustrations/station-grammar.webp"
+  },
+  "src/app/assets/lesson-illustrations/station-kanji.webp": {
+    "file": "assets/station-kanji-BPIDzHzJ.webp",
+    "src": "src/app/assets/lesson-illustrations/station-kanji.webp"
+  },
+  "src/app/assets/lesson-illustrations/teacher-has-window-opened.webp": {
+    "file": "assets/teacher-has-window-opened-BhIX9-VF.webp",
+    "src": "src/app/assets/lesson-illustrations/teacher-has-window-opened.webp"
+  },
+  "src/app/assets/lesson-illustrations/teacher-reads-newspaper.webp": {
+    "file": "assets/teacher-reads-newspaper-egd8LYF_.webp",
+    "src": "src/app/assets/lesson-illustrations/teacher-reads-newspaper.webp"
+  },
+  "src/app/assets/lesson-illustrations/teaching-my-sister-kanji.webp": {
+    "file": "assets/teaching-my-sister-kanji-CB7j9Tzo.webp",
+    "src": "src/app/assets/lesson-illustrations/teaching-my-sister-kanji.webp"
+  },
+  "src/app/assets/lesson-illustrations/this-is-my-dictionary.webp": {
+    "file": "assets/this-is-my-dictionary-D6Kkjm8o.webp",
+    "src": "src/app/assets/lesson-illustrations/this-is-my-dictionary.webp"
+  },
+  "src/app/assets/lesson-illustrations/three-apples-at-the-market.webp": {
+    "file": "assets/three-apples-at-the-market-BsFwsMyz.webp",
+    "src": "src/app/assets/lesson-illustrations/three-apples-at-the-market.webp"
+  },
+  "src/app/assets/lesson-illustrations/ticket-vocab.webp": {
+    "file": "assets/ticket-vocab-DckNwcp6.webp",
+    "src": "src/app/assets/lesson-illustrations/ticket-vocab.webp"
+  },
+  "src/app/assets/lesson-illustrations/train-delay-late-class.webp": {
+    "file": "assets/train-delay-late-class-7qnVreX8.webp",
+    "src": "src/app/assets/lesson-illustrations/train-delay-late-class.webp"
+  },
+  "src/app/assets/lesson-illustrations/umbrella-left-behind.webp": {
+    "file": "assets/umbrella-left-behind-CRpvHoN2.webp",
+    "src": "src/app/assets/lesson-illustrations/umbrella-left-behind.webp"
+  },
+  "src/app/assets/lesson-illustrations/wake-up-in-the-morning.webp": {
+    "file": "assets/wake-up-in-the-morning-DN5N-SEq.webp",
+    "src": "src/app/assets/lesson-illustrations/wake-up-in-the-morning.webp"
+  },
+  "src/app/assets/lesson-illustrations/want-a-new-bicycle.webp": {
+    "file": "assets/want-a-new-bicycle-C0FilbI1.webp",
+    "src": "src/app/assets/lesson-illustrations/want-a-new-bicycle.webp"
+  },
+  "src/app/assets/lesson-illustrations/wet-commuter.webp": {
+    "file": "assets/wet-commuter-DDcfZznS.webp",
+    "src": "src/app/assets/lesson-illustrations/wet-commuter.webp"
+  },
+  "src/app/assets/lesson-illustrations/write-your-name.webp": {
+    "file": "assets/write-your-name-mfSs2XlT.webp",
+    "src": "src/app/assets/lesson-illustrations/write-your-name.webp"
+  },
   "src/app/components/interactions/RhythmTrack.jsx": {
-    "file": "assets/RhythmTrack-9CXZDVte.js",
+    "file": "assets/RhythmTrack-CWyHqlxh.js",
     "name": "RhythmTrack",
     "src": "src/app/components/interactions/RhythmTrack.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_QualityContext-onI2IHQC.js",
+      "_QualityContext-B1d1SRnC.js",
       "index.html",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/components/interactions/StrokeCanvas.jsx": {
@@ -720,227 +1874,207 @@
       "_vendor-react-DMamQVB4.js"
     ]
   },
-  "src/app/components/world-godot/WorldExperience.jsx": {
-    "file": "assets/WorldExperience-s3znH8jy.js",
-    "name": "WorldExperience",
-    "src": "src/app/components/world-godot/WorldExperience.jsx",
-    "isDynamicEntry": true,
-    "imports": [
-      "_vendor-react-DMamQVB4.js",
-      "_haru-world-storage-Bz8JSmmG.js",
-      "index.html",
-      "_haru-world-admin-tabs-CMe6y1wi.js",
-      "_haru-world-activity-catalog-5ZfG2j7n.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
-    ],
-    "css": [
-      "assets/WorldExperience-BKnXtlzu.css"
-    ]
-  },
   "src/app/features/ai-diary.jsx": {
-    "file": "assets/ai-diary-CEzlOZdn.js",
+    "file": "assets/ai-diary-DuuY4Jba.js",
     "name": "ai-diary",
     "src": "src/app/features/ai-diary.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_useAIKey-us_vhYUQ.js",
+      "_useAIKey-C2UvicNg.js",
       "index.html",
       "src/app/services/ai.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_client-fWjULwdk.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/features/ai-grammar-drill.jsx": {
-    "file": "assets/ai-grammar-drill-ge3oUUQO.js",
+    "file": "assets/ai-grammar-drill-ozRqYquH.js",
     "name": "ai-grammar-drill",
     "src": "src/app/features/ai-grammar-drill.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_useAIKey-us_vhYUQ.js",
+      "_useAIKey-C2UvicNg.js",
       "src/app/services/ai.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_client-fWjULwdk.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/features/ai-jlpt-predictor.jsx": {
-    "file": "assets/ai-jlpt-predictor-BQu8Rza1.js",
+    "file": "assets/ai-jlpt-predictor-BQ788GGb.js",
     "name": "ai-jlpt-predictor",
     "src": "src/app/features/ai-jlpt-predictor.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/features/ai-kanji-detective.jsx": {
-    "file": "assets/ai-kanji-detective-CGliQTIj.js",
+    "file": "assets/ai-kanji-detective-7JOwNBXx.js",
     "name": "ai-kanji-detective",
     "src": "src/app/features/ai-kanji-detective.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_useAIKey-us_vhYUQ.js",
+      "_useAIKey-C2UvicNg.js",
       "index.html",
       "src/app/services/ai.js",
       "_ai-cache-BWre2oCi.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_client-fWjULwdk.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/features/ai-lyrics.jsx": {
-    "file": "assets/ai-lyrics-CtW6WrMW.js",
+    "file": "assets/ai-lyrics-c9EheV-8.js",
     "name": "ai-lyrics",
     "src": "src/app/features/ai-lyrics.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_useAIKey-us_vhYUQ.js",
+      "_useAIKey-C2UvicNg.js",
       "index.html",
       "src/app/services/ai.js",
       "_ai-cache-BWre2oCi.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_client-fWjULwdk.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/features/ai-mistakes.jsx": {
-    "file": "assets/ai-mistakes-B6yMp0M2.js",
+    "file": "assets/ai-mistakes-BLPKz0GA.js",
     "name": "ai-mistakes",
     "src": "src/app/features/ai-mistakes.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_useAIKey-us_vhYUQ.js",
+      "_useAIKey-C2UvicNg.js",
       "src/app/services/ai.js",
       "_ai-cache-BWre2oCi.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_client-fWjULwdk.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/features/ai-navigator.jsx": {
-    "file": "assets/ai-navigator-CvVYPjkr.js",
+    "file": "assets/ai-navigator-zmN3D9_k.js",
     "name": "ai-navigator",
     "src": "src/app/features/ai-navigator.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_useAIKey-us_vhYUQ.js",
+      "_useAIKey-C2UvicNg.js",
       "index.html",
       "src/app/services/ai.js",
       "_ai-cache-BWre2oCi.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_client-fWjULwdk.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/features/ai-news.jsx": {
-    "file": "assets/ai-news-BswdP0wJ.js",
+    "file": "assets/ai-news-CMTJXaiv.js",
     "name": "ai-news",
     "src": "src/app/features/ai-news.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_useAIKey-us_vhYUQ.js",
+      "_useAIKey-C2UvicNg.js",
       "index.html",
       "src/app/services/ai.js",
       "_ai-cache-BWre2oCi.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_client-fWjULwdk.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/features/ai-quiz.jsx": {
-    "file": "assets/ai-quiz-D0uzEmuG.js",
+    "file": "assets/ai-quiz-B_EsuHDM.js",
     "name": "ai-quiz",
     "src": "src/app/features/ai-quiz.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "src/app/services/ai.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/features/ai-scene.jsx": {
-    "file": "assets/ai-scene-Di3YuKRo.js",
+    "file": "assets/ai-scene-6ua9SGqf.js",
     "name": "ai-scene",
     "src": "src/app/features/ai-scene.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_useAIKey-us_vhYUQ.js",
+      "_useAIKey-C2UvicNg.js",
       "index.html",
       "src/app/services/ai.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_client-fWjULwdk.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/features/ai-story.jsx": {
-    "file": "assets/ai-story-Drwq5UDI.js",
+    "file": "assets/ai-story-Dkq3Zt_D.js",
     "name": "ai-story",
     "src": "src/app/features/ai-story.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_useAIKey-us_vhYUQ.js",
+      "_useAIKey-C2UvicNg.js",
       "index.html",
       "src/app/services/ai.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_client-fWjULwdk.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/features/ai-tutor.jsx": {
-    "file": "assets/ai-tutor-DHDCA3NI.js",
+    "file": "assets/ai-tutor-_bCTO66X.js",
     "name": "ai-tutor",
     "src": "src/app/features/ai-tutor.jsx",
     "isDynamicEntry": true,
@@ -948,12 +2082,12 @@
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "src/app/services/ai.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js",
       "_api-BAg1LJRR.js"
     ],
     "dynamicImports": [
@@ -972,42 +2106,41 @@
     ]
   },
   "src/app/features/ai-wordmap.jsx": {
-    "file": "assets/ai-wordmap-lP5VIqqe.js",
+    "file": "assets/ai-wordmap-PjkqGbhx.js",
     "name": "ai-wordmap",
     "src": "src/app/features/ai-wordmap.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_useAIKey-us_vhYUQ.js",
+      "_useAIKey-C2UvicNg.js",
       "index.html",
       "src/app/services/ai.js",
       "_ai-cache-BWre2oCi.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_client-fWjULwdk.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/features/lookup.jsx": {
-    "file": "assets/lookup-z7RX0PuI.js",
+    "file": "assets/lookup-BKj-it8P.js",
     "name": "lookup",
     "src": "src/app/features/lookup.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_registry-_uT3Sksb.js",
       "_api-BAg1LJRR.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/features/tatoeba.jsx": {
-    "file": "assets/tatoeba-BXAhWq_2.js",
+    "file": "assets/tatoeba-DzoYCEjx.js",
     "name": "tatoeba",
     "src": "src/app/features/tatoeba.jsx",
     "isDynamicEntry": true,
@@ -1015,92 +2148,90 @@
       "_vendor-react-DMamQVB4.js",
       "index.html",
       "_api-BAg1LJRR.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/AdminDashboard.jsx": {
-    "file": "assets/AdminDashboard-C_67KCc_.js",
+    "file": "assets/AdminDashboard-D2jKfDAL.js",
     "name": "AdminDashboard",
     "src": "src/app/pages/AdminDashboard.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_haru-world-admin-tabs-CMe6y1wi.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_challenges-D_uUxwgx.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-runtime-BbOs9S9B.js"
+      "_challenges-CVNfbR8C.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/AdminDashboard-CbyAovsp.css"
     ]
   },
   "src/app/pages/Analytics.jsx": {
-    "file": "assets/Analytics-BseNjHsF.js",
+    "file": "assets/Analytics-DlmGuY3o.js",
     "name": "Analytics",
     "src": "src/app/pages/Analytics.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_registry-_uT3Sksb.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/BountyBoardPage.jsx": {
-    "file": "assets/BountyBoardPage-CFwluvha.js",
+    "file": "assets/BountyBoardPage-B4bCYOMt.js",
     "name": "BountyBoardPage",
     "src": "src/app/pages/BountyBoardPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-runtime-BbOs9S9B.js"
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/ChallengeQuiz.jsx": {
-    "file": "assets/ChallengeQuiz-B-KOpLqj.js",
+    "file": "assets/ChallengeQuiz-h_8ZW9Zr.js",
     "name": "ChallengeQuiz",
     "src": "src/app/pages/ChallengeQuiz.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_challenges-D_uUxwgx.js",
-      "_useEnsureLegacyDataLoaded-Dkt39hfj.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_challenges-CVNfbR8C.js",
+      "_useEnsureLegacyDataLoaded-9QrA_p_S.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/CollectionsPage.jsx": {
-    "file": "assets/CollectionsPage-BiTCuJRS.js",
+    "file": "assets/CollectionsPage-Cer43fln.js",
     "name": "CollectionsPage",
     "src": "src/app/pages/CollectionsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_cosmetic-registry-MYVlsipI.js",
-      "_ModelViewer-C6Zs5y0x.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_cosmetic-registry-xUj-XJhG.js",
+      "_ModelViewer-veKJAfcP.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "css": [
@@ -1108,64 +2239,183 @@
     ]
   },
   "src/app/pages/Content.jsx": {
-    "file": "assets/Content-C1BBcgo6.js",
+    "file": "assets/Content-qV6NV0_V.js",
     "name": "Content",
     "src": "src/app/pages/Content.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_useEnsureLegacyDataLoaded-Dkt39hfj.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_index-DREXiM2t.js",
-      "_haru-world-activity-catalog-5ZfG2j7n.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_useEnsureLegacyDataLoaded-9QrA_p_S.js",
+      "_vendor-router-D8ruK48X.js",
+      "_index-CKRLph-U.js",
+      "_LessonIllustration-CNVI4p03.js",
+      "_GodotLearningActivity-C9zY3PMS.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_keys-G9tknHef.js"
+    ],
+    "css": [
+      "assets/Content-bx-GUPYf.css"
+    ],
+    "assets": [
+      "assets/a-quiet-park-DCQgJXPM.webp",
+      "assets/bread-just-baked-DCkjVaZ9.webp",
+      "assets/cake-my-mother-made-kJAA1mq9.webp",
+      "assets/call-when-you-arrive-C9v2E_3G.webp",
+      "assets/can-play-the-guitar-B6NMcnEX.webp",
+      "assets/casual-school-question-BAKV4_-p.webp",
+      "assets/cat-under-the-desk-bCHDEOWg.webp",
+      "assets/checking-weather-DhZhgQ0A.webp",
+      "assets/cook-with-music-CMUgo2YE.webp",
+      "assets/daily-japanese-journal-B-DBGL7g.webp",
+      "assets/easy-to-cut-CiwscFKj.webp",
+      "assets/eat-lunch-in-the-park-BEivKgyo.webp",
+      "assets/first-introduction-DtNEul76.webp",
+      "assets/follow-instructions-Daqe-UlJ.webp",
+      "assets/give-a-friend-flowers-DilBRAwV.webp",
+      "assets/i-think-the-painting-is-beautiful-CquhtRpB.webp",
+      "assets/last-night-fireworks-BU77NTRX.webp",
+      "assets/library-card-when-going-to-library-BT-V5XTX.webp",
+      "assets/library-grammar-buy-bread-on-our-way-DaC6DH8s.webp",
+      "assets/library-grammar-cat-stole-fish-BzIybUBO.webp",
+      "assets/library-grammar-check-the-window-latch-CB3AeL2X.webp",
+      "assets/library-grammar-choosing-the-stairs-Cdi1Gnxy.webp",
+      "assets/library-grammar-fell-asleep-with-light-on-Cldmr7tb.webp",
+      "assets/library-grammar-finished-writing-a-letter-Bo1xRyLx.webp",
+      "assets/library-grammar-folding-paper-by-example-CO-aU7Pc.webp",
+      "assets/library-grammar-knit-scarf-for-sister-DTZI4XFR.webp",
+      "assets/library-grammar-polite-afternoon-visit-YGW1noAt.webp",
+      "assets/library-grammar-said-the-cake-was-good-BwNJAnEZ.webp",
+      "assets/library-grammar-study-for-study-abroad-B4Wbcs0I.webp",
+      "assets/library-grammar-walk-after-rain-BOwOqr2o.webp",
+      "assets/library-grammar-wants-to-adopt-puppy-D-Qup5cl.webp",
+      "assets/library-kanji-answer-in-class-ZDDR7YAt.webp",
+      "assets/library-kanji-boat-under-bridge-B48RgZvi.webp",
+      "assets/library-kanji-borrowing-book-from-friend-DvYHzV_a.webp",
+      "assets/library-kanji-children-playing-in-park-CAEfUZbd.webp",
+      "assets/library-kanji-cool-breeze-through-window-Cb19Ig6B.webp",
+      "assets/library-kanji-deciding-trip-date-BLgHRrWB.webp",
+      "assets/library-kanji-factory-worker-DBcpnivS.webp",
+      "assets/library-kanji-making-breakfast-DpKOs67i.webp",
+      "assets/library-kanji-new-town-building-TNhT5EY1.webp",
+      "assets/library-kanji-putting-on-sunhat-DuFMlQw8.webp",
+      "assets/library-kanji-rehearsing-presentation-D3YHsmiB.webp",
+      "assets/library-kanji-setting-evening-sun-6v7NPgq4.webp",
+      "assets/library-kanji-voice-from-next-room-CLluLajy.webp",
+      "assets/library-kanji-walk-dog-instead-CyjDcOcI.webp",
+      "assets/library-n5-grammar-chair-by-window-DsDoN2hd.webp",
+      "assets/library-n5-grammar-cold-so-wear-a-coat-DscIVmpf.webp",
+      "assets/library-n5-grammar-compare-red-and-blue-bags-BKoJhflX.webp",
+      "assets/library-n5-grammar-going-to-fish-V7AL_R1J.webp",
+      "assets/library-n5-grammar-invitation-to-tea-dK6mkWgm.webp",
+      "assets/library-n5-grammar-swam-yesterday-gU_oq-LL.webp",
+      "assets/library-n5-kanji-apple-halves-DIcP1BIn.webp",
+      "assets/library-n5-kanji-dog-outside-B8XydUKd.webp",
+      "assets/library-n5-kanji-heavy-bag-D4dGejHd.webp",
+      "assets/library-n5-kanji-water-the-flowers-WzDVofKW.webp",
+      "assets/library-vocab-counting-five-DdOAJTOV.webp",
+      "assets/library-vocab-dinner-reservation-Fpj_AQIe.webp",
+      "assets/library-vocab-door-opens-and-close-it-CsS0NHSK.webp",
+      "assets/library-vocab-dropped-apple-SwAQumQI.webp",
+      "assets/library-vocab-evening-dog-walk-BCaK_p2y.webp",
+      "assets/library-vocab-finally-finished-DEUlQ-MF.webp",
+      "assets/library-vocab-grandmother-gardening-CSA_6c8x.webp",
+      "assets/library-vocab-happy-with-gift-BLE2TWXf.webp",
+      "assets/library-vocab-kind-stranger-CI0wkZpp.webp",
+      "assets/library-vocab-kitchen-location-DBEF6af0.webp",
+      "assets/library-vocab-listening-in-class-BOHAmCCt.webp",
+      "assets/library-vocab-mailing-a-parcel-DvqiR3jx.webp",
+      "assets/library-vocab-moored-in-harbor-BUm30tIj.webp",
+      "assets/library-vocab-mountain-hiking-Dvg0SFP9.webp",
+      "assets/library-vocab-rain-so-read-w4wT5JAd.webp",
+      "assets/library-vocab-sore-shoulder-CHHO0upl.webp",
+      "assets/library-vocab-summer-festival-Dw66koQV.webp",
+      "assets/library-vocab-two-books-counter-KQA6kbEB.webp",
+      "assets/library-vocab-violin-practice-D0pVlp0x.webp",
+      "assets/library-vocab-visiting-a-home-N1MuEsto.webp",
+      "assets/library-vocab-which-cap-C4hOfTwS.webp",
+      "assets/library-vocab-white-socks-MaBETqJj.webp",
+      "assets/liking-music-ODRHiYlR.webp",
+      "assets/looks-delicious-DGv8dTAE.webp",
+      "assets/may-i-take-a-photo-Be_ZjlA8.webp",
+      "assets/morning-running-plan-BNB0_OO9.webp",
+      "assets/neighbor-lends-umbrella-MlFSOSRc.webp",
+      "assets/no-swimming-CTdiSBNj.webp",
+      "assets/offer-to-carry-luggage-sNjbcwsn.webp",
+      "assets/pack-in-advance-DGZilByj.webp",
+      "assets/photographing-flowers-D2IMJjYb.webp",
+      "assets/picnic-if-fine-CUN7wf3Y.webp",
+      "assets/please-do-not-eat-here-C1YqSwYL.webp",
+      "assets/praised-for-essay-D7K_KRCO.webp",
+      "assets/rain-forecast-G_wSdtdz.webp",
+      "assets/rain-indoor-practice-1bkLFsIE.webp",
+      "assets/reading-and-walking-on-sunday-7Rb88buM.webp",
+      "assets/reception-over-there-q0uIFzM8.webp",
+      "assets/rent-a-bicycle-cVkFimQn.webp",
+      "assets/saving-for-trip-DfSVIgkN.webp",
+      "assets/snow-on-radio-_kPbHPy4.webp",
+      "assets/station-cover-Bs0EIoZc.webp",
+      "assets/station-grammar-C_3IlhRt.webp",
+      "assets/station-kanji-BPIDzHzJ.webp",
+      "assets/teacher-has-window-opened-BhIX9-VF.webp",
+      "assets/teacher-reads-newspaper-egd8LYF_.webp",
+      "assets/teaching-my-sister-kanji-CB7j9Tzo.webp",
+      "assets/this-is-my-dictionary-D6Kkjm8o.webp",
+      "assets/three-apples-at-the-market-BsFwsMyz.webp",
+      "assets/ticket-vocab-DckNwcp6.webp",
+      "assets/train-delay-late-class-7qnVreX8.webp",
+      "assets/umbrella-left-behind-CRpvHoN2.webp",
+      "assets/wake-up-in-the-morning-DN5N-SEq.webp",
+      "assets/want-a-new-bicycle-C0FilbI1.webp",
+      "assets/wet-commuter-DDcfZznS.webp",
+      "assets/write-your-name-mfSs2XlT.webp"
     ]
   },
   "src/app/pages/DailyStudyResults.jsx": {
-    "file": "assets/DailyStudyResults-Bl9w5xm5.js",
+    "file": "assets/DailyStudyResults-CK0IwFd8.js",
     "name": "DailyStudyResults",
     "src": "src/app/pages/DailyStudyResults.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_AIGameHelper-465CloKx.js",
-      "_study-results-B4gud3j9.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_study-results-Dja2VJiG.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
-      "_index-DREXiM2t.js"
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js"
     ],
     "css": [
       "assets/study-os-CuE3FXdC.css"
     ]
   },
   "src/app/pages/DailyStudySession.jsx": {
-    "file": "assets/DailyStudySession-d_q_81JD.js",
+    "file": "assets/DailyStudySession-C47j0kUT.js",
     "name": "DailyStudySession",
     "src": "src/app/pages/DailyStudySession.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/study-os-CuE3FXdC.css"
     ]
   },
   "src/app/pages/DraftFeaturesPage.jsx": {
-    "file": "assets/DraftFeaturesPage-CDhfH2C7.js",
+    "file": "assets/DraftFeaturesPage-C-JLalv5.js",
     "name": "DraftFeaturesPage",
     "src": "src/app/pages/DraftFeaturesPage.jsx",
     "isDynamicEntry": true,
@@ -1173,44 +2423,44 @@
       "_vendor-react-DMamQVB4.js",
       "index.html",
       "_vendor-motion-CRpfP5tD.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/EconomyStatsPage.jsx": {
-    "file": "assets/EconomyStatsPage-jIS8WJ2a.js",
+    "file": "assets/EconomyStatsPage-BNqUDkIx.js",
     "name": "EconomyStatsPage",
     "src": "src/app/pages/EconomyStatsPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_cosmetic-registry-MYVlsipI.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_cosmetic-registry-xUj-XJhG.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/FactionPage.jsx": {
-    "file": "assets/FactionPage-hCm2dM8s.js",
+    "file": "assets/FactionPage-JzIpeZXn.js",
     "name": "FactionPage",
     "src": "src/app/pages/FactionPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-runtime-BbOs9S9B.js"
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/GachaPage.jsx": {
-    "file": "assets/GachaPage-CNmKFTbX.js",
+    "file": "assets/GachaPage-DhHTUIVO.js",
     "name": "GachaPage",
     "src": "src/app/pages/GachaPage.jsx",
     "isDynamicEntry": true,
@@ -1218,16 +2468,16 @@
       "_vendor-react-DMamQVB4.js",
       "index.html",
       "_EconomySceneHero-DIF2m_2x.js",
-      "_cosmetic-registry-MYVlsipI.js",
+      "_cosmetic-registry-xUj-XJhG.js",
       "_ConfettiBurst-BBdPNXs5.js",
       "_SparklePing-J-nLr2-B.js",
       "_rarity-tokens-i3-fv4xK.js",
       "_HitPause-BEzg5i-7.js",
-      "_sfx-catalog-DddWdT0M.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_sfx-catalog-CfQt-gf9.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/GachaPage-CpRxYkrc.css",
@@ -1235,7 +2485,7 @@
     ]
   },
   "src/app/pages/GamblingPage.jsx": {
-    "file": "assets/GamblingPage-Cg9Wk77j.js",
+    "file": "assets/GamblingPage-B_G38b3R.js",
     "name": "GamblingPage",
     "src": "src/app/pages/GamblingPage.jsx",
     "isDynamicEntry": true,
@@ -1245,16 +2495,16 @@
       "index.html",
       "_useTodayKey-DgwtiiG2.js",
       "_CelebrationOverlay-Bp4zKmPo.js",
-      "_SubgameCanvas-CC4Wsfu1.js",
+      "_SubgameCanvas-BsOc1W5e.js",
       "_RarityAura-BCgqmSY0.js",
       "_ConfettiBurst-BBdPNXs5.js",
       "_SparklePing-J-nLr2-B.js",
       "_HitPause-BEzg5i-7.js",
       "_rarity-tokens-i3-fv4xK.js",
-      "_sfx-catalog-DddWdT0M.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_sfx-catalog-CfQt-gf9.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "dynamicImports": [
@@ -1266,35 +2516,35 @@
     ]
   },
   "src/app/pages/Inbox.jsx": {
-    "file": "assets/Inbox-DyjYuers.js",
+    "file": "assets/Inbox-C-sBPXBg.js",
     "name": "Inbox",
     "src": "src/app/pages/Inbox.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_challenges-D_uUxwgx.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_challenges-CVNfbR8C.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/InventoryPage.jsx": {
-    "file": "assets/InventoryPage-D-RcboYN.js",
+    "file": "assets/InventoryPage-9Z0Ps55J.js",
     "name": "InventoryPage",
     "src": "src/app/pages/InventoryPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_cosmetic-registry-MYVlsipI.js",
+      "_cosmetic-registry-xUj-XJhG.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_ModelViewer-C6Zs5y0x.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_ModelViewer-veKJAfcP.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "css": [
@@ -1302,7 +2552,7 @@
     ]
   },
   "src/app/pages/KendoTournamentPage.jsx": {
-    "file": "assets/KendoTournamentPage-uDQ6vvFH.js",
+    "file": "assets/KendoTournamentPage-B2JOSm1d.js",
     "name": "KendoTournamentPage",
     "src": "src/app/pages/KendoTournamentPage.jsx",
     "isDynamicEntry": true,
@@ -1310,16 +2560,16 @@
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_SubgameCanvas-CC4Wsfu1.js",
-      "_QualityContext-onI2IHQC.js",
+      "_SubgameCanvas-BsOc1W5e.js",
+      "_QualityContext-B1d1SRnC.js",
       "_RarityAura-BCgqmSY0.js",
       "_rarity-tokens-i3-fv4xK.js",
       "_SparklePing-J-nLr2-B.js",
       "_HitPause-BEzg5i-7.js",
-      "_sfx-catalog-DddWdT0M.js",
+      "_sfx-catalog-CfQt-gf9.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-icons-MeSkysD6.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "dynamicImports": [
@@ -1330,7 +2580,7 @@
     ]
   },
   "src/app/pages/MangaLibraryPage.jsx": {
-    "file": "assets/MangaLibraryPage-DNBwZ6F6.js",
+    "file": "assets/MangaLibraryPage-BZiWKCPy.js",
     "name": "MangaLibraryPage",
     "src": "src/app/pages/MangaLibraryPage.jsx",
     "isDynamicEntry": true,
@@ -1338,14 +2588,14 @@
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_SubgameCanvas-CC4Wsfu1.js",
+      "_SubgameCanvas-BsOc1W5e.js",
       "_RarityAura-BCgqmSY0.js",
       "_rarity-tokens-i3-fv4xK.js",
       "_HitPause-BEzg5i-7.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "dynamicImports": [
@@ -1356,7 +2606,7 @@
     ]
   },
   "src/app/pages/MarketPage.jsx": {
-    "file": "assets/MarketPage-DWppgVp-.js",
+    "file": "assets/MarketPage-DgSJJbdg.js",
     "name": "MarketPage",
     "src": "src/app/pages/MarketPage.jsx",
     "isDynamicEntry": true,
@@ -1366,17 +2616,17 @@
       "_empty-Bvm-mx50.js",
       "_EconomySceneHero-DIF2m_2x.js",
       "_useTodayKey-DgwtiiG2.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/economy-DVMjYxeq.css"
     ]
   },
   "src/app/pages/MechaGaragePage.jsx": {
-    "file": "assets/MechaGaragePage-B0sdCTdI.js",
+    "file": "assets/MechaGaragePage-P_E7VZFL.js",
     "name": "MechaGaragePage",
     "src": "src/app/pages/MechaGaragePage.jsx",
     "isDynamicEntry": true,
@@ -1385,15 +2635,15 @@
       "_vendor-react-DMamQVB4.js",
       "_ThemedScenes-UE3uJrto.js",
       "index.html",
-      "_SubgameCanvas-CC4Wsfu1.js",
+      "_SubgameCanvas-BsOc1W5e.js",
       "_RarityAura-BCgqmSY0.js",
       "_rarity-tokens-i3-fv4xK.js",
       "_SparklePing-J-nLr2-B.js",
       "_HitPause-BEzg5i-7.js",
-      "_sfx-catalog-DddWdT0M.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_sfx-catalog-CfQt-gf9.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "dynamicImports": [
@@ -1404,7 +2654,7 @@
     ]
   },
   "src/app/pages/MissionsPage.jsx": {
-    "file": "assets/MissionsPage-SlaEWyLK.js",
+    "file": "assets/MissionsPage-B7uwVr3o.js",
     "name": "MissionsPage",
     "src": "src/app/pages/MissionsPage.jsx",
     "isDynamicEntry": true,
@@ -1415,17 +2665,17 @@
       "_EconomySceneHero-DIF2m_2x.js",
       "_useTodayKey-DgwtiiG2.js",
       "_empty-Bvm-mx50.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/economy-DVMjYxeq.css"
     ]
   },
   "src/app/pages/NekoCafePage.jsx": {
-    "file": "assets/NekoCafePage-7bJ0VyBu.js",
+    "file": "assets/NekoCafePage-Cnt6hCTk.js",
     "name": "NekoCafePage",
     "src": "src/app/pages/NekoCafePage.jsx",
     "isDynamicEntry": true,
@@ -1437,29 +2687,29 @@
       "_rarity-tokens-i3-fv4xK.js",
       "_SparklePing-J-nLr2-B.js",
       "_HitPause-BEzg5i-7.js",
-      "_sfx-catalog-DddWdT0M.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_sfx-catalog-CfQt-gf9.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-runtime-BbOs9S9B.js"
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/NekoCafePage-DDpRDYcf.css"
     ]
   },
   "src/app/pages/NotFound.jsx": {
-    "file": "assets/NotFound-fjylnkwY.js",
+    "file": "assets/NotFound-CBzfINeC.js",
     "name": "NotFound",
     "src": "src/app/pages/NotFound.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_vendor-router-udyIeVgQ.js"
+      "_vendor-router-D8ruK48X.js"
     ]
   },
   "src/app/pages/OmikujiShrinePage.jsx": {
-    "file": "assets/OmikujiShrinePage-Z8urlaoE.js",
+    "file": "assets/OmikujiShrinePage-DcBQ_b0i.js",
     "name": "OmikujiShrinePage",
     "src": "src/app/pages/OmikujiShrinePage.jsx",
     "isDynamicEntry": true,
@@ -1467,7 +2717,7 @@
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_SubgameCanvas-CC4Wsfu1.js",
+      "_SubgameCanvas-BsOc1W5e.js",
       "_CelebrationOverlay-Bp4zKmPo.js",
       "_useTodayKey-DgwtiiG2.js",
       "_RarityAura-BCgqmSY0.js",
@@ -1475,10 +2725,10 @@
       "_SparklePing-J-nLr2-B.js",
       "_HitPause-BEzg5i-7.js",
       "_rarity-tokens-i3-fv4xK.js",
-      "_sfx-catalog-DddWdT0M.js",
+      "_sfx-catalog-CfQt-gf9.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-icons-MeSkysD6.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "dynamicImports": [
@@ -1489,7 +2739,7 @@
     ]
   },
   "src/app/pages/OnsenPage.jsx": {
-    "file": "assets/OnsenPage-C0fKTz58.js",
+    "file": "assets/OnsenPage-CSrW-bJo.js",
     "name": "OnsenPage",
     "src": "src/app/pages/OnsenPage.jsx",
     "isDynamicEntry": true,
@@ -1497,16 +2747,16 @@
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_SubgameCanvas-CC4Wsfu1.js",
-      "_QualityContext-onI2IHQC.js",
+      "_SubgameCanvas-BsOc1W5e.js",
+      "_QualityContext-B1d1SRnC.js",
       "_RarityAura-BCgqmSY0.js",
       "_rarity-tokens-i3-fv4xK.js",
       "_SparklePing-J-nLr2-B.js",
       "_HitPause-BEzg5i-7.js",
-      "_sfx-catalog-DddWdT0M.js",
+      "_sfx-catalog-CfQt-gf9.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-icons-MeSkysD6.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "dynamicImports": [
@@ -1517,7 +2767,7 @@
     ]
   },
   "src/app/pages/OrigamiStudioPage.jsx": {
-    "file": "assets/OrigamiStudioPage-DWPqi9wJ.js",
+    "file": "assets/OrigamiStudioPage-C7c6kzL1.js",
     "name": "OrigamiStudioPage",
     "src": "src/app/pages/OrigamiStudioPage.jsx",
     "isDynamicEntry": true,
@@ -1526,14 +2776,14 @@
       "_vendor-react-DMamQVB4.js",
       "index.html",
       "_ThemedScenes-UE3uJrto.js",
-      "_SubgameCanvas-CC4Wsfu1.js",
+      "_SubgameCanvas-BsOc1W5e.js",
       "_RarityAura-BCgqmSY0.js",
       "_rarity-tokens-i3-fv4xK.js",
       "_HitPause-BEzg5i-7.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "dynamicImports": [
@@ -1544,54 +2794,60 @@
     ]
   },
   "src/app/pages/PetPage.jsx": {
-    "file": "assets/PetPage-Bg_qhFwU.js",
+    "file": "assets/PetPage-CIeJnS0U.js",
     "name": "PetPage",
     "src": "src/app/pages/PetPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/economy-DVMjYxeq.css"
     ]
   },
   "src/app/pages/PracticeHub.jsx": {
-    "file": "assets/PracticeHub-DsmexcE2.js",
+    "file": "assets/PracticeHub-Dtv4Bx8X.js",
     "name": "PracticeHub",
     "src": "src/app/pages/PracticeHub.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_haru-world-activity-catalog-5ZfG2j7n.js",
-      "_haru-world-storage-Bz8JSmmG.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_daily-practice-selection-DrpLp_sx.js",
+      "_useDataHelper-BzBL4xFf.js",
+      "_useEnsureLegacyDataLoaded-9QrA_p_S.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_keys-G9tknHef.js",
+      "_lesson-filter-BJHpZyjp.js"
+    ],
+    "css": [
+      "assets/PracticeHub-BwpNvCna.css"
     ]
   },
   "src/app/pages/ProfilePage.jsx": {
-    "file": "assets/ProfilePage-B36MoNNw.js",
+    "file": "assets/ProfilePage-rcqnhd-T.js",
     "name": "ProfilePage",
     "src": "src/app/pages/ProfilePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/QuestChainPage.jsx": {
-    "file": "assets/QuestChainPage-DU9GBU5o.js",
+    "file": "assets/QuestChainPage-DVVt26bZ.js",
     "name": "QuestChainPage",
     "src": "src/app/pages/QuestChainPage.jsx",
     "isDynamicEntry": true,
@@ -1599,14 +2855,14 @@
       "_vendor-react-DMamQVB4.js",
       "_quest-chains-CiwzmCpJ.js",
       "index.html",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/RamenShopPage.jsx": {
-    "file": "assets/RamenShopPage-DHqwjzyI.js",
+    "file": "assets/RamenShopPage-sQSbb3l5.js",
     "name": "RamenShopPage",
     "src": "src/app/pages/RamenShopPage.jsx",
     "isDynamicEntry": true,
@@ -1614,16 +2870,16 @@
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_SubgameCanvas-CC4Wsfu1.js",
+      "_SubgameCanvas-BsOc1W5e.js",
       "_RarityAura-BCgqmSY0.js",
       "_rarity-tokens-i3-fv4xK.js",
       "_SparklePing-J-nLr2-B.js",
       "_HitPause-BEzg5i-7.js",
       "_ConfettiBurst-BBdPNXs5.js",
-      "_sfx-catalog-DddWdT0M.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_sfx-catalog-CfQt-gf9.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "dynamicImports": [
@@ -1634,7 +2890,7 @@
     ]
   },
   "src/app/pages/ScratchCardPage.jsx": {
-    "file": "assets/ScratchCardPage-DecVNJc7.js",
+    "file": "assets/ScratchCardPage-CSYsQJzf.js",
     "name": "ScratchCardPage",
     "src": "src/app/pages/ScratchCardPage.jsx",
     "isDynamicEntry": true,
@@ -1647,12 +2903,12 @@
       "_SparklePing-J-nLr2-B.js",
       "_HitPause-BEzg5i-7.js",
       "_rarity-tokens-i3-fv4xK.js",
-      "_sfx-catalog-DddWdT0M.js",
-      "_ModelViewer-C6Zs5y0x.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_sfx-catalog-CfQt-gf9.js",
+      "_ModelViewer-veKJAfcP.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "css": [
@@ -1660,7 +2916,7 @@
     ]
   },
   "src/app/pages/SenseiRoomPage.jsx": {
-    "file": "assets/SenseiRoomPage-BqhEZ4Lo.js",
+    "file": "assets/SenseiRoomPage-DzKxd5s9.js",
     "name": "SenseiRoomPage",
     "src": "src/app/pages/SenseiRoomPage.jsx",
     "isDynamicEntry": true,
@@ -1668,32 +2924,32 @@
       "_vendor-react-DMamQVB4.js",
       "_ThemedScenes-UE3uJrto.js",
       "index.html",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-runtime-BbOs9S9B.js"
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/Settings.jsx": {
-    "file": "assets/Settings-DT1xBx6b.js",
+    "file": "assets/Settings-Y6YA7xW_.js",
     "name": "Settings",
     "src": "src/app/pages/Settings.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_IOSGroupedList-BHK-O6Db.js",
+      "_IOSGroupedList-BoQvmsas.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-runtime-BbOs9S9B.js"
+      "_useAIKey-C2UvicNg.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/ShopPage.jsx": {
-    "file": "assets/ShopPage-BVKUgrOU.js",
+    "file": "assets/ShopPage-JRqCAOXM.js",
     "name": "ShopPage",
     "src": "src/app/pages/ShopPage.jsx",
     "isDynamicEntry": true,
@@ -1702,12 +2958,12 @@
       "index.html",
       "_EconomySceneHero-DIF2m_2x.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_cosmetic-registry-MYVlsipI.js",
-      "_ModelViewer-C6Zs5y0x.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
+      "_cosmetic-registry-xUj-XJhG.js",
+      "_ModelViewer-veKJAfcP.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "css": [
@@ -1715,37 +2971,37 @@
     ]
   },
   "src/app/pages/SkillTreePage.jsx": {
-    "file": "assets/SkillTreePage-BQUdjwuN.js",
+    "file": "assets/SkillTreePage-CSBTmPwx.js",
     "name": "SkillTreePage",
     "src": "src/app/pages/SkillTreePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-runtime-BbOs9S9B.js"
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/StoryQuestPage.jsx": {
-    "file": "assets/StoryQuestPage-LgiJyBvM.js",
+    "file": "assets/StoryQuestPage-DaRDQ2R3.js",
     "name": "StoryQuestPage",
     "src": "src/app/pages/StoryQuestPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-runtime-BbOs9S9B.js"
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/StudyRoomPage.jsx": {
-    "file": "assets/StudyRoomPage-C_jzYzRa.js",
+    "file": "assets/StudyRoomPage-jpV4ZnAy.js",
     "name": "StudyRoomPage",
     "src": "src/app/pages/StudyRoomPage.jsx",
     "isDynamicEntry": true,
@@ -1753,28 +3009,28 @@
       "_vendor-react-DMamQVB4.js",
       "index.html",
       "_empty-Bvm-mx50.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/TaikoMasterPage.jsx": {
-    "file": "assets/TaikoMasterPage-2luGsl6F.js",
+    "file": "assets/TaikoMasterPage-38jKGAZk.js",
     "name": "TaikoMasterPage",
     "src": "src/app/pages/TaikoMasterPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_vendor-icons-MeSkysD6.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-runtime-BbOs9S9B.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/TeaCeremonyPage.jsx": {
-    "file": "assets/TeaCeremonyPage-BXx3R8NK.js",
+    "file": "assets/TeaCeremonyPage-6U3UPF8G.js",
     "name": "TeaCeremonyPage",
     "src": "src/app/pages/TeaCeremonyPage.jsx",
     "isDynamicEntry": true,
@@ -1782,15 +3038,15 @@
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_SubgameCanvas-CC4Wsfu1.js",
+      "_SubgameCanvas-BsOc1W5e.js",
       "_RarityAura-BCgqmSY0.js",
       "_rarity-tokens-i3-fv4xK.js",
       "_SparklePing-J-nLr2-B.js",
       "_HitPause-BEzg5i-7.js",
-      "_sfx-catalog-DddWdT0M.js",
+      "_sfx-catalog-CfQt-gf9.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-icons-MeSkysD6.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "dynamicImports": [
@@ -1801,7 +3057,7 @@
     ]
   },
   "src/app/pages/TownPage.jsx": {
-    "file": "assets/TownPage-Dn1P362w.js",
+    "file": "assets/TownPage-C6vE3v8t.js",
     "name": "TownPage",
     "src": "src/app/pages/TownPage.jsx",
     "isDynamicEntry": true,
@@ -1809,10 +3065,10 @@
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_ajl-rewards-7kihHp0g.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_ajl-rewards-CzuMjCfG.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "dynamicImports": [
@@ -1820,7 +3076,7 @@
     ]
   },
   "src/app/pages/TrainerPage.jsx": {
-    "file": "assets/TrainerPage-C8SICy7H.js",
+    "file": "assets/TrainerPage-ZypEncIR.js",
     "name": "TrainerPage",
     "src": "src/app/pages/TrainerPage.jsx",
     "isDynamicEntry": true,
@@ -1828,18 +3084,18 @@
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-react-DMamQVB4.js",
       "index.html",
-      "_useEnsureLegacyDataLoaded-Dkt39hfj.js",
-      "_registry-_uT3Sksb.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_useEnsureLegacyDataLoaded-9QrA_p_S.js",
+      "_GodotLearningActivity-C9zY3PMS.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "dynamicImports": [
       "index.html"
     ]
   },
   "src/app/pages/TreasureHuntPage.jsx": {
-    "file": "assets/TreasureHuntPage-DB4PNRaX.js",
+    "file": "assets/TreasureHuntPage-E6RKFs_0.js",
     "name": "TreasureHuntPage",
     "src": "src/app/pages/TreasureHuntPage.jsx",
     "isDynamicEntry": true,
@@ -1848,16 +3104,16 @@
       "_vendor-react-DMamQVB4.js",
       "index.html",
       "_useTodayKey-DgwtiiG2.js",
-      "_SubgameCanvas-CC4Wsfu1.js",
+      "_SubgameCanvas-BsOc1W5e.js",
       "_RarityAura-BCgqmSY0.js",
       "_ConfettiBurst-BBdPNXs5.js",
       "_SparklePing-J-nLr2-B.js",
       "_HitPause-BEzg5i-7.js",
       "_rarity-tokens-i3-fv4xK.js",
-      "_sfx-catalog-DddWdT0M.js",
+      "_sfx-catalog-CfQt-gf9.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-icons-MeSkysD6.js",
       "_WorldSurfaceContext-4twqImdW.js"
     ],
     "dynamicImports": [
@@ -1868,7 +3124,7 @@
     ]
   },
   "src/app/pages/VillagePage.jsx": {
-    "file": "assets/VillagePage-DlKDtxo8.js",
+    "file": "assets/VillagePage-B-MNdZSP.js",
     "name": "VillagePage",
     "src": "src/app/pages/VillagePage.jsx",
     "isDynamicEntry": true,
@@ -1876,15 +3132,15 @@
       "_vendor-react-DMamQVB4.js",
       "_ThemedScenes-UE3uJrto.js",
       "index.html",
-      "_vendor-icons-MeSkysD6.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-runtime-BbOs9S9B.js"
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/ZenDojoPage.jsx": {
-    "file": "assets/ZenDojoPage-Cg_DTL2N.js",
+    "file": "assets/ZenDojoPage-DaDJ2PlA.js",
     "name": "ZenDojoPage",
     "src": "src/app/pages/ZenDojoPage.jsx",
     "isDynamicEntry": true,
@@ -1892,16 +3148,16 @@
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-react-DMamQVB4.js",
       "_ThemedScenes-UE3uJrto.js",
-      "_SubgameCanvas-CC4Wsfu1.js",
+      "_SubgameCanvas-BsOc1W5e.js",
       "_RarityAura-BCgqmSY0.js",
       "_rarity-tokens-i3-fv4xK.js",
       "_SparklePing-J-nLr2-B.js",
       "_HitPause-BEzg5i-7.js",
       "index.html",
-      "_ajl-rewards-7kihHp0g.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_ajl-rewards-CzuMjCfG.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_WorldSurfaceContext-4twqImdW.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
@@ -1913,594 +3169,629 @@
     ]
   },
   "src/app/pages/trainers/AdventureArena.jsx": {
-    "file": "assets/AdventureArena-BAOeQlY7.js",
+    "file": "assets/AdventureArena-BHR06uaj.js",
     "name": "AdventureArena",
     "src": "src/app/pages/trainers/AdventureArena.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_KanjiBattleMode-BdLbMB8I.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_KanjiBattleMode-DJI3ZIqC.js",
       "index.html",
-      "_ajl-rewards-7kihHp0g.js",
-      "_ScaffoldingLayer-DL7CNmew.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_ajl-rewards-CzuMjCfG.js",
+      "_ScaffoldingLayer-Cy3XOtVg.js",
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_QuizFeedback-CM2LtCfl.js",
-      "_useDataHelper-Cp25MioW.js",
-      "_useGameEngine-Bh2e78w0.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_useDataHelper-BzBL4xFf.js",
+      "_useGameEngine-BIQlU5HX.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
-      "_index-DREXiM2t.js",
+      "_study-results-Dja2VJiG.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
+      "_QualityContext-B1d1SRnC.js",
       "_vendor-runtime-BbOs9S9B.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_AIGameHelper-465CloKx.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
-      "_lesson-filter-CyRaViLc.js"
+      "_lesson-filter-BJHpZyjp.js"
     ],
     "css": [
       "assets/AdventureArena-A78G9r9C.css"
     ]
   },
   "src/app/pages/trainers/BossBattle/index.jsx": {
-    "file": "assets/index-B61OCQ2S.js",
+    "file": "assets/index-BiR6v5ZN.js",
     "name": "index",
     "src": "src/app/pages/trainers/BossBattle/index.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_GameplayEffects-D092olco.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_GameplayEffects-CuBmkUMo.js",
       "index.html",
-      "_useDataHelper-Cp25MioW.js",
-      "_QualityContext-onI2IHQC.js",
+      "_useDataHelper-BzBL4xFf.js",
+      "_QualityContext-B1d1SRnC.js",
       "_vendor-runtime-BbOs9S9B.js",
       "_WorldSurfaceContext-4twqImdW.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
-      "_index-DREXiM2t.js",
+      "_study-results-Dja2VJiG.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_registry-_uT3Sksb.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_lesson-filter-CyRaViLc.js"
+      "_lesson-filter-BJHpZyjp.js"
     ],
     "dynamicImports": [
-      "_vendor-three-webgpu-BdYvwAyu.js",
-      "_vendor-three-DYjRxPnd.js",
-      "_vendor-three-DYjRxPnd.js",
-      "_vendor-three-webgpu-BdYvwAyu.js",
-      "_vendor-three-webgpu-BdYvwAyu.js"
+      "_vendor-three-webgpu-BRkbFnNI.js",
+      "_vendor-three-DqkPfKji.js",
+      "_vendor-three-DqkPfKji.js",
+      "_vendor-three-webgpu-BRkbFnNI.js",
+      "_vendor-three-webgpu-BRkbFnNI.js"
     ]
   },
   "src/app/pages/trainers/ConjugationDojo.jsx": {
-    "file": "assets/ConjugationDojo-DfumwCpf.js",
+    "file": "assets/ConjugationDojo-BGPKahYC.js",
     "name": "ConjugationDojo",
     "src": "src/app/pages/trainers/ConjugationDojo.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_GameplayEffects-D092olco.js",
-      "_FlashcardMode-Dnt-Zluw.js",
-      "_AIGameHelper-465CloKx.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_GameplayEffects-CuBmkUMo.js",
+      "_FlashcardMode-DI6gik2_.js",
+      "_AIGameHelper-m985lcEs.js",
       "index.html",
       "_vendor-runtime-BbOs9S9B.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
-      "_index-DREXiM2t.js",
+      "_study-results-Dja2VJiG.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "dynamicImports": [
       "src/app/components/interactions/RhythmTrack.jsx"
     ]
   },
   "src/app/pages/trainers/DailyPractice.jsx": {
-    "file": "assets/DailyPractice-BPpv20kE.js",
+    "file": "assets/DailyPractice-8-_VEjv8.js",
     "name": "DailyPractice",
     "src": "src/app/pages/trainers/DailyPractice.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_QuizMode-Dm8U7Q5i.js",
-      "_MatchMode-Dg8wfpQN.js",
-      "_TrueFalseMode-CiGK2AZ1.js",
-      "_FlashcardMode-Dnt-Zluw.js",
-      "_useDataHelper-Cp25MioW.js",
-      "_useGrammarQuiz-Ctfk5Xcj.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_QuizMode-CRXk5EzR.js",
+      "_MatchMode-BOOTYEt-.js",
+      "_TrueFalseMode-2paQP2e3.js",
+      "_FlashcardMode-DI6gik2_.js",
+      "_useDataHelper-BzBL4xFf.js",
+      "_useGrammarQuiz-D7s3kqVV.js",
       "index.html",
-      "_index-DREXiM2t.js",
-      "_useGameEngine-Bh2e78w0.js",
+      "_daily-practice-selection-DrpLp_sx.js",
+      "_useGameEngine-BIQlU5HX.js",
+      "_index-CKRLph-U.js",
       "_empty-Bvm-mx50.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
+      "_study-results-Dja2VJiG.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
-      "_vendor-runtime-BbOs9S9B.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_AIGameHelper-465CloKx.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_adapter-L3YvGQg1.js",
+      "_keys-G9tknHef.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_QuizFeedback-CM2LtCfl.js",
-      "_ScaffoldingLayer-DL7CNmew.js",
-      "_lesson-filter-CyRaViLc.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_ScaffoldingLayer-Cy3XOtVg.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_lesson-filter-BJHpZyjp.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/DailyPractice-sZecCyff.css"
     ]
   },
   "src/app/pages/trainers/GrammarArena.jsx": {
-    "file": "assets/GrammarArena-CKNHGDAq.js",
+    "file": "assets/GrammarArena-Dff2CfXN.js",
     "name": "GrammarArena",
     "src": "src/app/pages/trainers/GrammarArena.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_SentenceBuildMode-DJ0W8D2M.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_QuizMode-Dm8U7Q5i.js",
-      "_FlashcardMode-Dnt-Zluw.js",
-      "_TrueFalseMode-CiGK2AZ1.js",
-      "_FillBlankMode-DF4kRUUS.js",
+      "_SentenceBuildMode-BnmTNP0U.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_QuizMode-CRXk5EzR.js",
+      "_FlashcardMode-DI6gik2_.js",
+      "_TrueFalseMode-2paQP2e3.js",
+      "_FillBlankMode-DBxH6XbX.js",
       "index.html",
-      "_ScaffoldingLayer-DL7CNmew.js",
-      "_QuizFeedback-CM2LtCfl.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_AIGameHelper-465CloKx.js",
-      "_useStudySession-D27mCsZ6.js",
-      "_index-DREXiM2t.js",
-      "_useDataHelper-Cp25MioW.js",
-      "_useGrammarQuiz-Ctfk5Xcj.js",
+      "_ScaffoldingLayer-Cy3XOtVg.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_useStudySession-BGfhg_BR.js",
+      "_index-CKRLph-U.js",
+      "_useDataHelper-BzBL4xFf.js",
+      "_useGrammarQuiz-D7s3kqVV.js",
+      "_adapter-L3YvGQg1.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
+      "_study-results-Dja2VJiG.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_PhaseRibbon-CByERMYi.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_PhaseRibbon-BcqktmD8.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
-      "_lesson-filter-CyRaViLc.js"
+      "_keys-G9tknHef.js",
+      "_lesson-filter-BJHpZyjp.js"
     ]
   },
   "src/app/pages/trainers/JLPTMock.jsx": {
-    "file": "assets/JLPTMock-xD32JyhX.js",
+    "file": "assets/JLPTMock-BO-w6E6n.js",
     "name": "JLPTMock",
     "src": "src/app/pages/trainers/JLPTMock.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_QuizMode-Dm8U7Q5i.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_QuizMode-CRXk5EzR.js",
       "index.html",
-      "_useDataHelper-Cp25MioW.js",
-      "_useGrammarQuiz-Ctfk5Xcj.js",
+      "_useDataHelper-BzBL4xFf.js",
+      "_useGrammarQuiz-D7s3kqVV.js",
+      "_adapter-L3YvGQg1.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
-      "_index-DREXiM2t.js",
+      "_study-results-Dja2VJiG.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
-      "_vendor-runtime-BbOs9S9B.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_AIGameHelper-465CloKx.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_QuizFeedback-CM2LtCfl.js",
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_lesson-filter-CyRaViLc.js"
+      "_lesson-filter-BJHpZyjp.js"
     ]
   },
   "src/app/pages/trainers/KanjiAcademy.jsx": {
-    "file": "assets/KanjiAcademy-CP-HEtwT.js",
+    "file": "assets/KanjiAcademy-fo0-0KMg.js",
     "name": "KanjiAcademy",
     "src": "src/app/pages/trainers/KanjiAcademy.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_FlashcardMode-Dnt-Zluw.js",
-      "_QuizMode-Dm8U7Q5i.js",
-      "_MatchMode-Dg8wfpQN.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_FlashcardMode-DI6gik2_.js",
+      "_QuizMode-CRXk5EzR.js",
+      "_MatchMode-BOOTYEt-.js",
       "index.html",
-      "_useStudySession-D27mCsZ6.js",
-      "_ScaffoldingLayer-DL7CNmew.js",
-      "_QuizFeedback-CM2LtCfl.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_index-DREXiM2t.js",
-      "_KanjiBattleMode-BdLbMB8I.js",
-      "_useDataHelper-Cp25MioW.js",
+      "_useStudySession-BGfhg_BR.js",
+      "_ScaffoldingLayer-Cy3XOtVg.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_index-CKRLph-U.js",
+      "_KanjiBattleMode-DJI3ZIqC.js",
+      "_useDataHelper-BzBL4xFf.js",
+      "_adapter-L3YvGQg1.js",
       "_vendor-runtime-BbOs9S9B.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
+      "_study-results-Dja2VJiG.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_AIGameHelper-465CloKx.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_ajl-rewards-7kihHp0g.js",
+      "_keys-G9tknHef.js",
+      "_ajl-rewards-CzuMjCfG.js",
       "_vendor-motion-CRpfP5tD.js",
-      "_lesson-filter-CyRaViLc.js"
+      "_lesson-filter-BJHpZyjp.js"
     ],
     "dynamicImports": [
       "src/app/components/interactions/StrokeCanvas.jsx"
     ]
   },
   "src/app/pages/trainers/ListeningLab.jsx": {
-    "file": "assets/ListeningLab-DCeBSG4m.js",
+    "file": "assets/ListeningLab-k1WGcgv6.js",
     "name": "ListeningLab",
     "src": "src/app/pages/trainers/ListeningLab.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_GameplayEffects-D092olco.js",
-      "_QuizMode-Dm8U7Q5i.js",
-      "_useDataHelper-Cp25MioW.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_GameplayEffects-CuBmkUMo.js",
+      "_QuizMode-CRXk5EzR.js",
+      "_LessonIllustration-CNVI4p03.js",
+      "_useDataHelper-BzBL4xFf.js",
       "index.html",
-      "_useGameEngine-Bh2e78w0.js",
-      "_QualityContext-onI2IHQC.js",
+      "_n4-reference-illustrations-CMcpjO8O.js",
+      "_adapter-L3YvGQg1.js",
+      "_useGameEngine-BIQlU5HX.js",
+      "_QualityContext-B1d1SRnC.js",
       "_vendor-runtime-BbOs9S9B.js",
+      "_scripts-n4-CT-HHwBu.js",
+      "_vendor-router-D8ruK48X.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
-      "_index-DREXiM2t.js",
+      "_study-results-Dja2VJiG.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_registry-_uT3Sksb.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_AIGameHelper-465CloKx.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_QuizFeedback-CM2LtCfl.js",
-      "_lesson-filter-CyRaViLc.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_lesson-filter-BJHpZyjp.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "dynamicImports": [
       "src/app/components/interactions/VoiceShadowing.jsx"
     ],
     "css": [
-      "assets/ListeningLab-DMV_LKAe.css"
+      "assets/ListeningLab-6q1VBhfy.css"
     ]
   },
   "src/app/pages/trainers/MindTricks.jsx": {
-    "file": "assets/MindTricks-HNmnPa3s.js",
+    "file": "assets/MindTricks-DYCkWN3-.js",
     "name": "MindTricks",
     "src": "src/app/pages/trainers/MindTricks.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_QuizMode-Dm8U7Q5i.js",
-      "_MatchMode-Dg8wfpQN.js",
-      "_useDataHelper-Cp25MioW.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_QuizMode-CRXk5EzR.js",
+      "_MatchMode-BOOTYEt-.js",
+      "_useDataHelper-BzBL4xFf.js",
       "index.html",
-      "_useGameEngine-Bh2e78w0.js",
+      "_adapter-L3YvGQg1.js",
+      "_useGameEngine-BIQlU5HX.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
-      "_index-DREXiM2t.js",
+      "_study-results-Dja2VJiG.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
-      "_vendor-runtime-BbOs9S9B.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_AIGameHelper-465CloKx.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_QuizFeedback-CM2LtCfl.js",
-      "_ScaffoldingLayer-DL7CNmew.js",
-      "_lesson-filter-CyRaViLc.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_ScaffoldingLayer-Cy3XOtVg.js",
+      "_lesson-filter-BJHpZyjp.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/MindTricks-DgSOWZmw.css"
     ]
   },
   "src/app/pages/trainers/MinnaLessons.jsx": {
-    "file": "assets/MinnaLessons-AMxivE8m.js",
+    "file": "assets/MinnaLessons-DzBvkZbm.js",
     "name": "MinnaLessons",
     "src": "src/app/pages/trainers/MinnaLessons.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_FlashcardMode-Dnt-Zluw.js",
-      "_QuizMode-Dm8U7Q5i.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_FlashcardMode-DI6gik2_.js",
+      "_QuizMode-CRXk5EzR.js",
       "index.html",
+      "_adapter-L3YvGQg1.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
-      "_index-DREXiM2t.js",
+      "_study-results-Dja2VJiG.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
-      "_vendor-runtime-BbOs9S9B.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_AIGameHelper-465CloKx.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
-      "_QuizFeedback-CM2LtCfl.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_QuizFeedback-C2r8f1eS.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/pages/trainers/ParticleDojo/index.jsx": {
-    "file": "assets/index-eQXLJlSe.js",
+    "file": "assets/index-C4UmVu61.js",
     "name": "index",
     "src": "src/app/pages/trainers/ParticleDojo/index.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
+      "_TrainerTopBar-DMCUXGBV.js",
       "index.html",
-      "_useGrammarQuiz-Ctfk5Xcj.js",
-      "_AIGameHelper-465CloKx.js",
-      "_SentenceBuildMode-DJ0W8D2M.js",
+      "_useGrammarQuiz-D7s3kqVV.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_SentenceBuildMode-BnmTNP0U.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
-      "_index-DREXiM2t.js",
+      "_study-results-Dja2VJiG.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
+      "_QualityContext-B1d1SRnC.js",
       "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ]
   },
   "src/app/pages/trainers/PuzzleWorld.jsx": {
-    "file": "assets/PuzzleWorld-C02Xkj47.js",
+    "file": "assets/PuzzleWorld-DgJM0AxV.js",
     "name": "PuzzleWorld",
     "src": "src/app/pages/trainers/PuzzleWorld.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_useDataHelper-Cp25MioW.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_useDataHelper-BzBL4xFf.js",
       "index.html",
-      "_useGameEngine-Bh2e78w0.js",
+      "_useGameEngine-BIQlU5HX.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
-      "_index-DREXiM2t.js",
+      "_study-results-Dja2VJiG.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_lesson-filter-BJHpZyjp.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_lesson-filter-CyRaViLc.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/PuzzleWorld-B1ACQWwV.css"
     ]
   },
   "src/app/pages/trainers/ReadingRoom.jsx": {
-    "file": "assets/ReadingRoom-D7cXTWpi.js",
+    "file": "assets/ReadingRoom-BNjGBSzg.js",
     "name": "ReadingRoom",
     "src": "src/app/pages/trainers/ReadingRoom.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_QuizMode-Dm8U7Q5i.js",
-      "_useDataHelper-Cp25MioW.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_QuizMode-CRXk5EzR.js",
+      "_useDataHelper-BzBL4xFf.js",
+      "_adapter-L3YvGQg1.js",
+      "_useGameEngine-BIQlU5HX.js",
       "index.html",
-      "_useGameEngine-Bh2e78w0.js",
+      "_LessonIllustration-CNVI4p03.js",
+      "_n4-reference-illustrations-CMcpjO8O.js",
+      "_passages-n4-C4gYh1pi.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
-      "_index-DREXiM2t.js",
+      "_study-results-Dja2VJiG.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
-      "_vendor-runtime-BbOs9S9B.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_AIGameHelper-465CloKx.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_QuizFeedback-CM2LtCfl.js",
-      "_lesson-filter-CyRaViLc.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_lesson-filter-BJHpZyjp.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
-      "assets/ReadingRoom-CxaPVclh.css"
+      "assets/ReadingRoom-DYG2qofM.css"
     ]
   },
   "src/app/pages/trainers/StoryMode.jsx": {
-    "file": "assets/StoryMode-47EkTUou.js",
+    "file": "assets/StoryMode-DzAyeDze.js",
     "name": "StoryMode",
     "src": "src/app/pages/trainers/StoryMode.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_QuizMode-Dm8U7Q5i.js",
-      "_useDataHelper-Cp25MioW.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_QuizMode-CRXk5EzR.js",
+      "_adapter-L3YvGQg1.js",
+      "_useDataHelper-BzBL4xFf.js",
       "index.html",
-      "_useGameEngine-Bh2e78w0.js",
+      "_useGameEngine-BIQlU5HX.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
-      "_index-DREXiM2t.js",
+      "_study-results-Dja2VJiG.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_QualityContext-onI2IHQC.js",
-      "_registry-_uT3Sksb.js",
-      "_vendor-runtime-BbOs9S9B.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_AIGameHelper-465CloKx.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_QuizFeedback-CM2LtCfl.js",
-      "_lesson-filter-CyRaViLc.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_lesson-filter-BJHpZyjp.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/StoryMode-B4orAei6.css"
     ]
   },
   "src/app/pages/trainers/VocabDojo.jsx": {
-    "file": "assets/VocabDojo-ClQusxqQ.js",
+    "file": "assets/VocabDojo-BkfEwg0d.js",
     "name": "VocabDojo",
     "src": "src/app/pages/trainers/VocabDojo.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_TrainerTopBar-CAvV_6Pe.js",
-      "_useScoreEngine-DxNWmRgg.js",
-      "_FlashcardMode-Dnt-Zluw.js",
-      "_QuizMode-Dm8U7Q5i.js",
-      "_MatchMode-Dg8wfpQN.js",
-      "_useStudySession-D27mCsZ6.js",
+      "_TrainerTopBar-DMCUXGBV.js",
+      "_useScoreEngine-BxvjdOnA.js",
+      "_FlashcardMode-DI6gik2_.js",
+      "_QuizMode-CRXk5EzR.js",
+      "_MatchMode-BOOTYEt-.js",
+      "_useStudySession-BGfhg_BR.js",
       "index.html",
-      "_FillBlankMode-DF4kRUUS.js",
-      "_TrueFalseMode-CiGK2AZ1.js",
-      "_ScaffoldingLayer-DL7CNmew.js",
-      "_useDataHelper-Cp25MioW.js",
-      "_ModeResultsScreen-Bo-u20lA.js",
-      "_index-DREXiM2t.js",
+      "_FillBlankMode-DBxH6XbX.js",
+      "_TrueFalseMode-2paQP2e3.js",
+      "_ScaffoldingLayer-Cy3XOtVg.js",
+      "_useDataHelper-BzBL4xFf.js",
+      "_ModeResultsScreen-C81bX9sI.js",
+      "_index-CKRLph-U.js",
       "_vendor-runtime-BbOs9S9B.js",
       "_WorldSurfaceContext-4twqImdW.js",
-      "_useGameEngine-Bh2e78w0.js",
-      "_QualityContext-onI2IHQC.js",
-      "_AIGameHelper-465CloKx.js",
+      "_useGameEngine-BIQlU5HX.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_AIGameHelper-m985lcEs.js",
+      "_adapter-L3YvGQg1.js",
       "_useDialogFocus-DDCOraXF.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_empty-Bvm-mx50.js",
       "_HitPause-BEzg5i-7.js",
-      "_study-results-B4gud3j9.js",
+      "_study-results-Dja2VJiG.js",
       "_quest-chains-CiwzmCpJ.js",
-      "_registry-_uT3Sksb.js",
-      "_PhaseRibbon-BcqktmD8.js",
-      "_QuizFeedback-CM2LtCfl.js",
+      "_PhaseRibbon-CByERMYi.js",
+      "_QuizFeedback-C2r8f1eS.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_lesson-filter-CyRaViLc.js",
-      "_useAIKey-us_vhYUQ.js",
-      "_client-fWjULwdk.js",
+      "_lesson-filter-BJHpZyjp.js",
+      "_keys-G9tknHef.js",
+      "_useAIKey-C2UvicNg.js",
+      "_client-BCcoL5SF.js",
       "_api-BAg1LJRR.js"
     ],
     "dynamicImports": [
-      "_vendor-three-DYjRxPnd.js"
+      "_vendor-three-DqkPfKji.js"
     ],
     "css": [
       "assets/VocabDojo-CbrRXWTs.css"
     ]
   },
   "src/app/services/ai.js": {
-    "file": "assets/ai-D7JhZZWA.js",
+    "file": "assets/ai-PdB2ppom.js",
     "name": "ai",
     "src": "src/app/services/ai.js",
     "isDynamicEntry": true,
     "imports": [
-      "_client-fWjULwdk.js",
+      "_client-BCcoL5SF.js",
       "index.html",
       "_api-BAg1LJRR.js",
       "_vendor-react-DMamQVB4.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
+    ]
+  },
+  "src/app/services/godot-learning-questions.js": {
+    "file": "assets/godot-learning-questions-B8gzrEGi.js",
+    "name": "godot-learning-questions",
+    "src": "src/app/services/godot-learning-questions.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_passages-n4-C4gYh1pi.js",
+      "_scripts-n4-CT-HHwBu.js",
+      "_adapter-L3YvGQg1.js",
+      "index.html",
+      "_vendor-react-DMamQVB4.js",
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-runtime-BbOs9S9B.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_keys-G9tknHef.js"
     ]
   },
   "src/app/world3d/components/ModelViewerRenderer.jsx": {
-    "file": "assets/ModelViewerRenderer-BObIbk_2.js",
+    "file": "assets/ModelViewerRenderer-Dg0hXpoJ.js",
     "name": "ModelViewerRenderer",
     "src": "src/app/world3d/components/ModelViewerRenderer.jsx",
     "isDynamicEntry": true,
@@ -2508,49 +3799,49 @@
       "_vendor-react-DMamQVB4.js",
       "_vendor-runtime-BbOs9S9B.js",
       "_WorldSurfaceContext-4twqImdW.js",
-      "_feature-3d-BsCVfJIV.js",
-      "_vendor-three-DYjRxPnd.js"
+      "_feature-3d-DXpjyCOM.js",
+      "_vendor-three-DqkPfKji.js"
     ],
     "dynamicImports": [
       "src/app/world3d/core/SceneContainerRenderer.jsx"
     ]
   },
   "src/app/world3d/core/SceneContainerRenderer.jsx": {
-    "file": "assets/SceneContainerRenderer-DWmlHIt3.js",
+    "file": "assets/SceneContainerRenderer-DqCUM5sE.js",
     "name": "SceneContainerRenderer",
     "src": "src/app/world3d/core/SceneContainerRenderer.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "_WorldSurfaceContext-4twqImdW.js",
-      "_feature-3d-BsCVfJIV.js",
-      "_QualityContext-onI2IHQC.js",
-      "_VisibilityPauseBinder-OX2mp4L5.js",
-      "_vendor-three-DYjRxPnd.js",
+      "_feature-3d-DXpjyCOM.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_VisibilityPauseBinder-evK5BXOG.js",
+      "_vendor-three-DqkPfKji.js",
       "index.html",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/world3d/scenes/common/SubgameCanvasRenderer.jsx": {
-    "file": "assets/SubgameCanvasRenderer-Dvufnqji.js",
+    "file": "assets/SubgameCanvasRenderer-DkpL-Z20.js",
     "name": "SubgameCanvasRenderer",
     "src": "src/app/world3d/scenes/common/SubgameCanvasRenderer.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
       "_WorldSurfaceContext-4twqImdW.js",
-      "_feature-3d-BsCVfJIV.js",
-      "_QualityContext-onI2IHQC.js",
-      "_VisibilityPauseBinder-OX2mp4L5.js",
-      "_vendor-three-DYjRxPnd.js",
+      "_feature-3d-DXpjyCOM.js",
+      "_QualityContext-B1d1SRnC.js",
+      "_VisibilityPauseBinder-evK5BXOG.js",
+      "_vendor-three-DqkPfKji.js",
       "index.html",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/app/world3d/scenes/subgame-kendo/KendoDojoScene.jsx": {
@@ -2590,14 +3881,14 @@
     ]
   },
   "src/app/world3d/scenes/subgame-onsen/OnsenScene.jsx": {
-    "file": "assets/OnsenScene-ByaXdmY9.js",
+    "file": "assets/OnsenScene-DImU-uHk.js",
     "name": "OnsenScene",
     "src": "src/app/world3d/scenes/subgame-onsen/OnsenScene.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-react-DMamQVB4.js",
-      "_feature-3d-BsCVfJIV.js",
-      "_vendor-three-DYjRxPnd.js"
+      "_feature-3d-DXpjyCOM.js",
+      "_vendor-three-DqkPfKji.js"
     ]
   },
   "src/app/world3d/scenes/subgame-origami/OrigamiStudioScene.jsx": {
@@ -2664,18 +3955,18 @@
     "isDynamicEntry": true
   },
   "src/data/loader.js": {
-    "file": "assets/loader-CjPfdIFC.js",
+    "file": "assets/loader-BXDX_AKk.js",
     "name": "loader",
     "src": "src/data/loader.js",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-runtime-BbOs9S9B.js",
       "index.html",
-      "_lesson-filter-CyRaViLc.js",
+      "_lesson-filter-BJHpZyjp.js",
       "_vendor-react-DMamQVB4.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-router-D8ruK48X.js",
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "dynamicImports": [
       "src/data/kanji.v2.json",
@@ -2705,79 +3996,79 @@
     "isDynamicEntry": true
   },
   "src/features/bookmarks.js": {
-    "file": "assets/bookmarks-CPXrxiEZ.js",
+    "file": "assets/bookmarks-wCYeTX0M.js",
     "name": "bookmarks",
     "src": "src/features/bookmarks.js",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "_vendor-react-DMamQVB4.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_ToolsPanel-DVKf06Y4.js",
-      "_IOSGroupedList-BHK-O6Db.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_ToolsPanel-BylBgm7V.js",
+      "_IOSGroupedList-BoQvmsas.js"
     ],
     "css": [
       "assets/toast-GCW1Wd_t.css"
     ]
   },
   "src/features/game-hints.js": {
-    "file": "assets/game-hints-BIuK91t0.js",
+    "file": "assets/game-hints-Cd5kRDM5.js",
     "name": "game-hints",
     "src": "src/features/game-hints.js",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
       "_vendor-react-DMamQVB4.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
       "assets/toast-GCW1Wd_t.css"
     ]
   },
   "src/features/study-tools.js": {
-    "file": "assets/study-tools-7Z2FX-co.js",
+    "file": "assets/study-tools-Dxn4S8_9.js",
     "name": "study-tools",
     "src": "src/features/study-tools.js",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_ToolsPanel-DVKf06Y4.js",
-      "_toast-DEahGrhn.js",
+      "_ToolsPanel-BylBgm7V.js",
+      "_toast-B9ZTX-11.js",
       "src/features/bookmarks.js",
-      "_lesson-filter-CyRaViLc.js",
+      "_lesson-filter-BJHpZyjp.js",
       "_vendor-react-DMamQVB4.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_IOSGroupedList-BHK-O6Db.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_IOSGroupedList-BoQvmsas.js"
     ],
     "css": [
       "assets/toast-GCW1Wd_t.css"
     ]
   },
   "src/features/todo-ai.js": {
-    "file": "assets/todo-ai-BbKosF0U.js",
+    "file": "assets/todo-ai-B4xj-bnO.js",
     "name": "todo-ai",
     "src": "src/features/todo-ai.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "src/features/bookmarks.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -2785,20 +4076,20 @@
     ]
   },
   "src/features/todo-analytics.js": {
-    "file": "assets/todo-analytics-DFzjCsRP.js",
+    "file": "assets/todo-analytics-BsUtSGjU.js",
     "name": "todo-analytics",
     "src": "src/features/todo-analytics.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "src/features/bookmarks.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -2806,20 +4097,20 @@
     ]
   },
   "src/features/todo-audio.js": {
-    "file": "assets/todo-audio-C1pMbSmC.js",
+    "file": "assets/todo-audio-3bHHezlh.js",
     "name": "todo-audio",
     "src": "src/features/todo-audio.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "src/features/tts.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -2827,18 +4118,18 @@
     ]
   },
   "src/features/todo-content.js": {
-    "file": "assets/todo-content-C9obJzLe.js",
+    "file": "assets/todo-content-bEmKk3gW.js",
     "name": "todo-content",
     "src": "src/features/todo-content.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -2846,37 +4137,38 @@
     ]
   },
   "src/features/todo-culture.js": {
-    "file": "assets/todo-culture-CjoTts6H.js",
+    "file": "assets/todo-culture-D0LXHKcs.js",
     "name": "todo-culture",
     "src": "src/features/todo-culture.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/features/todo-daily.js": {
-    "file": "assets/todo-daily-CKQMKscy.js",
+    "file": "assets/todo-daily-DJBsTn2r.js",
     "name": "todo-daily",
     "src": "src/features/todo-daily.js",
     "isDynamicEntry": true,
     "imports": [
-      "_legacy-tool-assessment-BVcKwGKj.js",
-      "_ToolsPanel-DVKf06Y4.js",
+      "_legacy-tool-assessment-Ch6-WUEb.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
-      "_index-DREXiM2t.js",
+      "_toast-B9ZTX-11.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -2884,43 +4176,43 @@
     ]
   },
   "src/features/todo-extended2.js": {
-    "file": "assets/todo-extended2-zENBE1FS.js",
+    "file": "assets/todo-extended2-Ds9VWe64.js",
     "name": "todo-extended2",
     "src": "src/features/todo-extended2.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
       "src/features/bookmarks.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js",
-      "_toast-DEahGrhn.js"
+      "_toast-B9ZTX-11.js"
     ],
     "css": [
       "assets/toast-GCW1Wd_t.css"
     ]
   },
   "src/features/todo-flashcards.js": {
-    "file": "assets/todo-flashcards-B4U1rCYF.js",
+    "file": "assets/todo-flashcards-jqbI49el.js",
     "name": "todo-flashcards",
     "src": "src/features/todo-flashcards.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
-      "_lesson-filter-CyRaViLc.js",
+      "_toast-B9ZTX-11.js",
+      "_lesson-filter-BJHpZyjp.js",
       "src/features/tts.js",
       "src/features/bookmarks.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -2928,36 +4220,36 @@
     ]
   },
   "src/features/todo-immersion.js": {
-    "file": "assets/todo-immersion-BVrk5Bk5.js",
+    "file": "assets/todo-immersion-DMfq3chR.js",
     "name": "todo-immersion",
     "src": "src/features/todo-immersion.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/features/todo-jlptprep.js": {
-    "file": "assets/todo-jlptprep-COkdCy29.js",
+    "file": "assets/todo-jlptprep-NGM0zDNS.js",
     "name": "todo-jlptprep",
     "src": "src/features/todo-jlptprep.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "src/features/bookmarks.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -2965,19 +4257,19 @@
     ]
   },
   "src/features/todo-reading.js": {
-    "file": "assets/todo-reading-Cye3uVDl.js",
+    "file": "assets/todo-reading-DaXbG43z.js",
     "name": "todo-reading",
     "src": "src/features/todo-reading.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -2985,35 +4277,35 @@
     ]
   },
   "src/features/todo-reference.js": {
-    "file": "assets/todo-reference-DO8CrinE.js",
+    "file": "assets/todo-reference-BAYzrTWY.js",
     "name": "todo-reference",
     "src": "src/features/todo-reference.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/features/todo-settings.js": {
-    "file": "assets/todo-settings-D1Ip5hB6.js",
+    "file": "assets/todo-settings-yVSBhqFP.js",
     "name": "todo-settings",
     "src": "src/features/todo-settings.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -3021,19 +4313,19 @@
     ]
   },
   "src/features/todo-sharing.js": {
-    "file": "assets/todo-sharing-DJZka11i.js",
+    "file": "assets/todo-sharing-3pQrP6MT.js",
     "name": "todo-sharing",
     "src": "src/features/todo-sharing.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -3041,21 +4333,22 @@
     ]
   },
   "src/features/todo-smart.js": {
-    "file": "assets/todo-smart-D2p_uRWD.js",
+    "file": "assets/todo-smart-spoeVWV3.js",
     "name": "todo-smart",
     "src": "src/features/todo-smart.js",
     "isDynamicEntry": true,
     "imports": [
-      "_legacy-tool-assessment-BVcKwGKj.js",
-      "_ToolsPanel-DVKf06Y4.js",
+      "_legacy-tool-assessment-Ch6-WUEb.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
-      "_index-DREXiM2t.js",
+      "_toast-B9ZTX-11.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -3063,20 +4356,20 @@
     ]
   },
   "src/features/todo-smart2.js": {
-    "file": "assets/todo-smart2-BmEQWXKj.js",
+    "file": "assets/todo-smart2-Cf4L7Xl4.js",
     "name": "todo-smart2",
     "src": "src/features/todo-smart2.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "src/features/tts.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -3084,19 +4377,19 @@
     ]
   },
   "src/features/todo-ux.js": {
-    "file": "assets/todo-ux-CouTg5km.js",
+    "file": "assets/todo-ux-HxyPqQt1.js",
     "name": "todo-ux",
     "src": "src/features/todo-ux.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -3104,19 +4397,19 @@
     ]
   },
   "src/features/todo-writing.js": {
-    "file": "assets/todo-writing-BlOn0oHW.js",
+    "file": "assets/todo-writing-B90awK1R.js",
     "name": "todo-writing",
     "src": "src/features/todo-writing.js",
     "isDynamicEntry": true,
     "imports": [
-      "_ToolsPanel-DVKf06Y4.js",
+      "_ToolsPanel-BylBgm7V.js",
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "_vendor-react-DMamQVB4.js",
-      "_IOSGroupedList-BHK-O6Db.js",
-      "_vendor-icons-MeSkysD6.js",
+      "_IOSGroupedList-BoQvmsas.js",
+      "_vendor-icons-DMD1brv6.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-supabase-DTEAj5J1.js"
     ],
     "css": [
@@ -3124,61 +4417,62 @@
     ]
   },
   "src/features/tts.js": {
-    "file": "assets/tts-BjQEOaCh.js",
+    "file": "assets/tts-BjD0PINi.js",
     "name": "tts",
     "src": "src/features/tts.js",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
       "_vendor-react-DMamQVB4.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js"
     ]
   },
   "src/games/quiz.js": {
-    "file": "assets/quiz-59C7KyZd.js",
+    "file": "assets/quiz-C2UchGgf.js",
     "name": "quiz",
     "src": "src/games/quiz.js",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
       "src/features/tts.js",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "src/features/game-hints.js",
-      "_game-feedback-BZyNsKsq.js",
+      "_game-feedback-ByhtUGc2.js",
       "_vendor-react-DMamQVB4.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_ToolsPanel-DVKf06Y4.js",
-      "_IOSGroupedList-BHK-O6Db.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_ToolsPanel-BylBgm7V.js",
+      "_IOSGroupedList-BoQvmsas.js"
     ],
     "css": [
       "assets/toast-GCW1Wd_t.css"
     ]
   },
   "src/games/speed-memory.js": {
-    "file": "assets/speed-memory-CDONYC01.js",
+    "file": "assets/speed-memory-X2A2GWfT.js",
     "name": "speed-memory",
     "src": "src/games/speed-memory.js",
     "isDynamicEntry": true,
     "imports": [
-      "_legacy-tool-assessment-BVcKwGKj.js",
+      "_legacy-tool-assessment-Ch6-WUEb.js",
       "index.html",
-      "_toast-DEahGrhn.js",
+      "_toast-B9ZTX-11.js",
       "src/features/game-hints.js",
-      "_game-feedback-BZyNsKsq.js",
-      "_index-DREXiM2t.js",
+      "_game-feedback-ByhtUGc2.js",
+      "_index-CKRLph-U.js",
+      "_keys-G9tknHef.js",
       "_vendor-react-DMamQVB4.js",
-      "_vendor-supabase-DTEAj5J1.js",
-      "_vendor-router-udyIeVgQ.js",
+      "_vendor-router-D8ruK48X.js",
       "_vendor-runtime-BbOs9S9B.js",
-      "_vendor-icons-MeSkysD6.js",
-      "_ToolsPanel-DVKf06Y4.js",
-      "_IOSGroupedList-BHK-O6Db.js"
+      "_vendor-icons-DMD1brv6.js",
+      "_vendor-supabase-DTEAj5J1.js",
+      "_ToolsPanel-BylBgm7V.js",
+      "_IOSGroupedList-BoQvmsas.js"
     ],
     "css": [
       "assets/toast-GCW1Wd_t.css"
