@@ -1,0 +1,184 @@
+main[data-practice-entry="compact"] .n4-page-intro {
+  margin: 0;
+}
+
+main[data-practice-entry="compact"] .n4-page-intro h1 {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  line-height: 1.2;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .5rem;
+  padding: clamp(.9rem, 4vw, 1.75rem);
+  color: #fff5df;
+  background: linear-gradient(90deg, #142c28 15%, #142c28ef 49%, #142c2894),
+    #142c28 url('./a-quiet-park-DCQgJXPM.webp') center 60% / cover;
+  border-color: #395e52;
+  border-radius: 1.25rem;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket__eyebrow {
+  color: #faded0;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket__eyebrow > span:first-child {
+  display: inline;
+  width: auto;
+  aspect-ratio: auto;
+  color: inherit;
+  background: none;
+  font: inherit;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket__content h2 {
+  margin: 0;
+  color: #fff7e4;
+  font-size: clamp(1.3rem, 4vw, 2rem);
+  line-height: 1.2;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket__actions {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  gap: .4rem;
+  margin-block-start: .35rem;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket__cta {
+  width: auto;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-btn {
+  min-width: 0;
+  min-height: 44px;
+  padding-inline: .65rem;
+  white-space: normal;
+  text-align: center;
+  font-size: .875rem;
+  line-height: 1.3;
+  box-shadow: none;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-godot-study-entry.n4-btn-primary {
+  background: #ffe2a7;
+  border-color: #ffe2a7;
+  color: #243022;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-godot-study-entry.n4-btn-primary:hover:not(:disabled) {
+  background: #fff0c8;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-btn-ghost {
+  border: 1px solid #e8dabd;
+  background: #172e29;
+  color: #fff5df;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-btn-ghost:hover:not(:disabled) {
+  background: #28483b;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket .n4-practice-ticket__status {
+  margin: 0;
+  color: #fff5df;
+  font-size: .875rem;
+}
+
+main[data-practice-entry="compact"] :is(.n4-practice-more, .n4-godot-advanced) {
+  min-width: 0;
+  border: 1px solid var(--ui-divider, var(--n4-border));
+  border-radius: 12px;
+  background: var(--ui-surface, var(--n4-bg-card));
+}
+
+main[data-practice-entry="compact"] :is(.n4-practice-more, .n4-godot-advanced) > summary {
+  min-height: 44px;
+  padding: .75rem 1rem;
+  color: var(--ui-text, var(--n4-text));
+  font-size: .9rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.n4-godot-advanced__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  padding: 0 .85rem .85rem;
+}
+
+main[data-practice-entry="compact"] .n4-practice-more__body {
+  display: block;
+  padding: 0 1rem 1rem;
+  border: 0;
+  background: none;
+}
+
+main[data-practice-entry="compact"] .n4-subject-arcade__nav.n4-practice-more__body {
+  display: flex;
+}
+
+main[data-practice-entry="compact"] .n4-practice-more__body > p {
+  margin: 0 0 .75rem;
+}
+
+main[data-practice-entry="compact"] .n4-practice-ticket__facts {
+  margin: 0;
+}
+
+main[data-practice-entry="compact"] .n4-practice-record .n4-today-card {
+  box-shadow: none;
+}
+
+@media (max-width: 767px) {
+  main[data-practice-entry="compact"].n4-practice-hub {
+    width: calc(100% - 24px);
+    gap: .625rem;
+    padding-block: 16px;
+  }
+
+  main[data-practice-entry="compact"] .n4-practice-ticket {
+    gap: .35rem;
+  }
+}
+/* ── TodayJourneyCard empty-state compaction ────────────────────────
+   Scoped to .n4-today-card.is-empty only — nonempty, loading, error
+   and unavailable states are untouched. Spacing/sizing with existing
+   tokens so light and dark keep working. ─────────────────────────── */
+
+.n4-today-card.is-empty {
+  padding: var(--space-4, 16px) var(--space-4, 16px);
+}
+
+.n4-today-card.is-empty .n4-today-card__title {
+  margin: 2px 0 0;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.n4-today-card.is-empty .n4-today-card__sources {
+  margin-top: 8px;
+}
+
+.n4-today-card.is-empty .n4-today-card__sources-summary {
+  cursor: pointer;
+  padding: 6px 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ui-text-muted, var(--n4-text-muted, inherit));
+  min-height: 32px;
+}
+
+.n4-today-card.is-empty .n4-today-card__sources[open] .n4-today-card__sources-summary {
+  padding-bottom: 2px;
+}
+
+.n4-today-card.is-empty .n4-today-card__sources .n4-today-card__grid {
+  margin-top: 6px;
+}
