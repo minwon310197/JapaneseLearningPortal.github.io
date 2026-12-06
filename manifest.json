@@ -1,7 +1,7 @@
 {
   "name": "Haru World",
   "short_name": "Haru",
-  "start_url": "./#/",
+  "start_url": "./#/content",
   "display": "fullscreen",
   "orientation": "landscape",
   "background_color": "#152627",
