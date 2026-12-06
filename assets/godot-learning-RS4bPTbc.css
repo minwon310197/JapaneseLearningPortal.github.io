@@ -1,0 +1,1065 @@
+.n4-godot-learning-launcher {
+  margin-block: 0.65rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.n4-godot-learning-launcher > button {
+  min-height: 44px;
+}
+
+.n4-godot-study-entry {
+  min-height: 44px;
+}
+
+.n4-godot-trainer-entry {
+  display: flex;
+  justify-content: flex-end;
+  width: min(100%, 72rem);
+  box-sizing: border-box;
+  margin-inline: auto;
+  padding: .6rem clamp(.8rem, 4vw, 1.5rem) 0;
+}
+
+.n4-arranged-panel.n4-godot-native-entry {
+  display: grid;
+  align-items: start;
+  gap: .6rem;
+  padding: clamp(.85rem, 3vw, 1.5rem);
+}
+
+.n4-godot-native-entry > :is(h1, p) {
+  margin: 0;
+}
+
+.n4-godot-native-entry > h1 {
+  font-size: clamp(1.35rem, 4vw, 1.9rem);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.n4-godot-native-entry > :is(nav, div) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+}
+
+.n4-godot-native-entry > :is(nav, div) > .n4-btn {
+  min-height: 44px;
+}
+
+.n4-godot-back {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  min-height: 44px;
+  color: inherit;
+  font-weight: 650;
+}
+
+.n4-godot-mode-nav details {
+  flex-basis: 100%;
+}
+
+.n4-godot-mode-nav details div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+
+.n4-godot-mode-nav details a {
+  min-height: 44px;
+}
+
+.n4-godot-mode-nav summary,
+.n4-godot-web-mode summary {
+  min-height: 44px;
+  padding-block: .6rem;
+  width: fit-content;
+  cursor: pointer;
+}
+
+.n4-godot-native-entry .n4-btn {
+  padding-inline: .7rem;
+  white-space: normal;
+}
+
+.n4-ml-godot {
+  margin-block: .75rem;
+}
+
+.n4-godot-story-entry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .6rem;
+  padding-block: .5rem 1rem;
+}
+
+.n4-godot-story-entry label {
+  display: grid;
+  flex: 1 1 12rem;
+  gap: .25rem;
+  font-size: .875rem;
+}
+
+.n4-godot-story-entry select {
+  min-height: 44px;
+  padding-inline: .65rem;
+  border: 1px solid var(--ui-divider, var(--n4-border));
+  border-radius: .6rem;
+  color: var(--ui-text, var(--n4-text));
+  background: var(--ui-surface, var(--n4-bg-card));
+  font: inherit;
+}
+
+.n4-godot-trainer-entry > .n4-practice-games--single {
+  width: min(100%, 24rem);
+}
+
+.n4-practice-games--single .n4-practice-games__shelf {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.n4-practice-games {
+  min-width: 0;
+}
+
+.n4-practice-games > h2 {
+  margin: 0 0 .6rem;
+  color: var(--ui-text, var(--n4-text));
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.n4-practice-games__shelf {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .6rem;
+}
+
+.n4-practice-game {
+  display: grid;
+  grid-template-columns: 2.6rem minmax(0, 1fr);
+  align-items: center;
+  gap: .5rem .7rem;
+  min-width: 0;
+  min-height: 114px;
+  padding: .8rem;
+  border: 1px solid #b9cbba;
+  border-radius: 1rem;
+  background: #edf3e8;
+  color: #243c31;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.n4-practice-game--radio {
+  border-color: #b7cbd2;
+  background: #eaf1f2;
+  color: #23434d;
+}
+
+.n4-practice-game--forge {
+  border-color: #d4c0a5;
+  background: #f6efdf;
+  color: #65462f;
+}
+
+.n4-practice-game__mark {
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 3rem;
+  border: 1px solid currentColor;
+  border-radius: .5rem;
+  background: #ffffff70;
+  box-shadow: 3px 3px 0 #243c3112;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.n4-practice-game--radio .n4-practice-game__mark {
+  border-radius: 1.2rem 1.2rem .4rem .4rem;
+}
+
+.n4-practice-game__copy {
+  display: grid;
+  gap: .2rem;
+  min-width: 0;
+}
+
+.n4-practice-game__copy strong {
+  font-size: .95rem;
+  line-height: 1.3;
+}
+
+.n4-practice-game__copy > span {
+  font-size: .75rem;
+  line-height: 1.4;
+}
+
+.n4-practice-game__action {
+  grid-column: 1 / -1;
+  justify-self: end;
+  font-size: .8rem;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.n4-practice-game:disabled {
+  cursor: default;
+  opacity: .68;
+}
+
+.n4-practice-game:hover:not(:disabled) {
+  border-color: currentColor;
+  box-shadow: 0 4px 12px #152e2212;
+}
+
+.n4-practice-game:focus-visible {
+  outline: 3px solid var(--ui-primary, #30795a);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .n4-practice-games__shelf {
+    gap: .4rem;
+  }
+
+  .n4-practice-game {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    justify-items: start;
+    gap: .45rem;
+    min-height: 0;
+    padding: .65rem .5rem;
+  }
+
+  .n4-practice-game__mark {
+    width: 2rem;
+    height: 2.25rem;
+    font-size: 1.4rem;
+  }
+
+  .n4-practice-game__copy {
+    align-self: stretch;
+  }
+
+  .n4-practice-game__copy strong {
+    min-height: 3.9em;
+    font-size: .82rem;
+  }
+
+  .n4-practice-game__copy > span {
+    display: none;
+  }
+
+  .n4-practice-game__action {
+    justify-self: start;
+    align-self: end;
+    font-size: .75rem;
+  }
+}
+
+.n4-godot-skills h2 {
+  margin: 0 0 .65rem;
+  color: var(--ui-text, var(--n4-text));
+  font-size: 1rem;
+}
+
+.n4-godot-skills__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .55rem;
+}
+
+.n4-godot-skill {
+  display: grid;
+  grid-template-columns: 2.4rem minmax(0, 1fr) auto;
+  gap: .7rem;
+  align-items: center;
+  min-width: 0;
+  min-height: 4.65rem;
+  padding: .65rem .8rem;
+  border: 1px solid var(--ui-divider, var(--n4-border));
+  border-radius: .85rem;
+  color: var(--ui-text, var(--n4-text));
+  background: var(--ui-surface, var(--n4-bg-card));
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.n4-godot-skill:hover:not(:disabled) {
+  border-color: var(--ui-accent, #537664);
+  background: var(--ui-surface-hover, var(--ui-surface, var(--n4-bg-card)));
+}
+
+.n4-godot-skill:focus-visible {
+  outline: 2px solid var(--ui-accent, #537664);
+  outline-offset: 2px;
+}
+
+.n4-godot-skill:disabled {
+  opacity: .62;
+  cursor: default;
+}
+
+.n4-godot-skill__mark {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  border: 1px solid #bdd0be;
+  border-radius: .65rem;
+  color: #254637;
+  background: #e9f0e3;
+  font-size: 1.13rem;
+  font-weight: 650;
+}
+
+.n4-godot-skill:nth-child(3n + 2) .n4-godot-skill__mark {
+  border-color: #d9c6a8;
+  color: #654921;
+  background: #f8ead1;
+}
+
+.n4-godot-skill:nth-child(3n) .n4-godot-skill__mark {
+  border-color: #b8ced6;
+  color: #2c4f5b;
+  background: #e7f0f2;
+}
+
+.n4-godot-skill__copy {
+  display: grid;
+  min-width: 0;
+  gap: .14rem;
+  font-size: .92rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.n4-godot-skill__copy small {
+  color: var(--ui-text-muted, var(--n4-text-muted));
+  font-weight: 450;
+}
+
+.n4-godot-skill__play {
+  color: var(--ui-text-muted, var(--n4-text-muted));
+}
+
+.n4-practice-ticket__actions .n4-godot-learning-launcher {
+  margin: 0;
+}
+
+.n4-godot-learning {
+  width: min(26rem, calc(100% - 1rem));
+  height: min(44rem, calc(100dvh - 1rem));
+  max-height: calc(100% - 1rem);
+  padding: 0;
+  border: 1px solid #36534a;
+  border-radius: 1.25rem;
+  color: #f1f3e8;
+  background: #10231e;
+  overflow: hidden;
+  box-shadow: 0 24px 80px rgb(3 14 14 / 35%);
+}
+
+.n4-godot-learning::backdrop {
+  background: rgb(10 24 29 / 62%);
+}
+
+.n4-godot-learning[open] {
+  display: flex;
+  flex-direction: column;
+  overscroll-behavior: contain;
+}
+
+.n4-godot-learning__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: none;
+  gap: .75rem;
+  padding: .45rem .85rem;
+  border-block-end: 1px solid rgb(160 188 165 / 16%);
+  background: #10231e;
+}
+
+.n4-godot-learning__header h2 {
+  min-width: 0;
+  font-family: inherit;
+  font-size: .95rem;
+  font-weight: 650;
+  line-height: 1.35;
+  color: #f7efd8;
+  margin: 0;
+}
+
+.n4-godot-learning__header button,
+.n4-godot-learning__result-actions button {
+  min-height: 44px;
+}
+
+.n4-godot-learning__header .n4-godot-learning__close {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: .55rem;
+  padding-inline: .7rem;
+  border: 1px solid transparent;
+  border-radius: .65rem;
+  color: #c7d1c7;
+  background: transparent;
+  white-space: nowrap;
+}
+
+.n4-godot-learning__close > span[aria-hidden] {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.n4-godot-learning__header .n4-godot-learning__close:hover {
+  color: #fff4d7;
+  background: #20392f;
+}
+
+.n4-godot-learning__close:focus-visible,
+.n4-godot-learning__result-actions button:focus-visible {
+  outline: 2px solid #f4cc7b;
+  outline-offset: 2px;
+}
+
+.n4-godot-learning__notice {
+  margin: 0;
+  padding: 1rem;
+}
+
+.n4-godot-learning__notice p {
+  white-space: pre-wrap;
+}
+
+.n4-godot-gameplay {
+  color: #f0f5fa;
+  background: #111c28;
+  border-color: #40566b;
+}
+
+.n4-godot-gameplay .n4-godot-learning__header {
+  background: #172636;
+  border-block-end-color: #40566b;
+  padding-inline: clamp(.65rem, 3vw, .9rem);
+}
+
+.n4-godot-gameplay .n4-godot-learning__header h2 {
+  color: #f0f5fa;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.n4-godot-gameplay .n4-godot-learning__header .n4-godot-learning__close {
+  color: #f0f5fa;
+  border-color: #526b80;
+}
+
+.n4-godot-gameplay .n4-godot-learning__header .n4-godot-learning__close:hover {
+  background: #283c50;
+}
+
+.n4-godot-gameplay .n4-godot-learning__notice[role="alert"] {
+  color: #ffbdc8;
+  background: #362735;
+  border-inline-start: 3px solid #fa9cad;
+}
+
+.n4-godot-writing-entry {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+
+.n4-godot-writing-entry a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  color: var(--ui-text-muted, var(--n4-text-muted));
+  font-size: .75rem;
+}
+
+.n4-godot-exam-exit {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  border-bottom: 1px solid #36534a;
+  padding: .6rem;
+}
+
+.n4-godot-exam-exit p {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.n4-godot-exam-exit button,
+.n4-godot-exam-result button {
+  min-height: 44px;
+}
+
+.n4-godot-learning__result.n4-godot-exam-result {
+  padding: clamp(.65rem, 3vw, 1.25rem);
+  text-align: start;
+  justify-items: stretch;
+}
+
+.n4-godot-exam-result__sections {
+  display: grid;
+  gap: .3rem;
+  margin: 0;
+  padding: .55rem .65rem;
+  border: 1px solid #456050;
+  border-radius: .65rem;
+  font-size: .9rem;
+}
+
+.n4-godot-exam-result__sections > div {
+  display: flex;
+  justify-content: space-between;
+  gap: .8rem;
+}
+
+.n4-godot-exam-result__sections dd {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.n4-godot-exam-result__review summary {
+  min-height: 44px;
+  padding: .65rem 0;
+  cursor: pointer;
+  color: #f4cc7b;
+}
+
+.n4-godot-exam-result__review ol {
+  margin: 0;
+  padding-inline-start: 1.6rem;
+  font-size: .9rem;
+}
+
+.n4-godot-exam-result__review li + li {
+  margin-top: .65rem;
+}
+
+.n4-godot-exam-result__review li p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.n4-godot-learning__stage {
+  position: relative;
+  height: min(37rem, calc(100dvh - 5rem));
+  flex: 0 1 auto;
+  min-height: 0;
+  background: #10231e;
+}
+
+.n4-godot-learning__stage[hidden],
+.n4-godot-arcade-player[hidden] {
+  display: none;
+}
+
+.n4-godot-learning__audio-fallback,
+.n4-godot-learning__audio-notice {
+  order: 1;
+}
+
+.n4-godot-learning__loading {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  color: #c7d1c7;
+  background: #10231e;
+  text-align: center;
+}
+
+.n4-godot-learning__loading p {
+  margin: 0;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+.n4-godot-learning__loading-mark {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  height: 1rem;
+}
+
+.n4-godot-learning__loading-mark i {
+  width: .45rem;
+  height: .45rem;
+  border: 1px solid #f4cc7b;
+  border-radius: 50%;
+  background: #f4cc7b;
+  animation: n4-learning-lantern 1.4s ease-in-out infinite;
+}
+
+.n4-godot-learning__loading-mark i:nth-child(2) {
+  animation-delay: .16s;
+}
+
+.n4-godot-learning__loading-mark i:nth-child(3) {
+  animation-delay: .32s;
+}
+
+@keyframes n4-learning-lantern {
+  0%, 100% { opacity: .35; }
+  50% { opacity: 1; box-shadow: 0 0 12px rgb(244 204 123 / 30%); }
+}
+
+.n4-godot-learning__frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border: 0;
+}
+
+.n4-godot-gameplay .n4-godot-learning__stage {
+  display: flex;
+  flex-direction: column;
+}
+
+.n4-godot-gameplay .n4-godot-learning__frame {
+  height: auto;
+  flex: 1;
+}
+
+.n4-godot-learning__audio-fallback {
+  flex: none;
+  max-height: 28dvh;
+  overflow: auto;
+}
+
+.n4-godot-learning__audio-fallback > summary {
+  min-height: 44px;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.n4-godot-learning > .n4-godot-learning__stage {
+  flex: 1;
+  height: auto;
+}
+
+.n4-godot-learning > .n4-godot-learning__result {
+  flex: 1;
+  min-height: 0;
+  align-content: safe center;
+}
+
+.n4-godot-learning__result {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: .85rem;
+  min-height: min(23rem, calc(100dvh - 5rem));
+  overflow-y: auto;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 0%, #233e2f 0%, #10231e 72%);
+}
+
+.n4-godot-learning__result h3 {
+  margin: 0;
+  color: #fff1ce;
+  font-size: clamp(1.35rem, 4vw, 1.8rem);
+  line-height: 1.25;
+}
+
+.n4-godot-learning__result p {
+  margin: 0;
+}
+
+.n4-godot-learning__result-mark {
+  display: grid;
+  width: 3.5rem;
+  height: 3.5rem;
+  place-items: center;
+  margin-bottom: .25rem;
+  border: 1px solid #9cba88;
+  border-radius: 50%;
+  background: #2c4934;
+  color: #e5eac1;
+  font-size: 1.7rem;
+  box-shadow: 0 0 0 7px rgb(156 186 136 / 6%);
+}
+
+.n4-godot-learning__result-score {
+  color: #dce5d9;
+  font-size: .95rem;
+  line-height: 1.5;
+}
+
+.n4-godot-learning__result-score strong {
+  color: #f4cc7b;
+}
+
+.n4-godot-learning__result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem;
+  margin-top: .65rem;
+}
+
+.n4-godot-learning__result-actions .n4-btn-primary,
+.n4-godot-learning__notice .n4-btn-primary {
+  border: 1px solid #f4cc7b;
+  background: #f4cc7b;
+  color: #233024;
+  box-shadow: none;
+}
+
+.n4-godot-learning__result-actions .n4-btn-primary:hover,
+.n4-godot-learning__notice .n4-btn-primary:hover {
+  background: #ffe1a4;
+}
+
+.n4-godot-learning__result-actions .n4-btn-ghost {
+  border: 1px solid #456050;
+  background: transparent;
+  color: #e3e9da;
+}
+
+.n4-godot-learning__result-actions .n4-btn-ghost:hover {
+  background: #243c2f;
+}
+
+@media (max-width: 640px) {
+  .n4-godot-skills__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .n4-godot-skill {
+    grid-template-columns: 1.85rem minmax(0, 1fr);
+    gap: .45rem;
+    padding: .55rem;
+  }
+
+  .n4-godot-skill__play {
+    display: none;
+  }
+
+  .n4-godot-native-entry .n4-godot-mode-nav a {
+    padding-inline: .55rem;
+  }
+
+  .n4-godot-learning__result {
+    padding: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .n4-godot-learning {
+    position: fixed;
+    inset: 0;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right)
+      env(safe-area-inset-bottom) env(safe-area-inset-left);
+    border: 0;
+    border-radius: 0;
+  }
+}
+
+/* Keep modal exercises upright when a phone is held sideways. */
+@media (orientation: landscape) and (max-height: 640px) {
+  .n4-godot-learning {
+    position: fixed;
+    inset: 0;
+    box-sizing: border-box;
+    width: min(clamp(18rem, 84dvh, 22rem), calc(100dvh - 1.75rem), calc(100dvw - 1rem));
+    max-width: none;
+    height: calc(100dvh - 1rem);
+    max-height: calc(100dvh - 1rem);
+    margin: auto;
+    padding: 0;
+    border: 1px solid #36534a;
+    border-radius: 1rem;
+  }
+
+  .n4-godot-learning .n4-godot-learning__header {
+    gap: .5rem;
+    padding: .15rem .6rem;
+  }
+
+  .n4-godot-learning > .n4-godot-learning__stage {
+    container-type: size;
+  }
+
+  .n4-godot-learning .n4-godot-learning__frame {
+    width: min(100%, calc(100cqh - 2px));
+    margin-inline: auto;
+  }
+
+  .n4-godot-learning .n4-godot-learning__result {
+    padding: 1rem;
+  }
+}
+
+
+.n4-godot-arcade,
+.n4-godot-arcade-player {
+  min-width: 0;
+  margin-block: 0 1rem;
+  border: 1px solid #395e52;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  color: #f8f4e7;
+  background: #10231e;
+}
+
+.n4-godot-arcade {
+  --arcade-illustration: url('./minna-lantern-header-BDnCsfVB.webp');
+  background-image:
+    linear-gradient(90deg, #142c28 8%, #142c28f5 27%, #142c2880 64%, #142c280f),
+    var(--arcade-illustration);
+  background-position: center, right center;
+  background-size: cover;
+  box-shadow: 0 12px 28px rgb(12 31 22 / 18%);
+}
+
+.n4-godot-arcade__copy {
+  display: grid;
+  justify-items: start;
+  gap: .35rem;
+  width: min(25rem, 100%);
+  padding: clamp(.85rem, 3vw, 1.6rem);
+  text-shadow: 0 1px 7px #142c28;
+}
+
+.n4-godot-arcade__lesson {
+  color: #faded0;
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.n4-godot-arcade__copy h2 {
+  margin: 0;
+  color: #fff7e4;
+  font-size: clamp(1.3rem, 5vw, 2.1rem);
+  line-height: 1.12;
+}
+
+.n4-godot-arcade__copy p {
+  margin: 0;
+  color: #fff5df;
+  font-size: .9rem;
+  line-height: 1.45;
+}
+
+.n4-godot-arcade__play {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: .5rem;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: .7rem;
+  background: #ffe2a7;
+  color: #243022;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.n4-godot-arcade__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: .5rem;
+  margin-top: .35rem;
+}
+
+.n4-godot-arcade__actions .v5-button--primary {
+  min-height: 44px;
+  border: 1px solid #e8dabd;
+  background: #172e29;
+  color: #fff5df;
+  box-shadow: none;
+}
+
+.n4-godot-arcade__actions .v5-button--primary:hover {
+  background: #28483b;
+}
+
+.n4-godot-arcade__play::before,
+.v5-course-node__progress-row .v5-button--primary::before,
+.n4-godot-arcade__actions .v5-button--primary::before {
+  content: '';
+  flex: none;
+  width: 26px;
+  height: 26px;
+  background: center / contain no-repeat;
+}
+
+.n4-godot-arcade__play::before {
+  background-image: url('data:image/webp;base64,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');
+}
+
+.v5-course-node__progress-row .v5-button--primary::before,
+.n4-godot-arcade__actions .v5-button--primary::before {
+  background-image: url('data:image/webp;base64,UklGRrwWAABXRUJQVlA4WAoAAAAQAAAAbwAAbwAAQUxQSDgJAAABDAVt2zAJf9j7QxARE8BPzQSMgN1PzqhIA7myqr2SGrbtZW3pS9p9bNu2bdtj27Zt27ZtzxyNbfPYWE2+tO91rSbpWp09/+ZHRECQJDduA8KhlleBAAgdyAskNJIkSRK0xXa0DtMRuJ6sfSsschlEhANHctuGqbbakXekbD+B/idcgiAl2WLCYVc+ufjbFWtWfHJpYxKVlkQgiCq673nt26vhlhjvt66sLGWxHnj+p9sAJFoppdkYowt4TZCopFdND1sSAbHW6dzYLsYoTKWwUl71uG4lYNTz3Xd+zqdpXEFhJatE8WrYYwUkSpn4Hh92uZxsvq4RiUrmnf0f0zCKY5/57uHXiZixvD6JyjSr1a3bwYrt/R3MgyZTwKkU5KIxIQOrSCmFKH1WxRGrwRHHruXwmnTaML6oUnYlA1mKwcJAiOzWoYvTdWyb+UacGZPKGE9B2X5Oom7ngeMmTZs5Y8qowV0bV7gihdInHoWnR0ivnJPgCjD5uqk1CleXR1JQl8Me/PTvjYUEaTHRphU/ffj8NUdObRPY8csOmtTkJWhl7c/q9WwOM53s/FX1cmBAvR7fZkdBw8/zes15j6q4+eNbD+4ROkGM+n1ntd6xUyw1LqV75mNS6ZWooHHrYKI0DrIpovMz0zBrpQwARIuPa0VFF6axq6Eyj4IWieZA8HxcVTIJSd1+ReS1+mEyG45UkmDd5U2JRqxH5EhElwDUf+f5+LJmiTCgxiethnad3HVuO2G0MvhrbouiNvxBLPRZUCLa28FBIKn992B2jB17SqJwRVfY+luijTFZvmlTz7mAXplNqbfLps+h4PFoT+wQJa4GmGOO3cilVUAAsIYTD76qkQUlyTHnvrkh1q7+3H5IzkHO0WLj0V5Zhh7ThuPRJDN+4xczkLDX+Ma/XLZNvQc7u4CLFUaFa7LgHgYcKR2gM0AUAQVYbW7bYBzFnvFtBuy2KYliNwz6f4/xddBxTPEusZlQw1mh5jIUsjRJzQ2Yqlos2VAO4wydj3CFnz4BlyLysOQX71xRGi7wC9mGMb7zh5r1iVfesRUdTo7DRoBKjWgbC9EypnmrFWBmdz+NLb7oPzugb5t/pgRL4wbvoq9DmSL7aSUGKsIVLYlNwDmuRJrxSx0fPN+5NzSnlql9uxNOMcLFt+GaQbzGLB+cBBdfdDA45M1/fTHhCNnmODQKd/hgk5VgjydPaWoDS67IoqXnzOEQjV8b+OALUH7ZXTEoCcCnlNFEuEuBa8z3wTOgPKtqpRxRtJswpqVsrpqHC1O400cToV25YQrmcmIEvFS5JrJSLvBnUw9s+g+Ka/s7kqR96qPNgyjN3c/ubiWLHdrxMKlksvvuVdJhM7kpnrTH3MkhXQDlnmEmeX45pxabRTSv4gAtOXBFCwcGNBvaZB/jmH7vEVrbXhaU0IVUlsY+DpTUZg3Y79o1NmP1M9ZJxEZY4iA9MQrPuwMFvZsuCpbpWasztfFneLUYz+kmjLGlA0kHXg7las90wA+AEaWszwvbXDxZsfsoChyaAm28hiogO+rx/pG+i9VfJKTG28VZdkdrJ3Qvhywk72jdq7TX0SkHPIn6O1DQO1CuWZKeXiWL2y2v+3UvlJVSsNo1znGhde9dVyXYXIa3p0hxjWPTWWJ8VpWETVPBXm/Z3fCUuu79UpgSCYklFbweFdToT/BZuOfNUR5vEqSxziuBKWFTuNnT8RR0qZZE3TJ0umThtsZOK6E5jvFbAxeegKhcqJiOM2StxG+h6SkOd/kxdrOhpGE6HoJdVQ0CMKRxmHmJ3UKeg58iYYOqX7sdGUMoQHjv2VbEQrpaJI+tQZNs6UHSrm7D//t/KLHtOwbNYuLdBxHiEHpxHSkcY8OQ9kojTdGXTUo6Or+8/ZhF4QkF3g3vus8WXba8v6iD4e5q5fVnPMefFm/7nSCTQh9nqeDDj+fqv77jNHMKF5n1RIq5NHYdKZzrfoW56n644tJdeLUQRZ/D1vTiuAODxufVHJr/8YzZOBVEdpCEFPm9bZbjZKQDW/77mLaZsFu96iXBoJr9bnuxyAGRwuUO0d+PpzjihYoWS/myZVNvZHopvOo+jf65DimLklvF8xGz4zx1JLZPIhjfuQPfPoovq1u/44UWVavVu3IDpyk1PiYH1vsZ7HXIszCQmtVKVe0iwwO8qvYribfhVnKrR6GMRzyhbgJPcaZR2ZC5F3jlYx1FBpv7euhA6AwznIodAQcrnbDtk+bYsFZKA4BePMz3+a5HZKuHVhW+Kqa3HVnta1hr+6v0ho/vPGyAJEFuR5WPwT7PO+29L2BHYty8WEUqBsB/vXP5vPbSyTx54CX2w4ys7WarDadhc9hZq0gnSLDti7v2HtLYl8nw0rj0Twmvc5nS3YjuVbRpUo/kBMD6d67ctXt1O1XjS994YM1vwa78ZRbmSeH3rCgdneoTWPfGhbNaWnsLgkCUmvW4zfPFoilhowovZ/y0SoBk9ctnTGkiHHWWlWXZ2X1fqn6t//kOvIeAwvuXzGlk9YXZGbDFYctVWc/3qGJVtVkKZ4+/GF52Ym/bdk5irWx+HsqNkduqXWH4BGNjv1rKkvrKgQdDeR9TfiUX66Bpq9k6cpa4ChdTVZlrppS6bAKvpfICAJ0eaZMAiFUaIGMgwaZCEjNWtSVJ+ZZ3oaclX2nKQgWYFe8/t7xgiaB/fvXeU7osARfhk0LmygGdiKjvexnN7Kt+f+OWU3fs1yCkoPcZD995ytwetQUFdDF02nRTQIHIE/baHnN2pI9ZRZF1W9n+58sX7tm/puvWXgVVocEqlTPCMy0oyLXxPWjjj15aKytMmb9fv2BR7+rOtsJACkFChlKmIlibfsLKRWqsOz4kmSM8GpHnkLNSVqjf+vndh49tRFReoJI0rGCsxQ1ea59D8h3UNPsLylihXjEArHrvup26hp6x5anoDERsJUTx54D8OKB9kGjNlkf+/dyZE5o74TcP5xN0J6z/OeCtyd/98uuUtPufSMDfP3H6pEYZd7A8KLwWmmNjkhhfNiGRH9eff/gOPS3nl64682JJhxujsf7C2z/GMyJPdh4CnL5cOaRFBcaX1alKt/2bU35iiyB0PfLf4F0UnqMK+u+UkA7BGRQIGVa+/2ASexVcNoEk/Z+8EFZQOCBeDQAAkDMAnQEqcABwAD5JHoxEIqGhFtqt2CgEhLIAaL7gbF8jfzfm+Wj/W+RnvajDWO/Wj5hXO/8wH7Zes76DvQL/sH+q6yT0AP279N39ufg2/cr92/aC//GcAfzftd/yPgj5kQC5/2PXkv8i9QK3j2wGvf4X/nf2/2Ava36p/yPSi+J8y/r35q/+38rXwoPIfYA/nH9y/7vqVfVfoe/O/817B38z/sv/d/wntq+0z9h/ZS/WJuc5eU/eQiSKTaYQ5xADNKIBjoRJjiUE06aJg5z+8xBUSGaUtzVmoBYnzIykeiNuGyFhCeudvCkTplWaHOh2pJL0qflnHqythvJbNLQKXRefi/ExMZgXk6sx3FA/rPj5B/TteYYcO2Y3qfAHAcyL0n4X3Zho//BwqHM7fhiVMqdR3FOp5/P2eC+s+apt9qcM9A9/DF2eF5b5l3MYSPFbZHzBIu7hrYZBJHh3XLYmdR3jKYX6Piws9ry+/VDJhKrDfE/AOBrDdozHgPlZNfAJx7jhIM8vr63H2rQiP15kmkGiftP8E/rDg1IEYmhJD4Z2vHKEAAD+/w1kGP/8NwFh7bg6Uo3qe/5rBrENV8tL1jIFj/R5RwV75KZWzVFwQZ+9EfxKgx8Xvk3f6f6rGOrEV9SJS+EmP5AV0rrVCrmuD2c/kczF0aa4VUjInw/8kQdXDhH7VjcwFPcf5JilGJU/+Gveoo6/+f/EiTp5bwulV2m9MdTdyHhL0pc7/7XvtwIflb9Aqh94KfpncWCER2mYv3dxUJBJNUkrBkQGaiTAJurZp4K7/9J4F3A1FCtACq4bcE6HYG/z51rQNQ4jIhWpiEM4OZXDJKeB6ffm1ZtvP2CzDiLG0l5yUiHpLmzrWIPUty3iWvB+p+wGS3WFTAeKVHIy0TQrVunena3q+Z4kBzK5Gn4PMLJF6VjEZCSr1wyIOah5pmS8KkjqHvRVmcg+/TXkUCP+kgoY9gIok0dEpsHzP6YHGJ8wyyUyXokETodcdRmKXy560IAJ3x/DgrIu9+mtPVi5riqc6m4RhypfVn8O/wuDpwY3inYr+QfBB2H/E4j7NL4vxYB4XrNSblvNmFJGb0Sc7sD3jRphBCXGYU+iGyFH4sQH7pzV+E1UezuamknEROI3aXgUhs/ZSPS6Yp8JDLbK3KGf+/m4gUDEujfBhtoaSvPHM0XlMPWq/8q9wCjls9tOOOzogXJwq8dC2ylujY20NB9U8StiX/jNFmTH0Z3RVwNgiVorjJ0gJ7KtC2Agy9urowofX9Zw1bfikShtXTMKD7m0VbUwFo+c9gYkuXDkDNOu6KBlcX+TqAo6k+WITzSd7cVb/NqXtiSNEBB8k4GpPBdL4Cdt55ixsq8wQVyAxt5iVGluYhW+WpI5cxo+UdyZtr4TLaNd9u/LuGXDf22GO/mRLMQLkN+pOtCZ030LPxK1zcHdaSnFm8Bqhar9bicuCQIAdZCdTK8oo/Ole4L2yydcd/HgqXpIMZZq6XHVnIUxJAWUjoCRgzedvwrP6ta4XPzHQNocsus6Hln8beo0H0DnqYjj5aXDv8yO5RHg9f2EBwR+KeLkPV2y3L8sSWkKFkL71qCq1HBIcUwZla6VW/VLekhv5+5JqySAibXqn+QqC8GlIodalna26BpbLIfU0pLXO2du0B02hXzkSitj6SFdlrBAKO2vX4vNcDK/E0yYNEVG54CaaNr0dKm3hEqjb57N6QzeAaNTxuVhUD21L+5egWH0SqgGtnjZynP4GnTfWyk2051vytxYJnb9w6PczsBIUe5VOtR5Wnio2NvPDWW0vCP7RDvx8nWGFUczO5YkXPAiSb8Y2ETXMuKCFe8DPsC6VMnBMpMhi6SOqe95OQJ2hDKhUZzgTzG4oOo/XxNdmG71qNKZhBDk8gaKtxUF1EJV7Dfc+s787jeoAECJqEHBVMR+JXZ853vfX/gaIrfRpqEhf2mbk3AZXvXmH83iHm7J2PB0oe5XVCWC4J4jG6vmsBqcUQ4xMeS4oUDRq+BdMD3IwcQrdIUEX5/Dpym/3xZMtodOcdrzwEtsCGvm6ToX21zmdbCKXCQW9lwW1rMAULNUaPMEpwfLT0zu7r3aN7kT7zgiZtauodr0mlZLbCq+2udxZRr6++m9YYMv+LnjdNog8DuWq14TMrPGUIMaGPiByNIGD8rVe+0A4i7Q1r+a0NgHE784i6xWhvWKWXfKKEA/pMF2z2f/8rmDAarve2t9XerchfGZCL77dp8CEmRbPN+M9H5Gjkiwh0pZKOHArBGDw07EFsBbUWH5BOQWFZVSoi3AME2+CNzl2KbsU449nwyuZiWDiEAxARHm47voJ2sSqfeW4x7qzZL1qFcKwCb5so0iUA3FKCQUTTVr0j4enfL1sgysijcyOGo/KU5bxBqW9+470v9ZI1P3Vd+1ZB56ckolUPv6a8AWzNXgp+hRUyQ3ljlNO5Jku/qyE6C/WT55Uexsw+E4d3icmp20taXX0BlBtw/Wq314ai2qK+QM3BB2EKoZT8IL0bmDHD23QIwxrkn2d8AG5c1qW7lpGGmSMy7TVBelGLLCbeuBzXCPvkWvtXVkDrtbRL1vBjK1ED7KLvBzkgfIeI+ZQ/ps5JFurzgqAyWvz853X9ONqk95ItXGOgdsRZ+y0xRNGzmZo9eKS0/2DPBjpAmtQCA1cU84eXMoZ9mxZJd7szEu3Sw02gTbogzTgKo+/3Md2H05iZKlT9CCDUKmZd7ZAg0dQIUpdSghTZ6ID1Kj2cuZ9B39bPoVkRkhQbLul3xRgTsJFGdoFeyHGt/aDUQwSkankrS9TZAkzYOYSFbPfikU0tHhmDhHQyVuYReu5V4n6ZiozaOCCOQRo9SYiH1ebfHBz6wyuwP5XKfeIqX3W/ECPpVChEFPNpxA+mjnyLeikEa3B1KEd5b4E7X5oOmltjD0T+rdqx2MxuIrGrZEWZsbJqHn2kRH40h8FMnwtX2Ht/CaI+zXQQvJeaOCdlsI9DinOUfv01tMxXdYZ1M3TSvz5J2yhb1nIxQeDtqET71fO8kDlgukSTiGAw9LmGuBt2PYVohFnHNYUYHh1oXWjk5AejoGPrZHCypATG7rcew8mhZ3CZ08kby/Fy+ZGd5sRIGH/GPGcb75j53sf3KHRk3OKIzCtJsijISRWGaNbIqpIAjc95FG0cNCtb+AH1wuGxCTut+0rF/FQzQnnXDnjuiNdTdrqwa0QwHIk5t49rx+eS3orB5mJxzVx0/L6FAQjvZW8uRHxtBPbQfHKeVCveBAua4JJ3AyPz0GzEvmlVKA6/Te9xCeZw2E50PfB7zzFvSvvU6y0QnSD2wp3jPb+lWqrRnaTaeg4Fs09FZZ3DaUNA0woSIWO5YElhm6StHuYc/6LfxOmDEUT/86qbzsWu83E88BfysGVJwKQrtnXkKq8zdcLoHP7g+c3u5rC1xRHuroCzYrjUgRTnD/7w4KwpbvlqdGgI69WcxgpirN/aYFZVOntMysVdF2JsBXV4aSYBc71cez51qvKFnWoeQ+RTxu6LRA1d+j92Q1IKJpbkvrQEg7GKNB2g54YAefqgssVssq4NecEwjMMF95Wg9mRmZgdBzNq55olv6m5Ney44cODusPehUfVf4Mz+P/+2A25rLSEhhP4v4frsuGxlM/caUenn6tJOEYFlIr8ui5VcJf9sNwwT1YFnQL8NUgNqx340nTfzwGUL3ThnBOlrWZd8UZNsa32hSxLGXJfDgsyvpQZlSgYnGbJqAoKaABoDCRfbUe55L3s6Ii/Et843DbuHe8RuJM4CL/d6p6GHpKay8itM025i3duOSrnjxBTfpryrKSx5rwf/9xPMZzATGxaF1pGNpLDcRYX7yMw/bBQLDglUNXXc0Y6yagFFuVpiNj2r57V9PL44+WL4Weeiq/hpk+OaA4IpNNL7BrKwm6mGujR2yKNqmDu7JYlC1c2v2EtD7SKaYSfq8EQNYy8nxZOzJngeni5HZNzDY2shwFmUdMMiq3ZKrNy1LEaw+iobQasDPA8neWm4oHHVZD0GkW35X2+sh9DAfxOOirMp76Eqrtdnv7GqLFn4m0oSR8g9Rmzjc83/ZjABi4O7QeU0r/8jhJN1DlQKprKaiKDi3QslWdEkpJIj/Vrj45KGds7bXy4UAYcnqsxhznaqiFZ6+BA9wYlEe6y/YI1Q6HWhVMqDJ4HUYh1WI4Q7CT6HEZen0mYDKhwnat3fPRetwCPnB9eB8P90taFCYueWSHfgvg1eX5tBCJtN0DnPj6kY4t4UZK2jW57JPnAObLwHtV5JE18Neq5PWxEFrkEBOYbCuQtR8W93keL1ClffvUXyJrnv0A/mI+8rVbzH+stNV1Dm5nHb+i/dRyBdQgKWM+EN7ovou0UcvCQ73u7mpf/05xXJ1Xv2o/90JLCJZrlksG90eVE4gN7TIlmUfwfNAwATst1DAAAAoJAUn7UIobKGRQcevu5jOSgfIHjIgdR/Ncph/Bb/494baWP1KoZMo+yfpMQ8kRDye2INX7YgivS5MQ9pUsxNREhm7Apmaj7ytkvBDCnjXBDzszZEAAAAA=');
+}
+
+.n4-godot-more {
+  margin-block: 0 .8rem;
+}
+
+.n4-godot-more > summary {
+  min-height: 44px;
+  padding-block: .5rem;
+  cursor: pointer;
+}
+
+.n4-godot-arcade__play:hover {
+  background: #fff0c8;
+}
+
+.n4-godot-arcade__play:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.n4-godot-arcade-player .n4-godot-learning__header {
+  border-block-end: 1px solid #49655a;
+}
+
+.n4-godot-arcade-player {
+  display: flex;
+  flex-direction: column;
+  scroll-margin-block-start: .35rem;
+}
+
+@media (min-width: 768px) {
+  [data-design-version="v6"] .n4-godot-arcade-player {
+    scroll-margin-block-start: calc(var(--v6-toolbar-h, 64px) + .35rem);
+  }
+}
+
+.n4-godot-arcade-player .n4-godot-learning__header h2,
+.n4-godot-arcade-player .n4-godot-learning__result h3 {
+  color: #fff7e4;
+}
+
+.n4-godot-arcade-player .n4-btn-ghost {
+  color: #fff7e4;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.n4-godot-arcade-player .n4-godot-learning__stage {
+  height: clamp(32rem, 76dvh, 43rem);
+}
+
+@media (max-width: 767px) {
+  .n4-godot-arcade-player .n4-godot-learning__stage {
+    /* Allow for the app header, the player header and the floating navigation. */
+    height: clamp(14rem, calc(100dvh - 11.5rem - env(safe-area-inset-bottom)), 36rem);
+  }
+
+  .n4-godot-arcade {
+    background-image:
+      linear-gradient(90deg, #142c28 8%, #142c28e8 52%, #142c2838),
+      var(--arcade-illustration);
+    background-position: center, 78% center;
+  }
+
+  .n4-godot-arcade__actions {
+    width: 100%;
+  }
+
+  .n4-godot-arcade__actions > button {
+    min-width: 0;
+    padding-inline: .55rem;
+    font-size: .86rem;
+  }
+
+  .n4-godot-arcade__actions .n4-subject-arcade-link {
+    font-size: .86rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .n4-godot-arcade { background-image: none; }
+}
+
+@media (max-width: 767px), (orientation: landscape) and (max-height: 520px) {
+  .n4-godot-arcade-player .n4-godot-learning__close {
+    width: 44px;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .n4-godot-arcade-player .n4-godot-learning__close > span:first-child {
+    display: none;
+  }
+}
+
+@media (orientation: landscape) and (min-width: 480px) and (max-height: 520px) {
+  .n4-godot-arcade-player {
+    --n4-inline-stage-height: clamp(11rem, calc(100dvh - var(--v6-toolbar-h, 64px) - 4rem - env(safe-area-inset-bottom)), 24rem);
+    width: min(100%, calc(var(--n4-inline-stage-height) - .25rem));
+    margin-inline: auto;
+  }
+
+  .n4-godot-arcade-player .n4-godot-learning__header {
+    gap: .5rem;
+    padding: .15rem .6rem;
+  }
+
+  .n4-godot-arcade-player .n4-godot-learning__stage {
+    height: var(--n4-inline-stage-height);
+  }
+}
+
+@media (orientation: landscape) and (min-width: 768px) and (max-height: 520px) {
+  [data-design-version="v6"] .n4-godot-arcade-player .n4-godot-learning__header {
+    padding-block-start: .6rem;
+  }
+}
+
+/* Keep the learning dock beside the active canvas when vertical space is tight. */
+@media (orientation: landscape) and (min-width: 480px) and (max-width: 1023px) and (max-height: 520px) {
+  .n4-learning-app:has(.n4-godot-arcade-player) .v6-bottom-nav {
+    inset: 50% max(12px, env(safe-area-inset-right)) auto auto;
+    width: min(5.25rem, 16vw);
+    max-height: calc(100dvh - 1rem);
+    overflow-y: auto;
+    transform: translateY(-50%);
+  }
+
+  .n4-learning-app:has(.n4-godot-arcade-player) .v6-bottom-nav .v6-nav__items {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .n4-godot-learning__loading-mark i {
+    animation: none;
+  }
+}
