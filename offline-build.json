@@ -1,9 +1,9 @@
 {
-  "buildId": "0f614b7e190a3f9827eddceaf9d89239",
-  "manifest": "offline-manifest-0f614b7e190a3f9827eddceaf9d89239.json",
-  "precacheCount": 143,
-  "precacheBytes": 12764461,
-  "knownStaticAssets": 500,
+  "buildId": "85b88600773ec97e7c1aa4e41337517f",
+  "manifest": "offline-manifest-85b88600773ec97e7c1aa4e41337517f.json",
+  "precacheCount": 158,
+  "precacheBytes": 13759757,
+  "knownStaticAssets": 548,
   "bootRoots": [
     "index.html",
     "src/app/pages/Content.jsx",
@@ -16,9 +16,9 @@
     "src/data/game-content.json"
   ],
   "publicCssAssets": [
-    "assets/library-vocab-mountain-hiking-CXb3IS_d.webp",
-    "assets/this-is-my-dictionary-BldZkaWK.webp",
-    "assets/a-quiet-park-TiPQzIwq.webp",
-    "assets/skill-diary-after-school-DbNHa71H.webp"
+    "assets/library-vocab-mountain-hiking-Dvg0SFP9.webp",
+    "assets/this-is-my-dictionary-D6Kkjm8o.webp",
+    "assets/a-quiet-park-DCQgJXPM.webp",
+    "assets/skill-diary-after-school-4vbIrfYz.webp"
   ]
 }
