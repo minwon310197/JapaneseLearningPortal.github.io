@@ -1,6 +1,6 @@
 {
-  "name": "Haru World",
-  "short_name": "Haru",
+  "name": "Japanese Learning Portal",
+  "short_name": "Japanese Learning Portal",
   "start_url": "./#/content",
   "display": "fullscreen",
   "orientation": "landscape",
