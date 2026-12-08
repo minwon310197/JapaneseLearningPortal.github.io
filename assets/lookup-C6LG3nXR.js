@@ -1,0 +1,673 @@
+import { r as reactExports, j as jsxRuntimeExports, u as useShallow } from "./vendor-react-DMamQVB4.js";
+import { a as useDataStore, bz as PRIMARY_DESTINATIONS, br as getVisibleTrainers, g as getTrainerModeLabel, s as speakJP } from "./index-dPOSnNId.js";
+import { u as useEnsureLegacyDataLoaded } from "./useEnsureLegacyDataLoaded-9QrA_p_S.js";
+import { i as isOnline, a as apiFetch } from "./api-BAg1LJRR.js";
+import { n as ChevronLeft, o as Search, e as ChevronRight } from "./vendor-icons-C9qbQYEl.js";
+import { b as useSearchParams, L as Link } from "./vendor-router-Cim16nvG.js";
+import "./vendor-runtime-BbOs9S9B.js";
+import "./vendor-supabase-WVQeR_KI.js";
+function useDebouncedValue(value, delayMs = 120) {
+  const [debounced, setDebounced] = reactExports.useState(value);
+  reactExports.useEffect(() => {
+    const timer = setTimeout(() => setDebounced(value), delayMs);
+    return () => clearTimeout(timer);
+  }, [value, delayMs]);
+  return debounced;
+}
+const APP_QUERY_CACHE_MAX = 120;
+const LOCAL_QUERY_CACHE_MAX = 120;
+let _searchCorpusCache = {
+  vocabRef: null,
+  kanjiRef: null,
+  grammarRef: null,
+  minnaRef: null,
+  entries: [],
+  queryCache: /* @__PURE__ */ new Map()
+};
+let _localSearchCorpusCache = {
+  vocabRef: null,
+  kanjiRef: null,
+  entries: [],
+  queryCache: /* @__PURE__ */ new Map()
+};
+function getCachedQueryResult(cacheMap, cacheKey) {
+  const value = cacheMap.get(cacheKey);
+  if (!value) return null;
+  cacheMap.delete(cacheKey);
+  cacheMap.set(cacheKey, value);
+  return value;
+}
+function setCachedQueryResult(cacheMap, cacheKey, value, maxSize) {
+  if (cacheMap.has(cacheKey)) cacheMap.delete(cacheKey);
+  cacheMap.set(cacheKey, value);
+  while (cacheMap.size > maxSize) {
+    const oldestKey = cacheMap.keys().next().value;
+    cacheMap.delete(oldestKey);
+  }
+}
+function snapshotData(source) {
+  const state = source || useDataStore.getState();
+  return {
+    vocab: (state == null ? void 0 : state.vocab) || [],
+    kanji: (state == null ? void 0 : state.kanji) || [],
+    grammar: (state == null ? void 0 : state.grammar) || [],
+    minna: (state == null ? void 0 : state.minna) || {}
+  };
+}
+function searchAppData(query, source, limit = 20) {
+  var _a, _b, _c;
+  if (!(query == null ? void 0 : query.trim())) return [];
+  const { vocab, kanji, grammar, minna } = snapshotData(source);
+  const q = query.trim().toLowerCase();
+  if (_searchCorpusCache.vocabRef !== vocab || _searchCorpusCache.kanjiRef !== kanji || _searchCorpusCache.grammarRef !== grammar || _searchCorpusCache.minnaRef !== minna) {
+    const entries = [];
+    for (const sec of vocab) {
+      for (const item of sec.entries || []) {
+        const label = item.word || item.reading || "";
+        const desc = item.meaning || "";
+        const searchText = `${item.word || ""} ${item.reading || ""} ${item.romaji || ""} ${item.meaning || ""}`.toLowerCase();
+        entries.push({
+          searchText,
+          result: { icon: "📝", label, desc, path: `/content/vocab/${(_a = sec.id) != null ? _a : 0}`, cat: "data" }
+        });
+      }
+    }
+    for (const sec of kanji) {
+      for (const item of sec.entries || []) {
+        const label = item.kanji || "";
+        const desc = item.meaning || "";
+        const searchText = `${item.kanji || ""} ${item.title || ""} ${item.meaning || ""}`.toLowerCase();
+        entries.push({
+          searchText,
+          result: { icon: "🈲", label, desc, path: `/content/kanji/${(_b = sec.id) != null ? _b : 0}`, cat: "data" }
+        });
+      }
+    }
+    for (const sec of grammar) {
+      for (const item of sec.patterns || sec.entries || []) {
+        const label = item.title || item.id || "";
+        const desc = item.meaning || "";
+        const searchText = `${item.title || ""} ${item.id || ""} ${item.meaning || ""}`.toLowerCase();
+        entries.push({
+          searchText,
+          result: { icon: "📐", label, desc, path: `/content/grammar/${(_c = sec.id) != null ? _c : 0}`, cat: "data" }
+        });
+      }
+    }
+    for (const [lesson, data] of Object.entries(minna)) {
+      for (const item of data.vocab || []) {
+        const label = item.word || item.reading || "";
+        const desc = `Bài ${lesson} — ${item.meaning || ""}`;
+        const searchText = `${item.word || ""} ${item.reading || ""} ${item.meaning || ""}`.toLowerCase();
+        entries.push({
+          searchText,
+          result: { icon: "📚", label, desc, path: `/content/minna/${lesson}`, cat: "data" }
+        });
+      }
+    }
+    _searchCorpusCache = {
+      vocabRef: vocab,
+      kanjiRef: kanji,
+      grammarRef: grammar,
+      minnaRef: minna,
+      entries,
+      queryCache: /* @__PURE__ */ new Map()
+    };
+  }
+  const cacheKey = `${q}|${limit}`;
+  const cachedResults = getCachedQueryResult(_searchCorpusCache.queryCache, cacheKey);
+  if (cachedResults) return cachedResults;
+  const results = [];
+  for (const entry of _searchCorpusCache.entries) {
+    if (entry.searchText.includes(q)) {
+      results.push(entry.result);
+      if (results.length >= limit) {
+        setCachedQueryResult(_searchCorpusCache.queryCache, cacheKey, results, APP_QUERY_CACHE_MAX);
+        return results;
+      }
+    }
+  }
+  setCachedQueryResult(_searchCorpusCache.queryCache, cacheKey, results, APP_QUERY_CACHE_MAX);
+  return results;
+}
+function searchLocalStudyData(query, source, limit = 20) {
+  if (!(query == null ? void 0 : query.trim())) return [];
+  const { vocab, kanji } = snapshotData(source);
+  const q = query.trim().toLowerCase();
+  if (_localSearchCorpusCache.vocabRef !== vocab || _localSearchCorpusCache.kanjiRef !== kanji) {
+    const entries = [];
+    for (const section of vocab) {
+      const items = section.entries || section.items || section.data || [];
+      for (const item of items) {
+        const searchText = `${item.word || ""} ${item.reading || ""} ${item.meaning || ""} ${item.romaji || ""}`.toLowerCase();
+        entries.push({ searchText, item: { ...item, source: "vocab" } });
+      }
+    }
+    for (const section of kanji) {
+      const items = section.entries || section.items || section.data || [];
+      for (const item of items) {
+        const searchText = `${item.kanji || ""} ${item.title || ""} ${item.meaning || ""}`.toLowerCase();
+        entries.push({ searchText, item: { ...item, source: "kanji" } });
+      }
+    }
+    _localSearchCorpusCache = {
+      vocabRef: vocab,
+      kanjiRef: kanji,
+      entries,
+      queryCache: /* @__PURE__ */ new Map()
+    };
+  }
+  const cacheKey = `${q}|${limit}`;
+  const cachedResults = getCachedQueryResult(_localSearchCorpusCache.queryCache, cacheKey);
+  if (cachedResults) return cachedResults;
+  const results = [];
+  for (const entry of _localSearchCorpusCache.entries) {
+    if (entry.searchText.includes(q)) {
+      results.push(entry.item);
+      if (results.length >= limit) {
+        setCachedQueryResult(_localSearchCorpusCache.queryCache, cacheKey, results, LOCAL_QUERY_CACHE_MAX);
+        return results;
+      }
+    }
+  }
+  setCachedQueryResult(_localSearchCorpusCache.queryCache, cacheKey, results, LOCAL_QUERY_CACHE_MAX);
+  return results;
+}
+const CONTENT_DESTINATIONS = [
+  { label: "Minna no Nihongo", desc: "Bài học theo giáo trình", path: "/content/minna", marker: "MIN" },
+  { label: "Từ vựng", desc: "Nội dung từ vựng N4", path: "/content/vocab", marker: "TỪ" },
+  { label: "Kanji", desc: "Nội dung kanji N4", path: "/content/kanji", marker: "漢" },
+  { label: "Ngữ pháp", desc: "Mẫu ngữ pháp N4", path: "/content/grammar", marker: "NGỮ" },
+  { label: "Bảng tham khảo", desc: "Bảng chia và trợ từ", path: "/content/reference", marker: "BẢNG" }
+];
+const primaryItems = PRIMARY_DESTINATIONS.map((destination) => ({
+  icon: destination.shortcut,
+  label: destination.label,
+  desc: "Điểm đến chính",
+  path: destination.path,
+  cat: "destination",
+  local: true
+}));
+const trainerItems = getVisibleTrainers().flatMap(([id, trainer]) => [
+  {
+    icon: trainer.icon,
+    label: trainer.title,
+    desc: trainer.description,
+    path: `/trainer/${id}`,
+    cat: "trainer",
+    local: true
+  },
+  ...trainer.primaryModes.map((mode) => ({
+    icon: trainer.icon,
+    label: `${trainer.title} · ${getTrainerModeLabel(mode)}`,
+    desc: `Chế độ ${getTrainerModeLabel(mode)}`,
+    path: `/trainer/${id}/${mode}`,
+    cat: "trainer-mode",
+    local: true
+  }))
+]);
+const NAV_ITEMS = Object.freeze([
+  ...primaryItems,
+  ...CONTENT_DESTINATIONS.map((item) => ({ icon: item.marker, ...item, cat: "content", local: true })),
+  ...trainerItems,
+  { icon: "TRA", label: "Từ điển", desc: "Tra cứu tiếng Nhật", path: "/dictionary", cat: "learn", local: true },
+  { icon: "AI", label: "AI hỗ trợ học tập", desc: "Công cụ AI được nhóm theo nhiệm vụ", path: "/ai-tutor", cat: "ai", local: false }
+]);
+const emptyExtraItems = primaryItems.some((item) => item.path === "/dictionary") ? [] : [{ icon: "TRA", label: "Tra từ", desc: "Tìm trong từ điển", path: "/dictionary", cat: "learn", local: true }];
+const EMPTY_SEARCH_ITEMS = Object.freeze([
+  ...primaryItems,
+  ...emptyExtraItems
+]);
+const JISHO_API = "https://jisho.org/api/v1/search/words";
+const KANJI_API = "https://kanjiapi.dev/v1/kanji";
+async function searchJisho(query, { throwOnError = false } = {}) {
+  const term = query == null ? void 0 : query.trim();
+  if (!term || !isOnline()) return [];
+  try {
+    const data = await apiFetch(`${JISHO_API}?keyword=${encodeURIComponent(term)}`, {
+      timeout: 8e3,
+      retries: 1,
+      useProxy: false,
+      cacheKey: `jisho:${term}`,
+      cacheTTL: 10 * 60 * 1e3
+    });
+    if (!Array.isArray(data == null ? void 0 : data.data)) return [];
+    return data.data.slice(0, 20).map((entry) => ({
+      slug: entry.slug,
+      isCommon: entry.is_common || false,
+      jlptLevels: entry.jlpt || [],
+      tags: entry.tags || [],
+      japanese: (entry.japanese || []).map((jp) => ({
+        word: jp.word || "",
+        reading: jp.reading || ""
+      })),
+      senses: (entry.senses || []).map((s) => ({
+        partsOfSpeech: s.parts_of_speech || [],
+        englishDefinitions: s.english_definitions || [],
+        info: s.info || [],
+        restrictions: s.restrictions || []
+      }))
+    }));
+  } catch (e) {
+    if (throwOnError) throw e;
+    console.warn("[Jisho] Search error:", e.message);
+    return [];
+  }
+}
+async function fetchKanjiDetail(char, { throwOnError = false } = {}) {
+  if (!char || !isOnline()) return null;
+  try {
+    const data = await apiFetch(`${KANJI_API}/${encodeURIComponent(char)}`, {
+      timeout: 5e3,
+      retries: 1,
+      useProxy: false,
+      cacheKey: `kanji:${char}`,
+      cacheTTL: 60 * 60 * 1e3
+      // 1 hour
+    });
+    if (typeof (data == null ? void 0 : data.kanji) !== "string") return null;
+    return {
+      kanji: data.kanji,
+      meanings: data.meanings || [],
+      onReadings: data.on_readings || [],
+      kunReadings: data.kun_readings || [],
+      grade: data.grade || null,
+      strokeCount: data.stroke_count || 0,
+      jlpt: data.jlpt || null,
+      unicode: data.unicode || ""
+    };
+  } catch (error) {
+    if (throwOnError && (error == null ? void 0 : error.message) !== "HTTP 404") throw error;
+    return null;
+  }
+}
+function searchLocal(query) {
+  return searchLocalStudyData(query);
+}
+const JISHO_PART_OF_SPEECH_LABELS = {
+  Noun: "Danh từ",
+  Pronoun: "Đại từ",
+  Adverb: "Trạng từ",
+  Adjective: "Tính từ",
+  "Adverbial noun": "Danh từ trạng ngữ",
+  "Adjectival nouns or quasi-adjectives (keiyodoshi)": "Tính từ đuôi na",
+  "Godan verb with u ending": "Động từ nhóm 1 đuôi u",
+  "Godan verb with ru ending": "Động từ nhóm 1 đuôi ru",
+  "Godan verb with mu ending": "Động từ nhóm 1 đuôi mu",
+  "Godan verb with bu ending": "Động từ nhóm 1 đuôi bu",
+  "Godan verb with ku ending": "Động từ nhóm 1 đuôi ku",
+  "Godan verb with gu ending": "Động từ nhóm 1 đuôi gu",
+  "Godan verb with tsu ending": "Động từ nhóm 1 đuôi tsu",
+  "Godan verb with su ending": "Động từ nhóm 1 đuôi su",
+  "Ichidan verb": "Động từ nhóm 2",
+  "Suru verb": "Động từ する",
+  "Kuru verb - special class": "Động từ 来る",
+  "Transitive verb": "Tha động từ",
+  "Intransitive verb": "Tự động từ",
+  "Expression (phrase, clause, etc.)": "Biểu thức",
+  "Counter": "Trợ số từ",
+  "Particle": "Trợ từ",
+  "No-adjective (keiyodoshi)": "Tính từ na",
+  "I-adjective (keiyoushi)": "Tính từ i",
+  "Na-adjective (keiyodoshi)": "Tính từ na",
+  "Suffix": "Hậu tố",
+  "Prefix": "Tiền tố"
+};
+function translatePartsOfSpeech(parts = []) {
+  return parts.map((part) => JISHO_PART_OF_SPEECH_LABELS[part] || part).join(", ");
+}
+function DictionaryCard({ result }) {
+  var _a, _b, _c, _d;
+  const primary = ((_a = result.japanese) == null ? void 0 : _a[0]) || {};
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-card n4-dict-card", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-card-header", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-dict-card-word", lang: "ja", children: primary.word || primary.reading }),
+        primary.word && primary.reading && /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-dict-card-reading", lang: "ja", children: primary.reading })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-card-badges", children: [
+        result.isCommon && /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-badge n4-dict-card-badge-common", children: "Phổ biến" }),
+        (_b = result.jlptLevels) == null ? void 0 : _b.map((l) => /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-badge n4-dict-card-badge", children: l.toUpperCase() }, l)),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", "aria-label": `Nghe ${primary.word || primary.reading}`, className: "n4-btn n4-btn-ghost n4-btn-sm n4-dict-card-speak", onClick: () => speakJP(primary.word || primary.reading), children: "🔊" })
+      ] })
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "n4-dict-card-senses", children: (_c = result.senses) == null ? void 0 : _c.slice(0, 3).map((sense, i) => {
+      var _a2;
+      return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-card-sense", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-dict-card-pos", children: translatePartsOfSpeech(sense.partsOfSpeech) }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-dict-card-def", lang: "en", children: (_a2 = sense.englishDefinitions) == null ? void 0 : _a2.join("; ") })
+      ] }, i);
+    }) }),
+    ((_d = result.japanese) == null ? void 0 : _d.length) > 1 && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-card-alt", children: [
+      "Khác: ",
+      result.japanese.slice(1, 4).map((jp) => jp.word || jp.reading).join("、 ")
+    ] })
+  ] });
+}
+function KanjiDetailCard({ kanji }) {
+  var _a, _b, _c;
+  if (!kanji) return null;
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-card n4-dict-kanji", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "n4-dict-kanji-char", children: kanji.kanji }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-kanji-readings", children: [
+      ((_a = kanji.onReadings) == null ? void 0 : _a.length) > 0 && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-dict-kanji-label", children: "音: " }),
+        kanji.onReadings.join("、 ")
+      ] }),
+      ((_b = kanji.kunReadings) == null ? void 0 : _b.length) > 0 && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-dict-kanji-label", children: "訓: " }),
+        kanji.kunReadings.join("、 ")
+      ] })
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "n4-dict-kanji-meaning", children: (_c = kanji.meanings) == null ? void 0 : _c.join(", ") }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-kanji-meta", children: [
+      kanji.strokeCount > 0 && /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { children: [
+        "✏️ ",
+        kanji.strokeCount,
+        " nét"
+      ] }),
+      kanji.grade && /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { children: [
+        "📚 Cấp ",
+        kanji.grade
+      ] }),
+      kanji.jlpt && /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { children: [
+        "🏷️ N",
+        kanji.jlpt
+      ] })
+    ] })
+  ] });
+}
+function LocalResultCard({ item }) {
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-card n4-dict-local", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-dict-local-word", lang: "ja", children: item.word || item.kanji }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-dict-local-reading", lang: "ja", children: item.reading || item.on || "" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "n4-dict-local-meaning", children: item.meaning || item.title || "" })
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-local-actions", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-badge n4-dict-card-badge", children: item.source === "kanji" ? "Kanji" : "Từ vựng" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", "aria-label": `Nghe ${item.word || item.kanji}`, className: "n4-btn n4-btn-ghost n4-btn-sm n4-dict-card-speak", onClick: () => speakJP(item.word || item.kanji), children: "🔊" })
+    ] })
+  ] });
+}
+function Dictionary({ appSearchAction }) {
+  const [query, setQuery] = reactExports.useState("");
+  const [composing, setComposing] = reactExports.useState(false);
+  const normalized = query.trim();
+  const debouncedQuery = useDebouncedValue(normalized, 350);
+  const [submittedQuery, setSubmittedQuery] = reactExports.useState("");
+  const [onlineResults, setOnlineResults] = reactExports.useState([]);
+  const [kanjiDetail, setKanjiDetail] = reactExports.useState(null);
+  const [loading, setLoading] = reactExports.useState(false);
+  const [jishoFailed, setJishoFailed] = reactExports.useState(false);
+  const [kanjiFailed, setKanjiFailed] = reactExports.useState(false);
+  const [tab, setTab] = reactExports.useState("all");
+  const inputRef = reactExports.useRef(null);
+  const searchRequestRef = reactExports.useRef(0);
+  const lastQueryRef = reactExports.useRef("");
+  const loaded = useDataStore((state) => state.loaded);
+  const dataError = useDataStore((state) => state.error);
+  reactExports.useEffect(() => {
+    var _a, _b, _c;
+    if (!((_b = (_a = window.matchMedia) == null ? void 0 : _a.call(window, "(pointer: coarse)")) == null ? void 0 : _b.matches)) (_c = inputRef.current) == null ? void 0 : _c.focus({ preventScroll: true });
+    return () => {
+      searchRequestRef.current += 1;
+    };
+  }, []);
+  const doSearch = reactExports.useCallback(async (q, forceImmediate = false) => {
+    if (!forceImmediate && lastQueryRef.current === q) return;
+    lastQueryRef.current = q;
+    const requestId = ++searchRequestRef.current;
+    setSubmittedQuery(q);
+    setOnlineResults([]);
+    setKanjiDetail(null);
+    setJishoFailed(false);
+    setKanjiFailed(false);
+    const searchOnline = Boolean(q && isOnline());
+    setLoading(searchOnline);
+    if (!searchOnline) return;
+    const kanji = /^[\u4e00-\u9faf]$/.test(q) ? fetchKanjiDetail(q, { throwOnError: true }).then((data) => {
+      if (searchRequestRef.current === requestId) setKanjiDetail(data);
+    }, () => {
+      if (searchRequestRef.current === requestId) setKanjiFailed(true);
+    }) : Promise.resolve();
+    const words = searchJisho(q, { throwOnError: true }).then((results) => {
+      if (searchRequestRef.current === requestId) setOnlineResults(results);
+    }, () => {
+      if (searchRequestRef.current === requestId) setJishoFailed(true);
+    });
+    await Promise.all([kanji, words]);
+    if (searchRequestRef.current === requestId) setLoading(false);
+  }, []);
+  reactExports.useEffect(() => {
+    if (!composing && debouncedQuery === normalized) doSearch(debouncedQuery);
+  }, [composing, debouncedQuery, normalized, doSearch]);
+  const localResults = reactExports.useMemo(() => {
+    if (!submittedQuery || !loaded) return [];
+    const queryKey = submittedQuery.normalize("NFC").toLowerCase();
+    const exact = (item) => [item.word, item.kanji, item.reading, item.romaji, item.meaning].some((value) => typeof value === "string" && value.normalize("NFC").trim().toLowerCase() === queryKey);
+    return [...searchLocal(submittedQuery)].sort((a, b) => Number(exact(b)) - Number(exact(a)));
+  }, [submittedQuery, loaded]);
+  const current = Boolean(normalized && !composing && normalized === submittedQuery);
+  const local = current && tab !== "online" ? localResults : [];
+  const online = current && tab !== "local" ? onlineResults : [];
+  const detail = current && tab !== "local" ? kanjiDetail : null;
+  const waitingForLocal = tab !== "online" && !loaded && !dataError;
+  const busy = Boolean(normalized && !composing && (!current || waitingForLocal || tab !== "local" && loading));
+  const connected = isOnline();
+  const onlineError = current && tab !== "local" && !loading && (jishoFailed ? "Chưa tra được trên Jisho." : kanjiFailed ? "Chưa tải được chi tiết Kanji." : "");
+  const sourceUnavailable = onlineError || tab !== "online" && dataError || tab === "online" && !connected;
+  const noResults = current && !sourceUnavailable && !local.length && !online.length && !detail;
+  const clear = () => {
+    var _a;
+    setQuery("");
+    doSearch("");
+    (_a = inputRef.current) == null ? void 0 : _a.focus({ preventScroll: true });
+  };
+  const retry = () => {
+    var _a;
+    (_a = inputRef.current) == null ? void 0 : _a.focus({ preventScroll: true });
+    doSearch(submittedQuery, true);
+  };
+  const renderLocal = (items, offset = 0) => items.map((item, index) => /* @__PURE__ */ jsxRuntimeExports.jsx(LocalResultCard, { item }, `${item.source}-${item.word || item.kanji || item.reading}-${offset + index}`));
+  const jishoResults = online.map((result, i) => {
+    var _a, _b, _c, _d;
+    return /* @__PURE__ */ jsxRuntimeExports.jsx(DictionaryCard, { result }, result.slug || `${((_b = (_a = result.japanese) == null ? void 0 : _a[0]) == null ? void 0 : _b.word) || ((_d = (_c = result.japanese) == null ? void 0 : _c[0]) == null ? void 0 : _d.reading) || "result"}-${i}`);
+  });
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-page", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("form", { className: "n4-dict-search-card", role: "search", onSubmit: (event) => {
+      event.preventDefault();
+      if (!composing) doSearch(normalized, true);
+    }, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("h1", { className: "n4-dict-title", children: "Từ điển" }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-query-row", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-query-field", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            "input",
+            {
+              ref: inputRef,
+              className: "n4-input n4-dict-search-input",
+              type: "search",
+              "aria-label": "Tra từ Nhật, romaji hoặc tiếng Việt",
+              enterKeyHint: "search",
+              autoComplete: "off",
+              value: query,
+              onChange: (event) => setQuery(event.target.value),
+              onCompositionStart: () => setComposing(true),
+              onCompositionEnd: (event) => {
+                setQuery(event.currentTarget.value);
+                setComposing(false);
+              },
+              placeholder: "Tiếng Nhật, romaji, tiếng Việt"
+            }
+          ),
+          query && /* @__PURE__ */ jsxRuntimeExports.jsx("button", { className: "n4-dict-clear", type: "button", onClick: clear, "aria-label": "Xóa từ đang tra", children: "×" })
+        ] }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("button", { className: "n4-dict-submit", type: "submit", disabled: !normalized || composing, children: "Tra" })
+      ] })
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { className: "n4-lookup-disclosure n4-dict-tools", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("summary", { children: tab === "all" ? "Tùy chọn tra cứu" : `Tùy chọn tra cứu · ${tab === "local" ? "Dữ liệu N4" : "Jisho"}` }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("fieldset", { className: "n4-dict-sources", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("legend", { children: "Nguồn kết quả" }),
+        [["all", "Tất cả"], ["local", "Dữ liệu N4"], ["online", "Jisho"]].map(([value, label]) => /* @__PURE__ */ jsxRuntimeExports.jsxs("label", { children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("input", { type: "radio", name: "dictionary-source", value, checked: tab === value, onChange: () => setTab(value) }),
+          " ",
+          label
+        ] }, value))
+      ] }),
+      appSearchAction
+    ] }),
+    !connected && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "n4-dict-offline", children: "Đang ngoại tuyến. Bạn vẫn có thể tra dữ liệu N4." }),
+    normalized && tab !== "online" && dataError && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "n4-dict-offline", children: "Chưa tải được dữ liệu N4." }),
+    local.length > 0 && /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { "aria-label": "Dữ liệu N4", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("h2", { className: "n4-dict-section-title", children: [
+        "Dữ liệu N4 ",
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { children: local.length })
+      ] }),
+      renderLocal(local.slice(0, 5)),
+      local.length > 5 && /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { className: "n4-lookup-disclosure", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("summary", { children: [
+          "Xem thêm ",
+          local.length - 5,
+          " kết quả N4"
+        ] }),
+        renderLocal(local.slice(5), 5)
+      ] })
+    ] }, submittedQuery),
+    online.length > 0 && (local.length > 0 ? /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { className: "n4-lookup-disclosure", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("summary", { children: [
+        "Jisho.org · ",
+        online.length,
+        " kết quả"
+      ] }),
+      jishoResults
+    ] }, `jisho:${submittedQuery}`) : /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { "aria-label": "Jisho.org", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "n4-dict-section-title", children: "Jisho.org" }),
+      jishoResults
+    ] })),
+    detail && (local.length || online.length ? /* @__PURE__ */ jsxRuntimeExports.jsxs("details", { className: "n4-lookup-disclosure", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("summary", { children: [
+        "Chi tiết Kanji ",
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { lang: "ja", children: detail.kanji })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(KanjiDetailCard, { kanji: detail })
+    ] }, `kanji:${submittedQuery}`) : /* @__PURE__ */ jsxRuntimeExports.jsx(KanjiDetailCard, { kanji: detail })),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "n4-dict-status", role: "status", children: onlineError || (busy ? local.length ? "Đang tra thêm trên Jisho…" : "Đang tra cứu…" : noResults ? `Không tìm thấy kết quả cho “${normalized}”.` : "") }),
+    onlineError && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-recovery", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("button", { className: "n4-btn n4-btn-ghost", type: "button", onClick: retry, children: "Thử tra lại" }),
+      jishoFailed && /* @__PURE__ */ jsxRuntimeExports.jsx(
+        "a",
+        {
+          className: "n4-btn n4-btn-ghost",
+          href: `https://jisho.org/search/${encodeURIComponent(submittedQuery)}`,
+          target: "_blank",
+          rel: "noreferrer",
+          children: "Tra trên Jisho.org"
+        }
+      )
+    ] })
+  ] });
+}
+const NAV_SEARCH_ITEMS = NAV_ITEMS.map((item) => ({
+  ...item,
+  _searchText: `${item.label || ""} ${item.desc || ""}`.toLowerCase()
+}));
+function SearchResultList({ title, items, showDescriptions = true }) {
+  if (!items.length) return null;
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "n4-lookup-results", "aria-label": title, children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { children: title }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { children: items.map((item, index) => /* @__PURE__ */ jsxRuntimeExports.jsx("li", { children: /* @__PURE__ */ jsxRuntimeExports.jsxs(Link, { className: "n4-lookup-result", to: item.path, children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "n4-lookup-result__icon", "aria-hidden": "true", children: item.icon }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "n4-lookup-result__text", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("strong", { children: item.label }),
+        showDescriptions && item.desc && /* @__PURE__ */ jsxRuntimeExports.jsx("small", { children: item.desc }),
+        item.local === false && /* @__PURE__ */ jsxRuntimeExports.jsx("small", { children: "Trực tuyến" })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(ChevronRight, { className: "n4-lookup-result__arrow", size: 16, "aria-hidden": "true" })
+    ] }) }, `${item.path}-${item.label}-${index}`)) })
+  ] });
+}
+function InAppSearch({ onBack }) {
+  const [query, setQuery] = reactExports.useState("");
+  const term = query.trim();
+  const debouncedQuery = useDebouncedValue(term, 120);
+  const inputRef = reactExports.useRef(null);
+  const { vocab, kanji, grammar, minna } = useDataStore(useShallow((s) => ({
+    vocab: s.vocab,
+    kanji: s.kanji,
+    grammar: s.grammar,
+    minna: s.minna
+  })));
+  reactExports.useEffect(() => {
+    var _a, _b, _c;
+    if (!((_b = (_a = window.matchMedia) == null ? void 0 : _a.call(window, "(pointer: coarse)")) == null ? void 0 : _b.matches)) (_c = inputRef.current) == null ? void 0 : _c.focus({ preventScroll: true });
+  }, []);
+  const results = reactExports.useMemo(() => {
+    if (!debouncedQuery) return EMPTY_SEARCH_ITEMS;
+    const q = debouncedQuery.toLowerCase();
+    const navMatches = NAV_SEARCH_ITEMS.filter((item) => item._searchText.includes(q));
+    const dataMatches = searchAppData(q, { vocab, kanji, grammar, minna }, 20);
+    return [...navMatches, ...dataMatches];
+  }, [debouncedQuery, vocab, kanji, grammar, minna]);
+  const currentResults = term ? results : EMPTY_SEARCH_ITEMS;
+  const navResults = currentResults.filter((item) => item.cat !== "data");
+  const dataResults = currentResults.filter((item) => item.cat === "data");
+  const settled = term === debouncedQuery;
+  const showingShortcuts = !term || !debouncedQuery;
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-lookup-app-search", children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "n4-dict-search-card", role: "search", "aria-labelledby": "lookup-search-title", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("header", { className: "n4-lookup-search-header", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("h1", { id: "lookup-search-title", className: "n4-dict-title", children: "Tìm kiếm trong ứng dụng" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("button", { type: "button", className: "n4-btn n4-btn-ghost n4-lookup-app-link", onClick: onBack, children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx(ChevronLeft, { size: 16, "aria-hidden": "true" }),
+          " Từ điển"
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "n4-dict-query-field n4-lookup-search-field", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx(Search, { size: 18, "aria-hidden": "true" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(
+          "input",
+          {
+            ref: inputRef,
+            type: "search",
+            className: "n4-input n4-dict-search-input",
+            "aria-label": "Từ khóa tìm kiếm",
+            enterKeyHint: "search",
+            autoComplete: "off",
+            placeholder: "Từ vựng, kanji, ngữ pháp hoặc trang",
+            value: query,
+            onChange: (event) => setQuery(event.target.value)
+          }
+        ),
+        query && /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "n4-dict-clear", "aria-label": "Xóa từ khóa", onClick: () => {
+          var _a;
+          setQuery("");
+          (_a = inputRef.current) == null ? void 0 : _a.focus();
+        }, children: "×" })
+      ] })
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "v6-sr-only v5-visually-hidden", "aria-live": "polite", children: term && settled ? `${currentResults.length} kết quả` : "" }),
+    term && settled && !currentResults.length && /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "n4-lookup-empty", children: [
+      "Không tìm thấy kết quả cho “",
+      term,
+      "”."
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(SearchResultList, { title: showingShortcuts ? "Lối tắt" : "Trang và công cụ", items: navResults, showDescriptions: !showingShortcuts }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(SearchResultList, { title: "Nội dung học", items: dataResults })
+  ] });
+}
+function Lookup() {
+  const [searchParams, setSearchParams] = useSearchParams();
+  const loaded = useDataStore((state) => state.loaded);
+  const loadFromLegacy = useDataStore((state) => state.loadFromLegacy);
+  useEnsureLegacyDataLoaded(loaded, loadFromLegacy);
+  const activeTab = searchParams.get("tab") === "search" ? "search" : "dictionary";
+  const switchTab = (tab) => {
+    setSearchParams(tab === "search" ? { tab: "search" } : {});
+  };
+  return /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "n4-lookup-page", children: activeTab === "dictionary" ? /* @__PURE__ */ jsxRuntimeExports.jsx(Dictionary, { appSearchAction: /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "n4-btn n4-btn-ghost n4-lookup-app-link", onClick: () => switchTab("search"), children: "Tìm kiếm trong ứng dụng" }) }) : /* @__PURE__ */ jsxRuntimeExports.jsx(InAppSearch, { onBack: () => switchTab("dictionary") }) });
+}
+export {
+  Lookup as default
+};
