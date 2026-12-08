@@ -1,0 +1,3924 @@
+{
+  "schema": 1,
+  "refreshHostOnNavigation": true,
+  "retireWorld": true,
+  "precache": [
+    "assets/Content-BpC5DBvV.css",
+    "assets/Content-DdmEWKAE.js",
+    "assets/GodotLearningActivity-BujlSDuo.js",
+    "assets/GodotLearningActivity-Cr5QpoNt.css",
+    "assets/LessonIllustration-1H3IbL86.js",
+    "assets/LessonIllustration-B1_g0twZ.css",
+    "assets/a-quiet-park-DiZ6cYqD.webp",
+    "assets/bread-just-baked-DtE7UsN3.webp",
+    "assets/cake-my-mother-made-CpWXIW_D.webp",
+    "assets/call-when-you-arrive-JO1V1n77.webp",
+    "assets/can-play-the-guitar-BzMqhlm1.webp",
+    "assets/casual-school-question-CHfZjFA8.webp",
+    "assets/cat-under-the-desk-BiYALX6c.webp",
+    "assets/checking-weather-Dlls1xqs.webp",
+    "assets/conjugation-temple-B4Torrze.webp",
+    "assets/cook-with-music-3Yqmn2S8.webp",
+    "assets/correction-workshop-n7owxAby.webp",
+    "assets/daily-japanese-journal-B1hdHxkZ.webp",
+    "assets/easy-to-cut-DE7NKD42.webp",
+    "assets/eat-lunch-in-the-park-BO9w3cDZ.webp",
+    "assets/first-introduction-sM41PWxF.webp",
+    "assets/follow-instructions-CPLW5QWP.webp",
+    "assets/game-content-DFg1ZrbC.js",
+    "assets/give-a-friend-flowers-BnMyB50V.webp",
+    "assets/godot-learning-6cui1znA.js",
+    "assets/godot-learning-DtCe5pnI.css",
+    "assets/godot-learning-support-BAwOoTBd.js",
+    "assets/godot-minna-puzzles-DPtguVGX.js",
+    "assets/grammar-station-CdN9fyKG.webp",
+    "assets/grammar-teahouse-B4pnxq4F.webp",
+    "assets/grammar.v2-B-rIk5Yg.js",
+    "assets/i-think-the-painting-is-beautiful-J5Aofo6i.webp",
+    "assets/index-BDgTVnVt.js",
+    "assets/index-BOWMS7qI.css",
+    "assets/index-aLfgS_Ec.js",
+    "assets/japanese-learning-support-a8LD2Tk0.js",
+    "assets/kana-river-DUg9c_2Z.webp",
+    "assets/kanji-atelier-yWIfDqDq.webp",
+    "assets/kanji-battlefield-DXwgvV62.webp",
+    "assets/kanji-gate-C3GyUbV2.webp",
+    "assets/kanji.v2-CS5TJfx7.js",
+    "assets/keys-BIDRuUa3.js",
+    "assets/keys-G9tknHef.js",
+    "assets/kotoba-market-B18IlW5U.webp",
+    "assets/kotoba-orchard-CqWKdDkA.webp",
+    "assets/last-night-fireworks-CkB8bxza.webp",
+    "assets/learn-header-CwX4W7Ft.webp",
+    "assets/lesson-filter-D71mLDQ-.js",
+    "assets/lesson-illustrations-DIkJrPbI.js",
+    "assets/library-card-when-going-to-library-jY9gBq-v.webp",
+    "assets/library-grammar-buy-bread-on-our-way-DaHRubu_.webp",
+    "assets/library-grammar-cat-stole-fish-DtjBdDiV.webp",
+    "assets/library-grammar-check-the-window-latch-BQ28Icx1.webp",
+    "assets/library-grammar-choosing-the-stairs-FitRHs7u.webp",
+    "assets/library-grammar-fell-asleep-with-light-on-BYHuXjLU.webp",
+    "assets/library-grammar-finished-writing-a-letter-Bu0Xy6bq.webp",
+    "assets/library-grammar-folding-paper-by-example-Dnp0hdPh.webp",
+    "assets/library-grammar-knit-scarf-for-sister-CxO6cOJ1.webp",
+    "assets/library-grammar-polite-afternoon-visit-DsFIWQmc.webp",
+    "assets/library-grammar-said-the-cake-was-good-DUU9AoKt.webp",
+    "assets/library-grammar-study-for-study-abroad-DkSlaL-y.webp",
+    "assets/library-grammar-walk-after-rain-C8GAupiW.webp",
+    "assets/library-grammar-wants-to-adopt-puppy-7KnaF8R2.webp",
+    "assets/library-kanji-answer-in-class-BnaPUvN3.webp",
+    "assets/library-kanji-boat-under-bridge-I79kMQ-J.webp",
+    "assets/library-kanji-borrowing-book-from-friend-BpSepheK.webp",
+    "assets/library-kanji-children-playing-in-park-1nio7iay.webp",
+    "assets/library-kanji-cool-breeze-through-window-orp5_tiM.webp",
+    "assets/library-kanji-deciding-trip-date-BFb2xVQX.webp",
+    "assets/library-kanji-factory-worker-iLtSDy0U.webp",
+    "assets/library-kanji-making-breakfast-CcG4VXbs.webp",
+    "assets/library-kanji-new-town-building-BrwxqBPA.webp",
+    "assets/library-kanji-putting-on-sunhat-ChXXp1DA.webp",
+    "assets/library-kanji-rehearsing-presentation-ByK8vUil.webp",
+    "assets/library-kanji-setting-evening-sun-DwnB2dyv.webp",
+    "assets/library-kanji-voice-from-next-room-k23q5T5N.webp",
+    "assets/library-kanji-walk-dog-instead-DPFMRbU_.webp",
+    "assets/library-n5-grammar-chair-by-window-Ds9fDteH.webp",
+    "assets/library-n5-grammar-cold-so-wear-a-coat-Dlf9Ac5S.webp",
+    "assets/library-n5-grammar-compare-red-and-blue-bags-D7QqSb7d.webp",
+    "assets/library-n5-grammar-going-to-fish-7MH6r_V3.webp",
+    "assets/library-n5-grammar-invitation-to-tea-BjbWliKk.webp",
+    "assets/library-n5-grammar-swam-yesterday-IUOuVRK5.webp",
+    "assets/library-n5-kanji-apple-halves-oZQ6FY_M.webp",
+    "assets/library-n5-kanji-dog-outside-CR75h8RH.webp",
+    "assets/library-n5-kanji-heavy-bag-CdB54za5.webp",
+    "assets/library-n5-kanji-water-the-flowers-MiJqojQL.webp",
+    "assets/library-vocab-counting-five-CgpON_m9.webp",
+    "assets/library-vocab-dinner-reservation-Dy1QDn_7.webp",
+    "assets/library-vocab-door-opens-and-close-it-DgEUR7gn.webp",
+    "assets/library-vocab-dropped-apple-CLPUvIca.webp",
+    "assets/library-vocab-evening-dog-walk-TWzKSmsa.webp",
+    "assets/library-vocab-finally-finished-DfaSlfyh.webp",
+    "assets/library-vocab-grandmother-gardening-BD83r48G.webp",
+    "assets/library-vocab-happy-with-gift-BkIS_-pL.webp",
+    "assets/library-vocab-kind-stranger-B3TDhPrS.webp",
+    "assets/library-vocab-kitchen-location-UzN-ABlE.webp",
+    "assets/library-vocab-listening-in-class-DPjbmR3q.webp",
+    "assets/library-vocab-mailing-a-parcel-DCWZqlbv.webp",
+    "assets/library-vocab-moored-in-harbor-iiD6Jtcm.webp",
+    "assets/library-vocab-mountain-hiking-BFW6XfVJ.webp",
+    "assets/library-vocab-rain-so-read-DT8GNUwN.webp",
+    "assets/library-vocab-sore-shoulder-MwAw8NL3.webp",
+    "assets/library-vocab-summer-festival-M1UeSbU8.webp",
+    "assets/library-vocab-two-books-counter-n_xWoYpL.webp",
+    "assets/library-vocab-violin-practice-Cg9Bsr5T.webp",
+    "assets/library-vocab-visiting-a-home-Hy-KQKHi.webp",
+    "assets/library-vocab-which-cap-BbkmyYAl.webp",
+    "assets/library-vocab-white-socks-B3r7WIx4.webp",
+    "assets/liking-music-WdbWU0bt.webp",
+    "assets/loader-5v9dMdbJ.js",
+    "assets/looks-delicious-Dr8h2UDo.webp",
+    "assets/may-i-take-a-photo-GtY0Qudj.webp",
+    "assets/minna-C8PSl7cI.js",
+    "assets/minna-lantern-header-BDnCsfVB.webp",
+    "assets/minna-lessons-B18zDfkd.js",
+    "assets/morning-running-plan-BafZHl7D.webp",
+    "assets/neighbor-lends-umbrella-D8Qml4Uv.webp",
+    "assets/no-swimming-BaPFdGOK.webp",
+    "assets/offer-to-carry-luggage-LDtS-TVu.webp",
+    "assets/pack-in-advance-B35UpAwt.webp",
+    "assets/passages-n4-C4gYh1pi.js",
+    "assets/photographing-flowers-BN6wB2Jz.webp",
+    "assets/picnic-if-fine-BDDWc96e.webp",
+    "assets/please-do-not-eat-here-BWPNiIaz.webp",
+    "assets/praised-for-essay-DwekfPzu.webp",
+    "assets/presentation-BE1Rkvxe.js",
+    "assets/rain-forecast-C7CmQap2.webp",
+    "assets/rain-indoor-practice-CBW5LlXQ.webp",
+    "assets/reading-and-walking-on-sunday-DNth38Vj.webp",
+    "assets/reception-over-there-B-LZtuzA.webp",
+    "assets/rent-a-bicycle-Ci8oWamY.webp",
+    "assets/saving-for-trip-UUIDoYgo.webp",
+    "assets/snow-on-radio-Cfbv_P9h.webp",
+    "assets/sort-post-office-BiQ71INu.webp",
+    "assets/sound-studio-DolRrfsr.webp",
+    "assets/station-cover-CCPP5CSl.webp",
+    "assets/station-grammar-B0sdhS6d.webp",
+    "assets/station-kanji-80j6fWqT.webp",
+    "assets/story-lesson-illustrations-BQQQ-wea.js",
+    "assets/teacher-has-window-opened-5XUEY1Ff.webp",
+    "assets/teacher-reads-newspaper-Ttb_-7SL.webp",
+    "assets/teaching-my-sister-kanji-BRO1CBsg.webp",
+    "assets/this-is-my-dictionary-IPg__EOs.webp",
+    "assets/three-apples-at-the-market-CmQxT-Nr.webp",
+    "assets/ticket-vocab-B3duz_Yb.webp",
+    "assets/train-delay-late-class-CYQ2FNE0.webp",
+    "assets/umbrella-left-behind-BBM1ZvIs.webp",
+    "assets/useEnsureLegacyDataLoaded-9QrA_p_S.js",
+    "assets/vendor-icons-C9qbQYEl.js",
+    "assets/vendor-react-DMamQVB4.js",
+    "assets/vendor-router-Cim16nvG.js",
+    "assets/vendor-runtime-BbOs9S9B.js",
+    "assets/vendor-supabase-WVQeR_KI.js",
+    "assets/vocab.v2-BilQu_Iy.js",
+    "assets/wake-up-in-the-morning-BtR6Urfq.webp",
+    "assets/want-a-new-bicycle-B2VvqeR5.webp",
+    "assets/wet-commuter-DjKIs4oq.webp",
+    "assets/write-your-name-CA4Dezh8.webp",
+    "favicon-16.png",
+    "favicon-192.png",
+    "favicon-32.png",
+    "favicon-512.png",
+    "favicon.ico",
+    "favicon.svg",
+    "game/world/index.html",
+    "index.html",
+    "manifest.json",
+    "world/index.html"
+  ],
+  "assets": [
+    {
+      "url": "assets/AIGameHelper-C2vMMw1I.js",
+      "bytes": 33712,
+      "sha256": "403d52ae8764dc26cfe7e1de1eb0689572cacb7bdf8dfaa91638eb641c2a602b"
+    },
+    {
+      "url": "assets/AdminDashboard-BaRB8xeE.js",
+      "bytes": 323300,
+      "sha256": "b8efd7525ef314c2e4f0468cb6bca46a42beed1b29c8da45c06f6360cf64bae4"
+    },
+    {
+      "url": "assets/AdminDashboard-CbyAovsp.css",
+      "bytes": 4688,
+      "sha256": "e8cc5ed2161d8536a1e68ee4206178ffb5ce69c160e9fe1c3871c7baef7acd08"
+    },
+    {
+      "url": "assets/AdventureArena-A78G9r9C.css",
+      "bytes": 8734,
+      "sha256": "b85d1e8195fbd2c4eff40226a8a2ee296f5cf95ec23639e6ca2c7e128479fec2"
+    },
+    {
+      "url": "assets/AdventureArena-goQHnlO1.js",
+      "bytes": 70321,
+      "sha256": "590a5232874ffbaa346ec77378572c96ddb110b1afd59270908211f58168c92f"
+    },
+    {
+      "url": "assets/Analytics-riqFwDhJ.js",
+      "bytes": 58806,
+      "sha256": "5a8609c77347e508b6472df9087a26eddb7493ff7ebb7047a44f78bf7637aa5c"
+    },
+    {
+      "url": "assets/BountyBoardPage-MnuzQOVj.js",
+      "bytes": 6276,
+      "sha256": "6f438e69536a47db536562cd317efe975219610d89804dd8d7de15192854eb91"
+    },
+    {
+      "url": "assets/CelebrationOverlay-Bp4zKmPo.js",
+      "bytes": 142,
+      "sha256": "f5c89c5e4172084117229036575e6eee0cd41196c9c81da23833fa0e15be22ae"
+    },
+    {
+      "url": "assets/ChallengeQuiz-1tgyn7ur.js",
+      "bytes": 31548,
+      "sha256": "dc91224ad65c28ba5b3f9494301a5bc36ef3a89d24eeb43deba1b07c3bd6da45"
+    },
+    {
+      "url": "assets/CollectionsPage-BFjSQXH2.js",
+      "bytes": 8701,
+      "sha256": "a73353c3889ec41959c2c4d9d8c4f8aca23cb04dd5335eae2e0d0dfd45f615f5"
+    },
+    {
+      "url": "assets/ConfettiBurst-BBdPNXs5.js",
+      "bytes": 1696,
+      "sha256": "e706c229e7875116c535412cb239ba5e88cedb0e7f1b9740d8e89ae12b8bca5e"
+    },
+    {
+      "url": "assets/ConjugationDojo-1Y3_XCBC.js",
+      "bytes": 103758,
+      "sha256": "811e01bd28735d882462edd6df1437626b2ac1e33703838c8cd7ba896cacbc87"
+    },
+    {
+      "url": "assets/Content-BpC5DBvV.css",
+      "bytes": 14610,
+      "sha256": "3aa5b9cdb158d5d6c25c31ac44a813168db8bca0ae63acd7af707411e67671af"
+    },
+    {
+      "url": "assets/Content-DdmEWKAE.js",
+      "bytes": 184274,
+      "sha256": "b315591ef88a8df7471b7fa23d44a9eb65e3e4a2802519d71ba79b63a0e30790"
+    },
+    {
+      "url": "assets/DailyPractice-n8NgpF_3.js",
+      "bytes": 27039,
+      "sha256": "75565e350b39da0edf3eb45e6d7930627a51b38c8fdd218e7c716cec8441764b"
+    },
+    {
+      "url": "assets/DailyPractice-sZecCyff.css",
+      "bytes": 6567,
+      "sha256": "e1af6003296e32bacbfc4de1e207747a91b3c91dbaec57541b166b7f589ff26a"
+    },
+    {
+      "url": "assets/DailyStudyResults-BfnmN_ae.js",
+      "bytes": 15539,
+      "sha256": "4c9febd8e07fc4e13eba76a103c1449d4f484eabf2605f384b348e8f1b973e41"
+    },
+    {
+      "url": "assets/DailyStudySession-pbn3g9HH.js",
+      "bytes": 12330,
+      "sha256": "07d868accdae5eb8f430d1141b15d3e5c3502af3df40a22da4ea67e97802eed0"
+    },
+    {
+      "url": "assets/DraftFeaturesPage-DElHNMLL.js",
+      "bytes": 99645,
+      "sha256": "f8279447fd8db953686670c98c0ee470dae14b324617f990ed20b81f4bd1390e"
+    },
+    {
+      "url": "assets/EconomySceneHero-DIF2m_2x.js",
+      "bytes": 120,
+      "sha256": "0f65f5ee8efd771bfb26e1f8dfa3b27b78b48711af4f25431a52bf556fca1467"
+    },
+    {
+      "url": "assets/EconomyStatsPage-BwE683Rx.js",
+      "bytes": 20246,
+      "sha256": "99c76207e028055817e651608027573481ddcca3270f9076fce8bb3f2c372493"
+    },
+    {
+      "url": "assets/FactionPage-lfvYVHuf.js",
+      "bytes": 4731,
+      "sha256": "320f26cce9bc3eb7b38775b6d049c8fadaa79711c291e8cf740785970ebe0623"
+    },
+    {
+      "url": "assets/FillBlankMode-CxMETD8C.js",
+      "bytes": 11851,
+      "sha256": "0372520a22b664e438ee86a19c31a17b60612a1564627cae5b5a8d9ef7210cc8"
+    },
+    {
+      "url": "assets/FlashcardMode-MEOZsozI.js",
+      "bytes": 19754,
+      "sha256": "7fd5eb4d6fdc1ec497680bfe99cf9f40eecc55c75ebd9627bf8777546508ab69"
+    },
+    {
+      "url": "assets/GachaPage-C0jkVZ7V.js",
+      "bytes": 46198,
+      "sha256": "435f294acb5d9fe7da8c07bfe31fcd2adc488eb1ffe90a13ab7babe4c4293e0b"
+    },
+    {
+      "url": "assets/GachaPage-CpRxYkrc.css",
+      "bytes": 14184,
+      "sha256": "eae73aeda38a3f4699826e2afc5699413874b719aa337148dd8dbf86e4b2031b"
+    },
+    {
+      "url": "assets/GamblingPage-Bq78aMzc.js",
+      "bytes": 36272,
+      "sha256": "2f1417f1bf88d581be7c1f47dceb5033f22c0537f31b4be1fe47a9ce14b43215"
+    },
+    {
+      "url": "assets/GamblingPage-Dp56l-6c.css",
+      "bytes": 13717,
+      "sha256": "ea59edee4b595c6dbd96008e0bcc8c8fa079c069eb5d6ce95663ce64bc90bc75"
+    },
+    {
+      "url": "assets/Game3DBackdrop-BWelJtzD.js",
+      "bytes": 254,
+      "sha256": "029bcc335b33770ca0395bff98a63b63608e97d1dc04d79a6157f0730707b7da"
+    },
+    {
+      "url": "assets/GameplayEffects-BHxMfusV.js",
+      "bytes": 8793,
+      "sha256": "e79ef4726a6d027e589162fd28a126329c7321cb8db40d0e619347fe7f9f38e9"
+    },
+    {
+      "url": "assets/GodotGameplayEntry-CLsefyKO.js",
+      "bytes": 52362,
+      "sha256": "222b4864f9597bcd5e6e407eeebb3bca8f34ccb4033055bc69fd946d2f890111"
+    },
+    {
+      "url": "assets/GodotLearningActivity-BujlSDuo.js",
+      "bytes": 88503,
+      "sha256": "6e9d2e9c767f28f0497ab6384646c2a4122a4f9dc0bd4541f7317d53e2e2aafc"
+    },
+    {
+      "url": "assets/GodotLearningActivity-Cr5QpoNt.css",
+      "bytes": 5899,
+      "sha256": "bf9b009f2aeca0f02e98e36912c17959ff214622f3ebbbb52953e8d6cc4ad741"
+    },
+    {
+      "url": "assets/GrammarArena-53R0-Lze.js",
+      "bytes": 117368,
+      "sha256": "ece7425e741204faf566874923bcd392378b833b8f1b63a03855ce6cec964d7a"
+    },
+    {
+      "url": "assets/HitPause-BEzg5i-7.js",
+      "bytes": 1631,
+      "sha256": "040d89c10d6f916fa2dea6fd1bec08319809f25c0e1234f85e33619495732c14"
+    },
+    {
+      "url": "assets/IOSGroupedList-BVuoT4sz.js",
+      "bytes": 2496,
+      "sha256": "b24b08d328989ed35210f47be0939c3d2cae60879b89e0a0575bfd74f2b35ab9"
+    },
+    {
+      "url": "assets/IllustratedScenarioEntry-Mpsxie_v.js",
+      "bytes": 2370,
+      "sha256": "41b200c9d977bd907c3b2d25172f3a5b2ca281607ed1c561fe062a8084bd447a"
+    },
+    {
+      "url": "assets/Inbox-twVeYZB6.js",
+      "bytes": 20543,
+      "sha256": "06d4d02f977575955d3134a05eed83b1d6d57b135b9dbb6afcf3dc14e396a202"
+    },
+    {
+      "url": "assets/InventoryPage-DnU4E_18.js",
+      "bytes": 40561,
+      "sha256": "3ab941af8bb8b38f02657e5745925c52274bd9bc70324e39ba379296a499c79b"
+    },
+    {
+      "url": "assets/JLPTMock-C_Fl_XPE.js",
+      "bytes": 25501,
+      "sha256": "dda81ee685b8a587b052ded8314d35b14e1ec4cc0dadea3ed2beb6589184ebe6"
+    },
+    {
+      "url": "assets/KanjiAcademy-KwYZ6REi.js",
+      "bytes": 71155,
+      "sha256": "b79f21d2ddd5e74156e9c0b96fa77dc5b87e8a721cd3082e6ace21756d6cf316"
+    },
+    {
+      "url": "assets/KanjiBattleMode-exM67Gd9.js",
+      "bytes": 22316,
+      "sha256": "5fd6a8d6202ba9a7ba74bd5d8495139ed67220a801cfe3b0fc7e6246fff01407"
+    },
+    {
+      "url": "assets/KendoDojoScene-DSRS0xVs.js",
+      "bytes": 2642,
+      "sha256": "348b82a2dd554bc5cc4d6680e9663efd2149c3fa1f8b545d6111322354380caa"
+    },
+    {
+      "url": "assets/KendoTournamentPage-DRrAWjSV.css",
+      "bytes": 14681,
+      "sha256": "c1b20b8486753b46a12dd28c6835ddd137d650227f82236833f40bdb97639714"
+    },
+    {
+      "url": "assets/KendoTournamentPage-oRPQJlQy.js",
+      "bytes": 15500,
+      "sha256": "024ce2d685bcfcfafaea4297575eca243872c40b999825c8dda332be689d73d0"
+    },
+    {
+      "url": "assets/LessonIllustration-1H3IbL86.js",
+      "bytes": 4808,
+      "sha256": "31deae7f01d3b389fa2cc7105d006c25851d27d491222ccdab8de07c5d7ce38b"
+    },
+    {
+      "url": "assets/LessonIllustration-B1_g0twZ.css",
+      "bytes": 4257,
+      "sha256": "6fe82b42a40fb581e362581e08e7191e1fbea6f94606558e967fc6323d7273d7"
+    },
+    {
+      "url": "assets/ListeningLab-CUvf-FHz.css",
+      "bytes": 30927,
+      "sha256": "63a4d2d96b7544df80047486abea34d58786c2f406fbbe74f3523f7de3c7d0aa"
+    },
+    {
+      "url": "assets/ListeningLab-r0-PKknV.js",
+      "bytes": 141443,
+      "sha256": "0c591c0386c0180a445fadedc51847641289f5ca975ff03d6198f689b69077bb"
+    },
+    {
+      "url": "assets/MangaAlcoveScene-BTfVCTSs.js",
+      "bytes": 1725,
+      "sha256": "07e133c77ae2d6da581279139ac8929ba12bd9855660cb19a219675022b4e85e"
+    },
+    {
+      "url": "assets/MangaLibraryPage-CcjZtT9w.js",
+      "bytes": 7618,
+      "sha256": "655a8a3fd49f80ff5b2cff09f7dbc24e2bfadd5bf0e551d07057a0ba1f512141"
+    },
+    {
+      "url": "assets/MangaLibraryPage-r3wDew-j.css",
+      "bytes": 10445,
+      "sha256": "08a64b786ad20cd4c18e4c860250719abde61bc4cd6d9adfd646f01a5d48ed7b"
+    },
+    {
+      "url": "assets/MarketPage-D_kAAw8Z.js",
+      "bytes": 19200,
+      "sha256": "54550bc41fd030339c67ff2526bd54b01765225205d6226e68694b33da2325f6"
+    },
+    {
+      "url": "assets/MatchMode-UXCOSM99.js",
+      "bytes": 11261,
+      "sha256": "03f05962e4a8415806506835e40bd912dd4fef0468c23b733592d782dc3ea482"
+    },
+    {
+      "url": "assets/MechaGaragePage-CyPMomns.css",
+      "bytes": 10457,
+      "sha256": "d1f1ca3f76a60f372e41fac8f5ca266249689dafe096ed925743dbf6129c3f58"
+    },
+    {
+      "url": "assets/MechaGaragePage-smzqGo7z.js",
+      "bytes": 8069,
+      "sha256": "99b5016db10fa149192baced7d6cbf3313572a6f3c616a1003076b50476b6083"
+    },
+    {
+      "url": "assets/MechaGarageScene-DLy48Be2.js",
+      "bytes": 2832,
+      "sha256": "ccd82ce9050343d0c1734f9578547fcad68196484e2d59c97f506a12b55a2ed7"
+    },
+    {
+      "url": "assets/MindTricks-C7aWdWr4.js",
+      "bytes": 39821,
+      "sha256": "7c0e71e9c9e3aceea649dee723ef8d4c601e870c98c8c0c379b262af81bb5704"
+    },
+    {
+      "url": "assets/MindTricks-DgSOWZmw.css",
+      "bytes": 6855,
+      "sha256": "25fb613e5c5b8db8d49df12799cf79448a9fc32fb13aca428261fc4de35f5288"
+    },
+    {
+      "url": "assets/MinnaLessons-CLDfBpgV.js",
+      "bytes": 24531,
+      "sha256": "ec82f9ca44e68e68cdc74b8eb5c320bc8ba8e8f358dbe98958c653cd9832da58"
+    },
+    {
+      "url": "assets/MissionsPage-Bz__HZ4w.js",
+      "bytes": 24194,
+      "sha256": "80c739bab4a55414866a0bc5c7ab9b11b9062e7f9413cc3831bb327b10772d4b"
+    },
+    {
+      "url": "assets/ModeResultsScreen-BvhueovD.css",
+      "bytes": 10837,
+      "sha256": "4366ad9c7d5401b23eac1fba13f069672846a3b03c69db351571fe4209749687"
+    },
+    {
+      "url": "assets/ModeResultsScreen-Mu3ZAi7Q.js",
+      "bytes": 37636,
+      "sha256": "b4c0e72d05706dc778279893bb561df779548941d0fcbf6c620ffe7a44069462"
+    },
+    {
+      "url": "assets/ModelViewer-CITwoO2I.js",
+      "bytes": 960,
+      "sha256": "4efa6178dc616c0906a641fa1086aab94f31d215c5facc051ececfe7cac2a3be"
+    },
+    {
+      "url": "assets/ModelViewerRenderer-DsK8uxhb.js",
+      "bytes": 52674,
+      "sha256": "d3d04b4b543ecfb29db3af98a9c2151efa09d2e5f04827c107fd99e51187d5a5"
+    },
+    {
+      "url": "assets/NekoCafePage-DDpRDYcf.css",
+      "bytes": 11380,
+      "sha256": "4fe22adb56e7196545cbeeb83b1659ca8346721ea506810cdd21885e4ddf8ac2"
+    },
+    {
+      "url": "assets/NekoCafePage-DPqt2Qph.js",
+      "bytes": 14145,
+      "sha256": "0192545cc2732ccc7e82e40c686e336affe065b80b30b0484444754291d6e67d"
+    },
+    {
+      "url": "assets/NotFound-Bp5fuK6s.js",
+      "bytes": 1014,
+      "sha256": "71d680e1dd09d2d278b593eb83b7517598c987c99d850be6f9a1d2b3bc2382a0"
+    },
+    {
+      "url": "assets/OmikujiShrinePage-BBVXFgPS.css",
+      "bytes": 12969,
+      "sha256": "69bb4fab59d0be166723f5145a831b273b9441b9256a7eb45eff56e79f5931c8"
+    },
+    {
+      "url": "assets/OmikujiShrinePage-DNXVR1TG.js",
+      "bytes": 10843,
+      "sha256": "484cc101a4b1cdbc67e299ce1edeffa126b7b29ec947d4aa54372a850114b33a"
+    },
+    {
+      "url": "assets/OmikujiShrineScene-DTWrKJeT.js",
+      "bytes": 2394,
+      "sha256": "4c1597d0ad0a3ac48b98a63c4d63e6161c71e96fe4e3851e967e789fd5b68657"
+    },
+    {
+      "url": "assets/OnsenPage-BGJDFK1o.css",
+      "bytes": 12250,
+      "sha256": "ce9fad211a78ff7834f9ac66082ec6f59b35e2eed86082a4baadd526dc352f20"
+    },
+    {
+      "url": "assets/OnsenPage-DgRqa67k.js",
+      "bytes": 9398,
+      "sha256": "3eeb830ffe2d1a0d6ad288df1ece7db03a922a77a6625e1693dc502050295e0d"
+    },
+    {
+      "url": "assets/OnsenScene-DImU-uHk.js",
+      "bytes": 3184,
+      "sha256": "07af564516b4da443be976248f0ff03e9dd11080163526f49858ce3c8f878c9c"
+    },
+    {
+      "url": "assets/OrigamiStudioPage-CYp3aDdQ.css",
+      "bytes": 10494,
+      "sha256": "75453def8827d4c029a5999184a5e6991b731ce0127214e51c2f82d164672f50"
+    },
+    {
+      "url": "assets/OrigamiStudioPage-w6Ghapnc.js",
+      "bytes": 8467,
+      "sha256": "b3fa7a5396bda1105d65c53f0f4a257e358e0d8283eb040eddcc471fcdf70c79"
+    },
+    {
+      "url": "assets/OrigamiStudioScene-C4imP82_.js",
+      "bytes": 1588,
+      "sha256": "bc4a5e5e9e0752e28e4e23782f33b175a1d99b7d2cd1f04ed5b336c5d99e9fb7"
+    },
+    {
+      "url": "assets/PetPage-DsZIIKOz.js",
+      "bytes": 10200,
+      "sha256": "df440ceac50c58e47d83d95344a78625a3b543594ca784ac279238dcaf8f4d4e"
+    },
+    {
+      "url": "assets/PhaseRibbon-CiPgI-xl.js",
+      "bytes": 3234,
+      "sha256": "f432b1344325f4017f89dc06eb3080bd7e14c634dbfc72267de77b849275e0b9"
+    },
+    {
+      "url": "assets/PracticeHub-BCRd-3Ts.js",
+      "bytes": 18343,
+      "sha256": "555adda01be99d92ae7075b108db5ac410cb8da9bf4c7ddbb3aa0928a6c6f7a7"
+    },
+    {
+      "url": "assets/PracticeHub-BkXdkD_S.css",
+      "bytes": 21174,
+      "sha256": "a2a76cced39eece99ccd4c8a09490e48a6189c643543a61896c267bf511e2d25"
+    },
+    {
+      "url": "assets/ProfilePage-Bu4ELr_Z.js",
+      "bytes": 13911,
+      "sha256": "752cbbc0ec5e0140f578567b000b4696c1817960b2e2044be6a58275038314ca"
+    },
+    {
+      "url": "assets/ProfilePage-hW9GwmXA.css",
+      "bytes": 16606,
+      "sha256": "f43d5522fe708c5572ecf56b87c5d3d9ca25afbea21ff87bfbb9d9c9c981c005"
+    },
+    {
+      "url": "assets/PuzzleWorld-B1ACQWwV.css",
+      "bytes": 7742,
+      "sha256": "a1878034a3cbe86b2d504858aca8511adf2329ba02752800befd89b6792f07b4"
+    },
+    {
+      "url": "assets/PuzzleWorld-DcIOqmeV.js",
+      "bytes": 46864,
+      "sha256": "f008f1eece95be746eaebef4cba2621bef38c127f0ac103f4a5244fa32aaf9ca"
+    },
+    {
+      "url": "assets/QualityContext-m-3uIkS9.js",
+      "bytes": 7926,
+      "sha256": "36b24e7c36e7d0fde5c3ce3ee2b51402012ca91fdcc86d3c7749913091ee72b0"
+    },
+    {
+      "url": "assets/QuestChainPage-DJ2BFMcj.js",
+      "bytes": 6500,
+      "sha256": "8507fe0d5585eca2d408e23d59018c0d5aaed3f23d6b137b6df37305d3945d24"
+    },
+    {
+      "url": "assets/QuizFeedback-CnA6FrkO.js",
+      "bytes": 6800,
+      "sha256": "ce6173b7e3f537b1b2bac0ebf6612e90c42a34efb6f777efa32724456e8fe4d0"
+    },
+    {
+      "url": "assets/QuizMode-n0vJs9QS.js",
+      "bytes": 31106,
+      "sha256": "0f9ad2c54f5f39c73f768ba3a9f849b8224d3cbdf136455433c7985692e9374e"
+    },
+    {
+      "url": "assets/RamenCounterScene-Da97vBwL.js",
+      "bytes": 2157,
+      "sha256": "f7b70ce67bc36c27cdb132c90f0ee9186a5a36d278f950db0e230f65d16bd26b"
+    },
+    {
+      "url": "assets/RamenShopPage-D6ly2nAj.js",
+      "bytes": 31012,
+      "sha256": "5fef223104df10c1a5fa6909660f0d5f6682ff8408d09bab8d7fa7f409f61624"
+    },
+    {
+      "url": "assets/RamenShopPage-DUsSy1Ry.css",
+      "bytes": 13173,
+      "sha256": "e7be202adde25fe971c05926b73b2ede17124abe499b3db0e73f619e1dcaa581"
+    },
+    {
+      "url": "assets/RarityAura-BCgqmSY0.js",
+      "bytes": 1114,
+      "sha256": "eb21dd86ba94312b3c7bf2b4faa18d0dd6e9a53ffe7cc017be11f6a194ec6bef"
+    },
+    {
+      "url": "assets/ReadingRoom-BTuIg3rC.css",
+      "bytes": 9583,
+      "sha256": "7194f4c748344a5018ee3b95ee2b38763dbdbe3973c4164c46cc1f32cf7c6004"
+    },
+    {
+      "url": "assets/ReadingRoom-CPCToLp-.js",
+      "bytes": 50621,
+      "sha256": "e6713b0401c8916e3eaefd44b483bf9a9704b84bbc61d0a2729d169dc543a3e9"
+    },
+    {
+      "url": "assets/RhythmTrack-CrHyscVN.js",
+      "bytes": 5638,
+      "sha256": "843a9ef04cc33406b7f2f7a69c1a43f30274b2ed8337ac8be6b29f64936c8b2f"
+    },
+    {
+      "url": "assets/ScaffoldingLayer-BjthdUZn.js",
+      "bytes": 2954,
+      "sha256": "91e9c87b7fb74f3ec250d6c61c415e9cb940a0ea61c9db414552dc36c3dd54ac"
+    },
+    {
+      "url": "assets/SceneContainerRenderer-BibCqAYJ.js",
+      "bytes": 5839,
+      "sha256": "50bca4ad6d851631a5a50cad02c5f1a274d8ff8bf72d91a9067059a06e580988"
+    },
+    {
+      "url": "assets/ScratchCardPage-Bco20uae.js",
+      "bytes": 13260,
+      "sha256": "6a9a15c55d2f79f1c734b9c9682fb64294ff66059e377768ffad8ea32dc41b40"
+    },
+    {
+      "url": "assets/SenseiRoomPage-CexaVUIW.js",
+      "bytes": 8324,
+      "sha256": "08e6fc4a7858996fa93d1ee9b0708577b6b2f42c7e3738152dd41c90e6280ed5"
+    },
+    {
+      "url": "assets/SentenceBuildMode-6_PVPgJF.js",
+      "bytes": 13475,
+      "sha256": "587b604f77e322e2ba2629435ad0e5a8833aed823c031219e1184b80b7640807"
+    },
+    {
+      "url": "assets/SentenceBuildMode-BckzqNHP.css",
+      "bytes": 20327,
+      "sha256": "9680968026a3f7d96254153b205c134b0e0ace7f4d6248ec46491a4c5bb93dc6"
+    },
+    {
+      "url": "assets/Settings-DqZWNLo7.js",
+      "bytes": 123026,
+      "sha256": "27c2de42c94c97868b98208b563aece36e1c0d12c8baba862b103cb2747aa97e"
+    },
+    {
+      "url": "assets/ShopPage-BN8mJDIi.js",
+      "bytes": 40909,
+      "sha256": "cb613ce7c5840c9e829be228d1e5f2bc7087b0f13cda1b401594173cdc865013"
+    },
+    {
+      "url": "assets/SkillTreePage-BokdA7db.js",
+      "bytes": 8660,
+      "sha256": "80488744b7b813f2ae402d33e39b9d5796c8e4f91d12009f027bb49b314e8152"
+    },
+    {
+      "url": "assets/SparklePing-J-nLr2-B.js",
+      "bytes": 869,
+      "sha256": "b5687f2eedbbd58bbb4bc2274b1196b8f1b41080a4af2f555ba682dae388e27a"
+    },
+    {
+      "url": "assets/StoryMode-B4orAei6.css",
+      "bytes": 8126,
+      "sha256": "acd1157e40fbae799861e53038adb9eea78eb62b542a1de56439f77097bd5c1b"
+    },
+    {
+      "url": "assets/StoryMode-DhyJQ8sY.js",
+      "bytes": 27543,
+      "sha256": "803e29974320e68af8902215df586e044c321d14b0f7113a7735c5ade89bb05b"
+    },
+    {
+      "url": "assets/StoryQuestPage-ww54JlEz.js",
+      "bytes": 12580,
+      "sha256": "d179c903665b5e73389067a8b8c0953383b0640f06bb5eb99bd25335a1103240"
+    },
+    {
+      "url": "assets/StrokeCanvas-4hp97k9s.js",
+      "bytes": 5260,
+      "sha256": "f1272f7f85825653fa84cb83174e837f4d567b6f74d26ac701440baec72953ba"
+    },
+    {
+      "url": "assets/StudyRoomPage-D1l02yRz.js",
+      "bytes": 9525,
+      "sha256": "4f288788fead8a7378295a350f8b416b032bfc0852b569e7150e856c32606ff2"
+    },
+    {
+      "url": "assets/SubgameCanvas-CHfg1wBF.js",
+      "bytes": 1190,
+      "sha256": "9d38ae5f0dfff9cfbcad353a7719757afa15217116c89aeec91a513d145b998e"
+    },
+    {
+      "url": "assets/SubgameCanvasRenderer-CcKepOpg.js",
+      "bytes": 2637,
+      "sha256": "9f85e40f2a788659458720de8f47921ad11b2e99a8c623d19950a02cacb629e3"
+    },
+    {
+      "url": "assets/SwipeGesture-vR6sE2GT.js",
+      "bytes": 3729,
+      "sha256": "5efeafd3a2db186e3cf19e2806b9739f34a01ad7c20f85db433f3eacbdf4dd65"
+    },
+    {
+      "url": "assets/TaikoMasterPage-zCNQtusW.js",
+      "bytes": 9820,
+      "sha256": "f09a2b14ba270be81465a3950654d6702a8d46e477e963c5e00dab986935069b"
+    },
+    {
+      "url": "assets/TeaCeremonyPage-CEVQx_9p.css",
+      "bytes": 12163,
+      "sha256": "2618145ca0579e885ca8bd8089b72399ae073717c43d75c442b3d867c694fecc"
+    },
+    {
+      "url": "assets/TeaCeremonyPage-Do1I5D-N.js",
+      "bytes": 11244,
+      "sha256": "a8b50ebc3007a2f6acc6d05f0c7654f9662dab372866581d519df6c1d2ae9b09"
+    },
+    {
+      "url": "assets/TeaRoomScene-BPSTRFqN.js",
+      "bytes": 2820,
+      "sha256": "788b91499d3f8ed607812691aac6815126cdbd4d490e9bfc6827e86b25dce89b"
+    },
+    {
+      "url": "assets/ThemedScenes-UE3uJrto.js",
+      "bytes": 420,
+      "sha256": "0ff51d3a273deb74ca6139cfa0cd80de62c1a06c704085ce43539d77f2a9f2e2"
+    },
+    {
+      "url": "assets/ToolsPanel-Cgl51BsJ.js",
+      "bytes": 54648,
+      "sha256": "a903ee268a35947ce801c680b6c9b9fbc1504bdf7cad51398bd9d05413e6d2c1"
+    },
+    {
+      "url": "assets/TownPage-ZqmkS-iH.js",
+      "bytes": 12295,
+      "sha256": "16f5b6d6bb9b1878f08b6c69be5f4a6bc5e88951e69e8d7943943bf00e773193"
+    },
+    {
+      "url": "assets/TrainerPage-DTfialeW.js",
+      "bytes": 14867,
+      "sha256": "a0b98f113b28a5efa95c73a6b1be07b6473398e29c1356fe627002293ba96f17"
+    },
+    {
+      "url": "assets/TrainerTopBar-C4r1UAPe.js",
+      "bytes": 83018,
+      "sha256": "79b96ab1af19c9306418fff7b1cda91cfd79470f14bc9d9feefb1f1688429108"
+    },
+    {
+      "url": "assets/TreasureCaveScene-D0vrHPeL.js",
+      "bytes": 1833,
+      "sha256": "60ddac74d1ada11072874c3c2835bd943b5ff6825bebd081cba5f050bd26b856"
+    },
+    {
+      "url": "assets/TreasureHuntPage-D0v5J3FV.js",
+      "bytes": 14225,
+      "sha256": "6a0bfaf5bead70c8da16bca25af5544a2cfe70add84ff38ab18a9bf5a976b25f"
+    },
+    {
+      "url": "assets/TreasureHuntPage-rXnntBx7.css",
+      "bytes": 10452,
+      "sha256": "1f942685d788760cd943d10d93fb81168985ed1caf6ab76ade649a23832380a7"
+    },
+    {
+      "url": "assets/TrueFalseMode-CqsgYKNO.js",
+      "bytes": 11022,
+      "sha256": "361710e5fea505c760a178ca22783c2c5d68cc9cbc209ec1b4a6f8cde6dfc88b"
+    },
+    {
+      "url": "assets/VillagePage-M5_6yJKI.js",
+      "bytes": 6706,
+      "sha256": "0bb0e57f9f5ec3ce92e48f315dd67aef74e78a7571243b2f1f727b51af779605"
+    },
+    {
+      "url": "assets/VisibilityPauseBinder-evK5BXOG.js",
+      "bytes": 1793,
+      "sha256": "15a0af0e8e8b6f93c74c050f60c167c2d3c14b92c70c922c69aa720ef64c2e59"
+    },
+    {
+      "url": "assets/VocabDojo-CbrRXWTs.css",
+      "bytes": 4450,
+      "sha256": "460dd088db420016ea3d03fe1712adc26560bf7c76cbe857f0ca7dd7ad45f4ab"
+    },
+    {
+      "url": "assets/VocabDojo-MXWBS3wT.js",
+      "bytes": 549843,
+      "sha256": "2ad5d90c8687cb16fd2709e5175da4cb7bfc7a63b6818af1c5cb050cb9062bc8"
+    },
+    {
+      "url": "assets/VoiceShadowing-x27kxwL8.js",
+      "bytes": 3923,
+      "sha256": "d1c3e9e3f0d5f9da0ca9d978d093c89bec64c062b6daef3f7848341c4dfe7a28"
+    },
+    {
+      "url": "assets/WorldSurfaceContext-4twqImdW.js",
+      "bytes": 238,
+      "sha256": "5c7d69acab55083f97e7e6a51133c7f264192975919931c84683e81b4120b6e7"
+    },
+    {
+      "url": "assets/ZenDojoPage-1wJM_qf7.css",
+      "bytes": 10486,
+      "sha256": "00a4b436ce3951246d2fab5171ca5ba9f53084c04a3fa35075c34d91fafd5033"
+    },
+    {
+      "url": "assets/ZenDojoPage-Rji1IbdY.js",
+      "bytes": 16682,
+      "sha256": "999572fe1ec39e047120f874dbba0795b962b612ec7a4fae4d141d508f42e94e"
+    },
+    {
+      "url": "assets/ZenDojoScene-Ce-YDiz8.js",
+      "bytes": 1362,
+      "sha256": "c07c772f1990ccfa1bb5bc4c496892e98624ecf36d5466fe67a7f2b4bab14b05"
+    },
+    {
+      "url": "assets/a-quiet-park-DiZ6cYqD.webp",
+      "bytes": 46928,
+      "sha256": "c3c900d27f705353595bd53940da25ed4f3699653eba5c9acd8ce33d5db3bd5f"
+    },
+    {
+      "url": "assets/adapter-aZ-3F3cP.js",
+      "bytes": 7086,
+      "sha256": "9d157585b3bdd0af5d37f639d06ef037237a29569994dcc63b6cb9894461ff1f"
+    },
+    {
+      "url": "assets/ai-cache-BWre2oCi.js",
+      "bytes": 2408,
+      "sha256": "a4c16355295d1e7444bf5042ffa6063e238437137c859acb080c3280d83cb687"
+    },
+    {
+      "url": "assets/ai-diary-C4qbATLj.js",
+      "bytes": 17696,
+      "sha256": "156299d0dcc291456c41b957f2362126f967e8440263be3cdf5638f8e059bead"
+    },
+    {
+      "url": "assets/ai-gYUwjNSb.js",
+      "bytes": 41267,
+      "sha256": "1685c503dc259c663ae88606935d76177a40613b1ed4fea9a8fa1bcdce34a312"
+    },
+    {
+      "url": "assets/ai-grammar-drill-CVskL4Fu.js",
+      "bytes": 14760,
+      "sha256": "3a1bc850866d523f5a950fc4782b0e788d47a678c77ef5020139da0689e6ec9b"
+    },
+    {
+      "url": "assets/ai-jlpt-predictor-CaT8xq3F.js",
+      "bytes": 21727,
+      "sha256": "12cea1aec0134a4de69476b90aeea075022b96a3c7ea406fe7df302eb93c2222"
+    },
+    {
+      "url": "assets/ai-kanji-detective-CEXTP5vN.js",
+      "bytes": 11704,
+      "sha256": "8647d11aa73eabe89f8f6884d2d4f788d148ab50ed78be23098c4606600a80f3"
+    },
+    {
+      "url": "assets/ai-lyrics-SSdF5mwo.js",
+      "bytes": 12389,
+      "sha256": "51280b0dddcb2e8500b89927dfe31923637c9494d4595d7c40303f53925e9472"
+    },
+    {
+      "url": "assets/ai-mistakes-DWGV6suK.js",
+      "bytes": 11218,
+      "sha256": "3d8c7848cc6c2456b12133f4ad65b96661486d699d66c2c61bbc946ee4925dea"
+    },
+    {
+      "url": "assets/ai-navigator-BYBvOTic.js",
+      "bytes": 7109,
+      "sha256": "a9d7bf5defd5161174e5902bb3940e999a0c03c4e0a22638a7320a9bf8ec3ffa"
+    },
+    {
+      "url": "assets/ai-news-9Khv-V9w.js",
+      "bytes": 11976,
+      "sha256": "69d5cf87952113a6be26ca600c3afe92b9173ddbcf258d4ed36cf4a11261ee36"
+    },
+    {
+      "url": "assets/ai-quiz-DEDTr3xO.js",
+      "bytes": 16468,
+      "sha256": "91f4f3df9f3bb5f91fcf73598c26133a4d72db7b6e5fdcb06477e3d31b2b3f37"
+    },
+    {
+      "url": "assets/ai-scene-BU2kkiWk.js",
+      "bytes": 12235,
+      "sha256": "86229fd82b26319c59ff4e8e65c08dacab85f0927f8a0c6772a6137f107e85cc"
+    },
+    {
+      "url": "assets/ai-story-CxMY1Qnd.js",
+      "bytes": 12476,
+      "sha256": "c3feaab80d6a998e16ba1b710f00e52126ed18fb238dd7187976a38e8e7aacc8"
+    },
+    {
+      "url": "assets/ai-tutor-BqosAMsX.js",
+      "bytes": 44060,
+      "sha256": "88f54815810b6b1d732f2c9a983c488e314a2120dc2e7852233d42895cb0f7ed"
+    },
+    {
+      "url": "assets/ai-wordmap-CUbrx_D4.js",
+      "bytes": 9242,
+      "sha256": "749a7b746a1cff0566ae3e4ce96836010176a423ab6f0e9b8ef519f9d540edc3"
+    },
+    {
+      "url": "assets/ajl-rewards-DgfhcxrV.js",
+      "bytes": 1719,
+      "sha256": "c1e6bb9393c832f5349a6224b5d2603c8ea22dc9edffe01ae258b301d62f50bd"
+    },
+    {
+      "url": "assets/api-BAg1LJRR.js",
+      "bytes": 2134,
+      "sha256": "7ab4b975477cf2032a889f2de122f703adf88a8b083e25bb812e8d578e14eb92"
+    },
+    {
+      "url": "assets/bookmarks-tKxIdeFr.js",
+      "bytes": 9242,
+      "sha256": "ddb7a282da6d440a3c81ca02a1882db0ccc9bd41576d28da146b5f9f80e02f7e"
+    },
+    {
+      "url": "assets/boss-encounter-data-BN04GeS7.js",
+      "bytes": 3607,
+      "sha256": "ac307a0c3bf3423b4bbc255ea9402bce2f4886c57f65d22ef0508071ff332a2a"
+    },
+    {
+      "url": "assets/bread-just-baked-DtE7UsN3.webp",
+      "bytes": 31130,
+      "sha256": "c7eb0c3feec08557b68e97d59b403bda70e4713e6225978ebbefab56a838d098"
+    },
+    {
+      "url": "assets/cake-my-mother-made-CpWXIW_D.webp",
+      "bytes": 30438,
+      "sha256": "aca17fb73b905113429dd4be10f480549d78416617d6b1cae6da0c98caacc395"
+    },
+    {
+      "url": "assets/call-when-you-arrive-JO1V1n77.webp",
+      "bytes": 32848,
+      "sha256": "7172a9070bdf2aa9140dc5bbec221e0a2fea00c729df919b13ba829e120a3b19"
+    },
+    {
+      "url": "assets/can-play-the-guitar-BzMqhlm1.webp",
+      "bytes": 28290,
+      "sha256": "66f439768429a10cb713ea18a74e4384f755c6d6757a23aafe2e7879e37a66b7"
+    },
+    {
+      "url": "assets/casual-school-question-CHfZjFA8.webp",
+      "bytes": 37016,
+      "sha256": "62c302d7d4821a462a5a62670252812fde2364e3b0b00c92da24d7072f9870dd"
+    },
+    {
+      "url": "assets/cat-under-the-desk-BiYALX6c.webp",
+      "bytes": 26156,
+      "sha256": "57c4cfaab359e46689fc923ddc02db2c36550e8fe0f7291100cdd01fd531de67"
+    },
+    {
+      "url": "assets/challenges-CyN0h39-.js",
+      "bytes": 2508,
+      "sha256": "44ad21caecba718016bcc393241b8dc5aba99cf15bf1621f6a4d5f67c418a083"
+    },
+    {
+      "url": "assets/checking-weather-Dlls1xqs.webp",
+      "bytes": 29962,
+      "sha256": "77dc985f1d585af5fd0a3f906e821a160dc99ba69c70537407f4c30a866579d3"
+    },
+    {
+      "url": "assets/client-CX8ZCRoB.js",
+      "bytes": 13838,
+      "sha256": "128813bbb2f26a09363defb99d48526a252a5b26eea2760832b1b2f498d18279"
+    },
+    {
+      "url": "assets/conjugation-engine-D_y89Uls.js",
+      "bytes": 16573,
+      "sha256": "96ce4d1ab5237e757bae7e780784293d5d649e10c9692388c85b4d79a0ceb167"
+    },
+    {
+      "url": "assets/conjugation-temple-B4Torrze.webp",
+      "bytes": 147650,
+      "sha256": "5f465a4fedcfeb6c40be929892b02395672b178da004131f59ed0aa145ee6439"
+    },
+    {
+      "url": "assets/cook-with-music-3Yqmn2S8.webp",
+      "bytes": 34016,
+      "sha256": "92dd756a83d9e02f11bf40a4e8a94c3a94ac4968c1212ae49bad9d1a9cefeccb"
+    },
+    {
+      "url": "assets/correction-workshop-n7owxAby.webp",
+      "bytes": 116956,
+      "sha256": "121eee56c1b66433f19916a70cab27af3862e5c135fde74600c6d729b63e5a9c"
+    },
+    {
+      "url": "assets/cosmetic-registry-95CLsV1X.js",
+      "bytes": 188025,
+      "sha256": "eb82a95b30489815bf390ae6f092ce359e8665a6b2ec5675651202c200675039"
+    },
+    {
+      "url": "assets/daily-japanese-journal-B1hdHxkZ.webp",
+      "bytes": 24984,
+      "sha256": "a3b324fd9afdc0f9ba417c4d5134f5949267ab79ce2459afa27cb16faa88fd1e"
+    },
+    {
+      "url": "assets/daily-practice-selection-Cs_NL8Oa.js",
+      "bytes": 7951,
+      "sha256": "f573452bfedc841b1bcb2e3af5d6d9c0c4f8469aae576bf4047a8d0fbe8fbae1"
+    },
+    {
+      "url": "assets/easy-to-cut-DE7NKD42.webp",
+      "bytes": 26336,
+      "sha256": "2f3cbe62b3f7b1071bdb93fe21cf5b9744eeb8d645015feae625f4c16005a6be"
+    },
+    {
+      "url": "assets/eat-lunch-in-the-park-BO9w3cDZ.webp",
+      "bytes": 34854,
+      "sha256": "aef79d02735647e7d958054f701b3b1a890917281207b7fe8196bc6714751c25"
+    },
+    {
+      "url": "assets/economy-DVMjYxeq.css",
+      "bytes": 126810,
+      "sha256": "5cfef191e12e5425bfe1b68ae0abde915d720dab01ec4be52822f3ce8060e500"
+    },
+    {
+      "url": "assets/empty-Bvm-mx50.js",
+      "bytes": 121,
+      "sha256": "a7209a5eeba4be7ea7ef6534c1f345cf222b9823960cc00478341665c1214dfb"
+    },
+    {
+      "url": "assets/example-bread-timing-BiYNsNIY.webp",
+      "bytes": 49044,
+      "sha256": "10514a8fc048bb0d1ac05d3e294facdbf6425bdc1cce32c29cef7daff85398e5"
+    },
+    {
+      "url": "assets/example-bread-timing-CObGOjl3.js",
+      "bytes": 145,
+      "sha256": "c5e9688655d9d0ab66a80cfc9a44455e3a7b9b5d00e06fc04ba704b0f418808a"
+    },
+    {
+      "url": "assets/example-clean-while-sleeping-DIgw_7mg.js",
+      "bytes": 167,
+      "sha256": "f06fead9d3eb13fed33279745f85395b73af6f1eb79345cac71ed0bca51a11b0"
+    },
+    {
+      "url": "assets/example-clean-while-sleeping-JBlPQYg4.webp",
+      "bytes": 45462,
+      "sha256": "b35bc058ac7f99749e32d86adb7f98e64014fea7489da9ecf63b09e490fa2f09"
+    },
+    {
+      "url": "assets/example-door-transitivity-BPgY77Zl.js",
+      "bytes": 160,
+      "sha256": "627fb5611eb12d43d179a7208782361c1dde5840967d471848dd39b6d06e6662"
+    },
+    {
+      "url": "assets/example-door-transitivity-CprZ9I6T.webp",
+      "bytes": 30974,
+      "sha256": "e51c1dc05bfea12228361babe2a3d2a90d7809017820c209f21d2b6fe7f9531b"
+    },
+    {
+      "url": "assets/example-drop-wallet-BGmIm5Bc.js",
+      "bytes": 142,
+      "sha256": "a72202930673389348164335c0dae712744c9e488f31e31dd35bd2d9f70a175b"
+    },
+    {
+      "url": "assets/example-drop-wallet-WFaGm18W.webp",
+      "bytes": 36560,
+      "sha256": "e4b2814a3cd7c10ebb32031435fab2cc5f1989779b259133ff69a6f0fdda1493"
+    },
+    {
+      "url": "assets/example-existence-B1vmgdeo.webp",
+      "bytes": 58008,
+      "sha256": "51fb0363e4fff0582c7aca680a62153ede25318adf65b03d1ee8807c5461f762"
+    },
+    {
+      "url": "assets/example-existence-BEpDfcw5.js",
+      "bytes": 138,
+      "sha256": "e47963d5bdfad10c50dbf3a94f91e45052b6707be1d32ccec8c46b91a81dfdaa"
+    },
+    {
+      "url": "assets/example-ferry-island-Bt_Ut_U4.js",
+      "bytes": 145,
+      "sha256": "c5fb5dff1c48532bd1c4e8cbff1a74f8504943c3b872a8197bccc2c541c41c96"
+    },
+    {
+      "url": "assets/example-ferry-island-DT4IxWG_.webp",
+      "bytes": 49574,
+      "sha256": "c8adfdb54187f04aaa6e1a1073e1a9c47c3a6d19bcb81bfd6e245be486165ead"
+    },
+    {
+      "url": "assets/example-loan-pen-DoyYvVE_.js",
+      "bytes": 133,
+      "sha256": "1e53936d5a5f55240c88e569463450255a8d39900e43080261873cb815175926"
+    },
+    {
+      "url": "assets/example-loan-pen-zmTkIxzl.webp",
+      "bytes": 47138,
+      "sha256": "0e14a54096536c9bd21983414c0956a33b03ad7f4993834a6a8019e1608f619c"
+    },
+    {
+      "url": "assets/example-lock-door-BN7l5mlD.webp",
+      "bytes": 31008,
+      "sha256": "4afc46e72e4bf4718e589202c0b4ed46b3010874fd232b0710fe6f97cec93a41"
+    },
+    {
+      "url": "assets/example-lock-door-Bkehe0kz.js",
+      "bytes": 136,
+      "sha256": "d846545a6be5f77e97c9c11289c9e928fd7a81ed4a85a90e3871c40652313fcc"
+    },
+    {
+      "url": "assets/example-rain-looks-likely-DP23l9AF.webp",
+      "bytes": 40172,
+      "sha256": "879ebe12b1e0db1c1a43d596b3aea943ea9eaedf4b7cfe808e4fca34588d77a6"
+    },
+    {
+      "url": "assets/example-rain-looks-likely-Dm6rpdnz.js",
+      "bytes": 158,
+      "sha256": "e9166ab3141a254fc7a53124b01e72f3b16bec0c575173fa96602bff4c9ae806"
+    },
+    {
+      "url": "assets/example-return-book-DaNcwp7R.js",
+      "bytes": 142,
+      "sha256": "bc379f8d6fd201a8dccd1a5c39fa9323d3680ce13817f06c64673e99b1115a42"
+    },
+    {
+      "url": "assets/example-return-book-DvgPit3F.webp",
+      "bytes": 47358,
+      "sha256": "bed18d39d88e1271545389d95c8d5bdeb8d1ed373573fb666191545e0e0ee7b1"
+    },
+    {
+      "url": "assets/example-shoes-still-on-BaqI-oAF.webp",
+      "bytes": 45678,
+      "sha256": "a862358ece8f13c1f8445e27f11aa0cf4fbf002f2c731ad539ca641d4c05a5a7"
+    },
+    {
+      "url": "assets/example-shoes-still-on-CPiAVPIC.js",
+      "bytes": 149,
+      "sha256": "ccb540bee9c35125dc7ad6a31e32684ef757b7891e70508a551225e60d4dd505"
+    },
+    {
+      "url": "assets/example-umbrella-favor-Bkn1nsTz.webp",
+      "bytes": 32694,
+      "sha256": "e9855c7423edeec2ab10d4af1ecb3bf4309b2998eaef3a79baa64fdd82b34191"
+    },
+    {
+      "url": "assets/example-umbrella-favor-DWoWZXi-.js",
+      "bytes": 151,
+      "sha256": "1032df032cabcbb70ff9ca584b75af0c2ea79683e42c960a38f5304d2bd29958"
+    },
+    {
+      "url": "assets/feature-3d-DXpjyCOM.js",
+      "bytes": 820195,
+      "sha256": "e1192b352889597e183407165e6a68f7095abd392391f95c76996a3cd8ebe996"
+    },
+    {
+      "url": "assets/first-introduction-sM41PWxF.webp",
+      "bytes": 32460,
+      "sha256": "000b0009e1e4b0d9c87271db3122fd022db53b26308f4c0a66f86ee4fab43274"
+    },
+    {
+      "url": "assets/follow-instructions-CPLW5QWP.webp",
+      "bytes": 29032,
+      "sha256": "28b0af630eab927beea79203a3d4a026b633cab90b4204a1ee0b6e759d8b3c8e"
+    },
+    {
+      "url": "assets/game-content-DFg1ZrbC.js",
+      "bytes": 594349,
+      "sha256": "06f2323591a9326aae45394a30f70bb9bddd80153149227491cb83dc04585049"
+    },
+    {
+      "url": "assets/game-feedback-DSTGrsUj.js",
+      "bytes": 3474,
+      "sha256": "7eb3502c0418c25462069297eda66198fceddc314cdf612d2734fc365a880ee2"
+    },
+    {
+      "url": "assets/game-hints-BFZOwhMr.js",
+      "bytes": 21935,
+      "sha256": "25225dacb1d12ab09c30afc4269978cdba6b7bc231e4a94a3d9a9d57a70194b2"
+    },
+    {
+      "url": "assets/give-a-friend-flowers-BnMyB50V.webp",
+      "bytes": 29626,
+      "sha256": "90c6928a3cf2548c5899372951ba4563e29a2dd747a40c042ac987b1127b4051"
+    },
+    {
+      "url": "assets/godot-gameplay-adventure-Iu0HgpLe.js",
+      "bytes": 9841,
+      "sha256": "24d7e6692c7795100f7417d2c701f3dbe77d2045a23e94ab6e2d7185ca0dd6bd"
+    },
+    {
+      "url": "assets/godot-gameplay-conjugation-BiaS72DZ.js",
+      "bytes": 51377,
+      "sha256": "2f396ab5f8a4ebf272ca4913c579c0ca31f4d81915d96df3a5f1fe5e7801d6df"
+    },
+    {
+      "url": "assets/godot-gameplay-flashcards-Dwg92M1G.js",
+      "bytes": 8740,
+      "sha256": "26d9b804e395241159a8536011df604a80bf82e1a78e8e0634360f92176f464c"
+    },
+    {
+      "url": "assets/godot-gameplay-grammar-DXYJQ7yT.js",
+      "bytes": 33669,
+      "sha256": "d18221ea64cb439eb3f047b5edd48950a25aba3f6776fe21c8e225258da47dc9"
+    },
+    {
+      "url": "assets/godot-gameplay-interaction-DrF0QMRQ.js",
+      "bytes": 3736,
+      "sha256": "344c16810d31376a62a705e49a6237c79bd2309784e9efe65b5bb0a2b0602262"
+    },
+    {
+      "url": "assets/godot-gameplay-kanji-DK85JnvT.js",
+      "bytes": 20223,
+      "sha256": "26e5981422803092f5482fca70b6547622d0a5599a7d9e46b7cd07c820a38b4f"
+    },
+    {
+      "url": "assets/godot-gameplay-legacy-VJhLhkj7.js",
+      "bytes": 15980,
+      "sha256": "c8dfc788c2fed7559977ca3213872cf991b0b0cd0ac8b93266f0d92d6b03a26e"
+    },
+    {
+      "url": "assets/godot-gameplay-listening-BF2r-gIP.js",
+      "bytes": 5135,
+      "sha256": "2e7758bcee98315c8c6215003a9c1195002e9e33d028c21baa74078c8e6e8f2c"
+    },
+    {
+      "url": "assets/godot-gameplay-match-DtJCzstg.js",
+      "bytes": 4062,
+      "sha256": "e0c9bc8031a24e7502eb882df15171b8486aa279559da5cd56f522f10212b9ee"
+    },
+    {
+      "url": "assets/godot-gameplay-mind-BAvUGUfJ.js",
+      "bytes": 9501,
+      "sha256": "6561ba404df7947ddb8e85275b9ad190e2d1c1edfce6dd836dc20470d23bef6d"
+    },
+    {
+      "url": "assets/godot-gameplay-particle-DVDdH_rW.js",
+      "bytes": 2048,
+      "sha256": "4cdf954ce3ea4257d52ff0627de977aee4888ec4aa389cc44ace82aff0e8d6f5"
+    },
+    {
+      "url": "assets/godot-gameplay-puzzles-Mi2enl5B.js",
+      "bytes": 9328,
+      "sha256": "8ce5b063da5d8e94f287d2138a30cab5aa791f85e42fd33002d8b174a8d36b58"
+    },
+    {
+      "url": "assets/godot-gameplay-quests-BNxnGZIs.js",
+      "bytes": 7038,
+      "sha256": "cb6437f5df63dfcfe55fc47bfdbbe875deaa971d99c94285431f5b590a4fb74b"
+    },
+    {
+      "url": "assets/godot-gameplay-quiz-D41dB6q1.js",
+      "bytes": 5455,
+      "sha256": "1d564f69e776061fd18239ba4fbfef6286f8b0636c5caf3db1a04ce1ac0c44cf"
+    },
+    {
+      "url": "assets/godot-gameplay-reading-Df1YNx1E.js",
+      "bytes": 4460,
+      "sha256": "2709865dd8d3b43b37ac9fbceebb1d6f36feae1eed0780bfb6d0e45dc5e810bd"
+    },
+    {
+      "url": "assets/godot-gameplay-story-CB7szhAD.js",
+      "bytes": 9505,
+      "sha256": "99b96d8ca4b9abf5b3323f820cd45d9d0db797d1e91b01a548b34f5dab21eeba"
+    },
+    {
+      "url": "assets/godot-gameplay-vocab-BYDWQ1_c.js",
+      "bytes": 31521,
+      "sha256": "417b7c5a64a152fec093b6b91dc41ed92d9a37320674ebebaa8929a082c2b5c5"
+    },
+    {
+      "url": "assets/godot-gameplay-vocab-ninja-Cjl7UhvJ.js",
+      "bytes": 1351,
+      "sha256": "c15acc9adcb2a949e5f6f930b94b7064fc9bfb1cb6bd92a360573bc6f832c66a"
+    },
+    {
+      "url": "assets/godot-jlpt-exam-l-iZi3PR.js",
+      "bytes": 164064,
+      "sha256": "e0cb102dbb7309d3f349f61319cb1451a4055f2a8f170c5ea84ba4f57e22b5b2"
+    },
+    {
+      "url": "assets/godot-kanji-writing-Bq5gVRLM.js",
+      "bytes": 7676,
+      "sha256": "b2b478f2bd77d0910a004544c335b4092ea1ab85f3edfda6d0bd679dd7ac5990"
+    },
+    {
+      "url": "assets/godot-learning-6cui1znA.js",
+      "bytes": 2561,
+      "sha256": "4978bab8b154da089601b33dcec81281645b5d2c204c47bc657327bb386f1397"
+    },
+    {
+      "url": "assets/godot-learning-DtCe5pnI.css",
+      "bytes": 39013,
+      "sha256": "2d2deb9450db025d24fd58ef33db1b6e20fca782cc4061098115d1fdcbe9f5eb"
+    },
+    {
+      "url": "assets/godot-learning-questions-Ux9HZU8V.js",
+      "bytes": 577877,
+      "sha256": "69b268625d695f4ea92ac1e5165308ae4d5ede0ec75981acb232295fd24b4bba"
+    },
+    {
+      "url": "assets/godot-learning-support-BAwOoTBd.js",
+      "bytes": 12809,
+      "sha256": "9dd18a55d75b94214c68f01d24713b920680df60ba3df1b7ca2aab1b644914be"
+    },
+    {
+      "url": "assets/godot-minna-puzzles-DPtguVGX.js",
+      "bytes": 6519,
+      "sha256": "a8f6116b0936da959be9510186dbad8c712c30fc33d6f1a1b27a68637e411fcc"
+    },
+    {
+      "url": "assets/godot-native-core-decks-BIGmpmpj.js",
+      "bytes": 29579,
+      "sha256": "3cdeaceb9848e485c784bb53657c50b7106d5c60c373fdeee8b08cd24e2d33ff"
+    },
+    {
+      "url": "assets/godot-native-game-decks-D98EoNbu.js",
+      "bytes": 14970,
+      "sha256": "a641dfe2001d1137430cb387cfc42ca33880101c659720e333d72d36a7878fe0"
+    },
+    {
+      "url": "assets/godot-native-word-puzzles-bjOrXWer.js",
+      "bytes": 8672,
+      "sha256": "9962fe3a69300ae3a7ca9d06012aa6ea61b913b42941370699b853d58b530d0c"
+    },
+    {
+      "url": "assets/godot-speech-practice-C-r1lfMj.js",
+      "bytes": 11231,
+      "sha256": "30b2347a07ebc853da46200feb37e5a89ed11e1a6fcb88969b9e65f12e40e005"
+    },
+    {
+      "url": "assets/godot-study-decks-BU-ImX6Z.js",
+      "bytes": 210704,
+      "sha256": "d539a45e3d8a1c257ac4afd5f238c4a69f8ed63bbf6f8897177a3d28aa127813"
+    },
+    {
+      "url": "assets/godot-study-dictation-DdrItCKu.js",
+      "bytes": 1613,
+      "sha256": "114b4bbccc3304a89c47d53b3465a5791efc8d552076511a4ebbac6d954ffee7"
+    },
+    {
+      "url": "assets/godot-teahouse-bank-DoJ9Kn9h.js",
+      "bytes": 6667,
+      "sha256": "101559bcfa14492a5a7a1173b5139a96431860c5db497f6b849f529c996b21bc"
+    },
+    {
+      "url": "assets/grammar-station-CdN9fyKG.webp",
+      "bytes": 177076,
+      "sha256": "3443627add23c93a00e137d8d6f7b7efad870c60a49477779adb23af8aa7ac6d"
+    },
+    {
+      "url": "assets/grammar-teahouse-B4pnxq4F.webp",
+      "bytes": 161906,
+      "sha256": "a88cb06f7983dc7348eb25e233dc94499be76bb906376d3f4586d609b7f1d21a"
+    },
+    {
+      "url": "assets/grammar.v2-B-rIk5Yg.js",
+      "bytes": 941825,
+      "sha256": "cd053356b15f305f2b6897cb19adcc3fac6e7a3319ac827a7825d6a78ab0873f"
+    },
+    {
+      "url": "assets/i-think-the-painting-is-beautiful-J5Aofo6i.webp",
+      "bytes": 22648,
+      "sha256": "5f3038dbd847943cb0b78160d87c80bc3b5839895f5f0d1307ad8cffac3dccd0"
+    },
+    {
+      "url": "assets/index-B8HnreXa.js",
+      "bytes": 46816,
+      "sha256": "b6fb5d0062b3f6bd96984b395128cfeee43617db48fa63012b74aa1d0a68da90"
+    },
+    {
+      "url": "assets/index-BDgTVnVt.js",
+      "bytes": 36456,
+      "sha256": "c5982ac1b073a1d8679774b09f1fa33d03aeebb79d0d15a19d540f84cd9d89df"
+    },
+    {
+      "url": "assets/index-BOWMS7qI.css",
+      "bytes": 734005,
+      "sha256": "44418b828ab2779b0dd6690da95abeebfa81e4f041abcd3aa7a2a1a57f7c13b3"
+    },
+    {
+      "url": "assets/index-DHQUCjnr.js",
+      "bytes": 36922,
+      "sha256": "fbb4adfedf580f7a5be47e2ca742493930016bfd29c7c4531031b2622500dee9"
+    },
+    {
+      "url": "assets/index-aLfgS_Ec.js",
+      "bytes": 781257,
+      "sha256": "5c0224fea15d4f41bc79155655d5eccd032dd653a4a8b6553a94fecc84ab7ccb"
+    },
+    {
+      "url": "assets/japanese-learning-support-a8LD2Tk0.js",
+      "bytes": 41840,
+      "sha256": "f3edcdb078d0a5c6bcc5dab1e574f1c88c0878d6ee2d555d08f3bae3bd4cc2c7"
+    },
+    {
+      "url": "assets/jlpt-n4-mock-01-DMMn0rQX.js",
+      "bytes": 12279,
+      "sha256": "97eed2696d0a6c769dadc67d51e4f81f90e376480ca0028ad7be6f7ccfe45099"
+    },
+    {
+      "url": "assets/kana-river-DUg9c_2Z.webp",
+      "bytes": 112964,
+      "sha256": "002c3b436650ed3eefcdf28c3db5f4af828189a79b3b5c76b2364e0966abfbf5"
+    },
+    {
+      "url": "assets/kanji-atelier-yWIfDqDq.webp",
+      "bytes": 96886,
+      "sha256": "2f64fd065f529056e06f0e852b2a801baf2012038f4d3e7de56bb1ea8230244d"
+    },
+    {
+      "url": "assets/kanji-battlefield-DXwgvV62.webp",
+      "bytes": 147032,
+      "sha256": "088de390d391224c40dda6a95742582aa1034dbf66f32333f577a537824d6fcc"
+    },
+    {
+      "url": "assets/kanji-context-readings-Cw9fphx2.js",
+      "bytes": 7947,
+      "sha256": "7b2e5f23e7ad58dd5b4aa03783628245650d921d3d04f81e9560d2e8aef88421"
+    },
+    {
+      "url": "assets/kanji-gate-C3GyUbV2.webp",
+      "bytes": 153674,
+      "sha256": "da65a2ea71f751d6fbb40c2f4afad6f8fcc8643ec3a584248bcde5aaf0e33853"
+    },
+    {
+      "url": "assets/kanji.v2-CS5TJfx7.js",
+      "bytes": 639911,
+      "sha256": "3265db2d474190293c61b43cd70bd5b504acfa09ea927a31fb395ba4d76244b5"
+    },
+    {
+      "url": "assets/kanjivg-stroke-paths-LPRMWHem.js",
+      "bytes": 318333,
+      "sha256": "e3861574892baafd209f62a0086567b4467794aaf3e878621d350e599acf7b3e"
+    },
+    {
+      "url": "assets/keys-BIDRuUa3.js",
+      "bytes": 2927,
+      "sha256": "3ffd573853a8061043a227036403415e364b96c133c65e256286d47208e1f7e0"
+    },
+    {
+      "url": "assets/keys-G9tknHef.js",
+      "bytes": 610,
+      "sha256": "82414b37145ac30293189aaade1b3c883967cbb240ce2dbc2d98ccdfe0d70c5f"
+    },
+    {
+      "url": "assets/kotoba-market-B18IlW5U.webp",
+      "bytes": 151938,
+      "sha256": "579b9b3ce88cbe5322435ae8346d1901fc660ede85f8948795e235ca79544481"
+    },
+    {
+      "url": "assets/kotoba-orchard-CqWKdDkA.webp",
+      "bytes": 186244,
+      "sha256": "5376afcd2cc06a66f46617a71edfc1015584704a74909d6bab5fc57b24df8ec9"
+    },
+    {
+      "url": "assets/last-night-fireworks-B3DKc-Qw.js",
+      "bytes": 145,
+      "sha256": "f874419738005a2c56b93556b19ab373c72f6748836f40ecac49fff155ef211b"
+    },
+    {
+      "url": "assets/last-night-fireworks-CkB8bxza.webp",
+      "bytes": 27292,
+      "sha256": "107cc451b686c3f8c1e6f467450dc4cedc11074cddd552f7d6afeb24977e2d13"
+    },
+    {
+      "url": "assets/learn-header-CwX4W7Ft.webp",
+      "bytes": 88518,
+      "sha256": "76bffee2f538c258dfeb7735ac28a6b339b86b77416a28a0f2734fa544f9804c"
+    },
+    {
+      "url": "assets/legacy-tool-assessment-DEYhq9Qm.js",
+      "bytes": 2018,
+      "sha256": "72a1e6a919154754ab1da07b235b6ca12d184dd1280bdf38891a154f9b4e7de8"
+    },
+    {
+      "url": "assets/lesson-filter-D71mLDQ-.js",
+      "bytes": 7054,
+      "sha256": "756e93d9bcfccd3ce1b77f9fc53d96265dea6d37dcad1275ff2a22f79c0977a1"
+    },
+    {
+      "url": "assets/lesson-illustrations-DIkJrPbI.js",
+      "bytes": 56305,
+      "sha256": "7559b2c5d18185d1563d73360ced9484b96c31457074e103643c560b0c67816d"
+    },
+    {
+      "url": "assets/library-card-when-going-to-library-jY9gBq-v.webp",
+      "bytes": 36406,
+      "sha256": "7a64a9376c26d7042ff16878f7899bee8ae4be0527251a3a419573976a5481de"
+    },
+    {
+      "url": "assets/library-grammar-buy-bread-on-our-way-DaHRubu_.webp",
+      "bytes": 41094,
+      "sha256": "863298b1c27ddc1d0f9c37f66645647d39c499f6cbe8797a0ec6a9a89c3fb314"
+    },
+    {
+      "url": "assets/library-grammar-cat-stole-fish-DtjBdDiV.webp",
+      "bytes": 31814,
+      "sha256": "b41564f726ae2ed54e64ba1458cf805486d82e7b6a85f0d1b9639111a039c18d"
+    },
+    {
+      "url": "assets/library-grammar-check-the-window-latch-BQ28Icx1.webp",
+      "bytes": 31254,
+      "sha256": "316d5a8d231e1ed557d6e8fdc9eb349f433e8cd7d4cdb2d4d3ab8a5a41f5c8ac"
+    },
+    {
+      "url": "assets/library-grammar-choosing-the-stairs-FitRHs7u.webp",
+      "bytes": 20986,
+      "sha256": "4cb82df9f1ccda01a8dc11324c5af4ec08c11262f968d6ff2ac8b44d236b36c5"
+    },
+    {
+      "url": "assets/library-grammar-fell-asleep-with-light-on-BYHuXjLU.webp",
+      "bytes": 22112,
+      "sha256": "55c322113ef6648d99396fbda3ee808dc57a05478ea3cae3ff493f11ae8f9099"
+    },
+    {
+      "url": "assets/library-grammar-finished-writing-a-letter-Bu0Xy6bq.webp",
+      "bytes": 28706,
+      "sha256": "1cb2dd8f772a0cf302045b756e037e03b6030a2ee5626602fa577c69064b81ff"
+    },
+    {
+      "url": "assets/library-grammar-folding-paper-by-example-Dnp0hdPh.webp",
+      "bytes": 28960,
+      "sha256": "db0faa9962be6a1d724640054dbb6a0c56aefa186c821163ca311738c7460eae"
+    },
+    {
+      "url": "assets/library-grammar-knit-scarf-for-sister-CxO6cOJ1.webp",
+      "bytes": 31276,
+      "sha256": "8fd2f223ef4a412518ad40ca3fb7838ac066782b6e5c40a57eb4e88b1ae5b33c"
+    },
+    {
+      "url": "assets/library-grammar-polite-afternoon-visit-DsFIWQmc.webp",
+      "bytes": 24008,
+      "sha256": "f81b1d502b99dc690f01148e35c2fa30e64babb332c7c39e76922a583f2aea86"
+    },
+    {
+      "url": "assets/library-grammar-said-the-cake-was-good-DUU9AoKt.webp",
+      "bytes": 33078,
+      "sha256": "c382b7f7e44b3ce7b930f6ba3818d7d84b4b332557d1510b65e0be9a3341195d"
+    },
+    {
+      "url": "assets/library-grammar-study-for-study-abroad-DkSlaL-y.webp",
+      "bytes": 36678,
+      "sha256": "e008b7a5d413f2fef23c31084287944b6da0738d7c8caf398c888cd8e142d25a"
+    },
+    {
+      "url": "assets/library-grammar-walk-after-rain-C8GAupiW.webp",
+      "bytes": 36302,
+      "sha256": "aa952087625c833e42d7c6d3bcbd8a2c37d8273b25b16a30fd15238b30b596e4"
+    },
+    {
+      "url": "assets/library-grammar-wants-to-adopt-puppy-7KnaF8R2.webp",
+      "bytes": 40446,
+      "sha256": "b5d57a133702fc2e323e6955973465c5c1626e07676b2ed3ae5c4e74df5dba2c"
+    },
+    {
+      "url": "assets/library-kanji-answer-in-class-BnaPUvN3.webp",
+      "bytes": 25328,
+      "sha256": "db06db36eefd042ce768ff10e8f7772133153adea4f127d37eea7e588859d987"
+    },
+    {
+      "url": "assets/library-kanji-boat-under-bridge-I79kMQ-J.webp",
+      "bytes": 49434,
+      "sha256": "4d373d3190dcd9d14e0c21014a96bd71abc1aae98d086e32a663208efb33770b"
+    },
+    {
+      "url": "assets/library-kanji-borrowing-book-from-friend-BpSepheK.webp",
+      "bytes": 38652,
+      "sha256": "f076e02b8fa3d787182990478e3ec84afde599efea3f9a38b4f89ce81dc661d9"
+    },
+    {
+      "url": "assets/library-kanji-children-playing-in-park-1nio7iay.webp",
+      "bytes": 49114,
+      "sha256": "3f2df8ed87bc96682f8299561404370807c3dfdd3234f4068634b702a40054dd"
+    },
+    {
+      "url": "assets/library-kanji-children-playing-in-park-CQNPARYy.js",
+      "bytes": 193,
+      "sha256": "0574fbdece43546cd496ee2653f5c0d5ef654ffed6cae2b8140fff6f399cda80"
+    },
+    {
+      "url": "assets/library-kanji-cool-breeze-through-window-orp5_tiM.webp",
+      "bytes": 27598,
+      "sha256": "a978793dce3e75a93919fc0aaedfafa592e6dfff1f6ed0ef23e9a13fd21578b2"
+    },
+    {
+      "url": "assets/library-kanji-deciding-trip-date-BFb2xVQX.webp",
+      "bytes": 33902,
+      "sha256": "70f972cdc30b143d9e1f7e0c1a57276d6a886bd6b31aef8b5517984f4675d915"
+    },
+    {
+      "url": "assets/library-kanji-factory-worker-iLtSDy0U.webp",
+      "bytes": 34896,
+      "sha256": "838154778804ce317dbfdcbc608bff2216f21df536f9594aebcd11184f329749"
+    },
+    {
+      "url": "assets/library-kanji-making-breakfast-CcG4VXbs.webp",
+      "bytes": 29340,
+      "sha256": "9e16ff61bc30b6867e16b72c504873b8962126b61ff0a4010500b492eb3097e7"
+    },
+    {
+      "url": "assets/library-kanji-new-town-building-BrwxqBPA.webp",
+      "bytes": 45614,
+      "sha256": "03ba21c107078c23bb464c1406d61e0aadbd4bbf4a4bbd8471fdf46ca301cdf4"
+    },
+    {
+      "url": "assets/library-kanji-putting-on-sunhat-ChXXp1DA.webp",
+      "bytes": 36974,
+      "sha256": "79d06894eda1add229c26f97bfb9f55a89fb63cb3b2fd3dc76f19aa9bc32c978"
+    },
+    {
+      "url": "assets/library-kanji-rehearsing-presentation-ByK8vUil.webp",
+      "bytes": 29148,
+      "sha256": "2d72f10bf7f7ef6261f4e0a05346a7cfbbb173e0d2a63de8a0d75195c4ea4743"
+    },
+    {
+      "url": "assets/library-kanji-setting-evening-sun-DwnB2dyv.webp",
+      "bytes": 18490,
+      "sha256": "d68a67412281346f712e17c26af285c910c7efc39cc6f11f6d4a0ff6cba116e8"
+    },
+    {
+      "url": "assets/library-kanji-voice-from-next-room-k23q5T5N.webp",
+      "bytes": 25394,
+      "sha256": "4913d23a96e4fa4519b7ee6f98ddc38e65c6ef942732ada556294c9c347c6227"
+    },
+    {
+      "url": "assets/library-kanji-walk-dog-instead-DPFMRbU_.webp",
+      "bytes": 29970,
+      "sha256": "eb6d040c75704be69d699c02393a5606bf1783c6fb66f5c35988916677f04ceb"
+    },
+    {
+      "url": "assets/library-n5-grammar-chair-by-window-Ds9fDteH.webp",
+      "bytes": 25932,
+      "sha256": "602b5648429906bbff734cb0babc3ef17ae31cbfe2a251b5cf4a373eb114dd77"
+    },
+    {
+      "url": "assets/library-n5-grammar-cold-so-wear-a-coat-Dlf9Ac5S.webp",
+      "bytes": 19724,
+      "sha256": "83900be6e0d2a95163287a143baf00da60264b00b9fe0c6e4b0fc99b91e0b980"
+    },
+    {
+      "url": "assets/library-n5-grammar-compare-red-and-blue-bags-D7QqSb7d.webp",
+      "bytes": 13152,
+      "sha256": "42a4bd2286a4603a0767630365f5d99e9419ab44e8ab6e4168c6c53a3412e51b"
+    },
+    {
+      "url": "assets/library-n5-grammar-going-to-fish-7MH6r_V3.webp",
+      "bytes": 45862,
+      "sha256": "ee6af9df9e5ae179067e1affb80423d4ccff6f1559d298712a806cf67d49a3f6"
+    },
+    {
+      "url": "assets/library-n5-grammar-invitation-to-tea-BjbWliKk.webp",
+      "bytes": 34778,
+      "sha256": "97ab2acad96753ed8a047d13cf4225116246263b7a8016b534e019dc3be0cfa3"
+    },
+    {
+      "url": "assets/library-n5-grammar-swam-yesterday-IUOuVRK5.webp",
+      "bytes": 28778,
+      "sha256": "34712d9d43c9c042e39c0b167abe538d05c43951f26904e7f57ccb9ec54d759d"
+    },
+    {
+      "url": "assets/library-n5-kanji-apple-halves-oZQ6FY_M.webp",
+      "bytes": 19996,
+      "sha256": "4de3270d122c7d408a3138b7b8e1c1f9601ff5c94e5e9059de1bb2195de29536"
+    },
+    {
+      "url": "assets/library-n5-kanji-dog-outside-CR75h8RH.webp",
+      "bytes": 28272,
+      "sha256": "6a4625779a65633f2cc07a9676ad57aebf10cdf3c71801f79a7ef6516a326e0f"
+    },
+    {
+      "url": "assets/library-n5-kanji-heavy-bag-CdB54za5.webp",
+      "bytes": 21646,
+      "sha256": "42f1dc92393de84c5a9dd9af272522024ee87a6f66745f459512967696efd902"
+    },
+    {
+      "url": "assets/library-n5-kanji-water-the-flowers-MiJqojQL.webp",
+      "bytes": 29124,
+      "sha256": "270dd4085cf7efdae2075f8f553119b1bd71556f0fef1b21daab7410980e8224"
+    },
+    {
+      "url": "assets/library-vocab-counting-five-CgpON_m9.webp",
+      "bytes": 26732,
+      "sha256": "830f096ee7b26b35e7ab6c5ec014ed0732b47ab047a4af2c129ec5b1c2e6ad47"
+    },
+    {
+      "url": "assets/library-vocab-dinner-reservation-Dy1QDn_7.webp",
+      "bytes": 28990,
+      "sha256": "12fce1968d43666a5334e9517913ddf9e98b082ad7b7f6ddba3b8de4288a0e36"
+    },
+    {
+      "url": "assets/library-vocab-door-opens-and-close-it-DgEUR7gn.webp",
+      "bytes": 23772,
+      "sha256": "1b71c8b122c794c6c3bd3cc66c304c87e30a4c8d9b10b3259df41f71384e8dfb"
+    },
+    {
+      "url": "assets/library-vocab-dropped-apple-CLPUvIca.webp",
+      "bytes": 34202,
+      "sha256": "06f34fb94c55479a450fa012ff683c959b7b988cd67023ddc947f43afa67592f"
+    },
+    {
+      "url": "assets/library-vocab-evening-dog-walk-TWzKSmsa.webp",
+      "bytes": 35300,
+      "sha256": "a9098845dd6cce06de9a3a504f525dd6233ba5dad7743a40a402968663f8e280"
+    },
+    {
+      "url": "assets/library-vocab-finally-finished-DfaSlfyh.webp",
+      "bytes": 42564,
+      "sha256": "541a16458fbf3635c6af8b5b031446deb6ec988d8f35320767dbffce5148fdaf"
+    },
+    {
+      "url": "assets/library-vocab-grandmother-gardening-BD83r48G.webp",
+      "bytes": 39718,
+      "sha256": "70297091a370aec6690a3c744922163ddc408bdefd744ab45bc9527bdf1275e7"
+    },
+    {
+      "url": "assets/library-vocab-happy-with-gift-BkIS_-pL.webp",
+      "bytes": 28304,
+      "sha256": "46798ef4118b0001879567f4af0745829d73003d427ede6bb409fa67b466faea"
+    },
+    {
+      "url": "assets/library-vocab-kind-stranger-B3TDhPrS.webp",
+      "bytes": 38614,
+      "sha256": "602a220926ab8684c35274c897168b1e7c1d8e1ed2be571ed0c112d8008daedd"
+    },
+    {
+      "url": "assets/library-vocab-kitchen-location-BeM5KWCN.js",
+      "bytes": 173,
+      "sha256": "a4380e776a544196ec5faa4369afa356f6690c3dde0a4d16ebd3f19fc5893da1"
+    },
+    {
+      "url": "assets/library-vocab-kitchen-location-UzN-ABlE.webp",
+      "bytes": 18956,
+      "sha256": "54369d8033af9ad19ec3b4c86392babb15ffe2ab9c6674e991280e909be4fdbd"
+    },
+    {
+      "url": "assets/library-vocab-listening-in-class-DPjbmR3q.webp",
+      "bytes": 26784,
+      "sha256": "6f2385f6b4a524a39535a4c2667976578836756bbadd45a147ec16f1ce0bc1ff"
+    },
+    {
+      "url": "assets/library-vocab-mailing-a-parcel-DCWZqlbv.webp",
+      "bytes": 29306,
+      "sha256": "3a1628c3b9e6559f6a2bda7bb1c8616d96c37e20e68167945df07f145e6b97a2"
+    },
+    {
+      "url": "assets/library-vocab-moored-in-harbor-iiD6Jtcm.webp",
+      "bytes": 28202,
+      "sha256": "e169910b714599909b8b27ed77843e4abc0c428d43a9aee9fe4ebb43ad57aff4"
+    },
+    {
+      "url": "assets/library-vocab-mountain-hiking-BFW6XfVJ.webp",
+      "bytes": 45692,
+      "sha256": "7c66d4a9aff02bad6d9be87cf6f2bb87b087ff1f2cffecb65da3dec27bee96ad"
+    },
+    {
+      "url": "assets/library-vocab-rain-so-read-DT8GNUwN.webp",
+      "bytes": 26454,
+      "sha256": "7ef13577e645d68fcfd2b298f6a433e4b9d5917da1cd9907147c999b72692d76"
+    },
+    {
+      "url": "assets/library-vocab-sore-shoulder-MwAw8NL3.webp",
+      "bytes": 24068,
+      "sha256": "d2a6a3ba6425ad64a147b07376b946f78e5b27bc204ded018e177d6439ecc8d7"
+    },
+    {
+      "url": "assets/library-vocab-summer-festival-M1UeSbU8.webp",
+      "bytes": 40872,
+      "sha256": "05228d930ad7d2ee6c9feb9fd983b527ad523221b6fd7c732667f0940ae0cd96"
+    },
+    {
+      "url": "assets/library-vocab-two-books-counter-n_xWoYpL.webp",
+      "bytes": 16268,
+      "sha256": "7cc0a6b5fd649f2dd3a7d00ac152319cbf9ffc6ff30f8444772471f9c71ee8cb"
+    },
+    {
+      "url": "assets/library-vocab-violin-practice-Cg9Bsr5T.webp",
+      "bytes": 35658,
+      "sha256": "f25322f35fe9dc7c6c91436c44c992edac68e0bef3bbd007a509431703894ab4"
+    },
+    {
+      "url": "assets/library-vocab-visiting-a-home-Hy-KQKHi.webp",
+      "bytes": 29890,
+      "sha256": "d8880b442978ea07970e6d24ea5cf97fd029f3943b8658c38b474f710f44bea2"
+    },
+    {
+      "url": "assets/library-vocab-which-cap-BbkmyYAl.webp",
+      "bytes": 29696,
+      "sha256": "ab0f29d3759e2bb8aedcb2e6df8e33315f0edae8b9d435d803d63a5278d8938d"
+    },
+    {
+      "url": "assets/library-vocab-white-socks-B3r7WIx4.webp",
+      "bytes": 27782,
+      "sha256": "21f237e56e1484fbebef5c14e302d9a02b67023f64b66d0bb0262b3cd24396d6"
+    },
+    {
+      "url": "assets/liking-music-WdbWU0bt.webp",
+      "bytes": 24472,
+      "sha256": "36088ba438ad753f274bbc61efe39795495a3efcbf3de8dd3d5551b7afe217c9"
+    },
+    {
+      "url": "assets/listening-exercises-Bp9d3Y_1.js",
+      "bytes": 16017,
+      "sha256": "548fda1bc91d8c9cd1c5d5c74e32166b3bae9a981c8a535b618e3d473a800c0b"
+    },
+    {
+      "url": "assets/loader-5v9dMdbJ.js",
+      "bytes": 8093,
+      "sha256": "47d34a17ef155eb86c12186aa0606a6fe41303cba44906616a89f1d7938de768"
+    },
+    {
+      "url": "assets/looks-delicious-Dr8h2UDo.webp",
+      "bytes": 30898,
+      "sha256": "04680e15d69e80841d2ea3f0da56cf8e818435a18476c0aa60762960f5cd86b8"
+    },
+    {
+      "url": "assets/lookup-BOzhi6Jm.css",
+      "bytes": 16187,
+      "sha256": "ee50969057e1d0ff2ad101b7dfa418e1aaddead1314868cd036d42de938f4a1b"
+    },
+    {
+      "url": "assets/lookup-DvQDKIZM.js",
+      "bytes": 35090,
+      "sha256": "4cd3cc1272346bb6a330f4fbd9c72d434e699bfd2eb087ccb7a9d2d99f10111f"
+    },
+    {
+      "url": "assets/lookup-header-CXCDU28t.webp",
+      "bytes": 75102,
+      "sha256": "d869caf5a593192bb2532010d57085193b66517d29882892d642722bd201d223"
+    },
+    {
+      "url": "assets/may-i-take-a-photo-GtY0Qudj.webp",
+      "bytes": 22108,
+      "sha256": "fe26547b1d055fdcae94167d753a7938fb251b6e70af2070fd514930002b202d"
+    },
+    {
+      "url": "assets/minna-C8PSl7cI.js",
+      "bytes": 705114,
+      "sha256": "16157b8700c97b900b24d8f54d4cda8c10eda6fbac01eac87351cf410cba1efe"
+    },
+    {
+      "url": "assets/minna-lantern-header-BDnCsfVB.webp",
+      "bytes": 60872,
+      "sha256": "6bb97725cfc0ccd4c5ad8c9fdb96824d62aacee7fc4d7968b74bf37d8765997e"
+    },
+    {
+      "url": "assets/minna-lessons-B18zDfkd.js",
+      "bytes": 9717,
+      "sha256": "564981a6bb1af56928fe7fbb677f839269839888934f78ba54f52f686514434f"
+    },
+    {
+      "url": "assets/morning-running-plan-BafZHl7D.webp",
+      "bytes": 33762,
+      "sha256": "aee918e0b81a0ef9b4057fa009bd1c1c64a7532b85c141b7e74a38a0f492df2b"
+    },
+    {
+      "url": "assets/n4-example-ask-room-size-DBEnnWT5.webp",
+      "bytes": 17198,
+      "sha256": "fa80ee03d0b3102cb5ed5a4af62a4855eef8b4179c01b422084ba80bae09dfd1"
+    },
+    {
+      "url": "assets/n4-example-ask-room-size-Dn9KbPGz.js",
+      "bytes": 153,
+      "sha256": "c4b9b5b9cf47b647b2ba5ff14bc95bcf142eb94150490df917fdba4598b0dfad"
+    },
+    {
+      "url": "assets/n4-example-ask-to-open-window-C1ubhehB.js",
+      "bytes": 166,
+      "sha256": "03668fe1513a3d72fb7033c4b52783d9596a41c7f5acf0a42aa1731985a459a4"
+    },
+    {
+      "url": "assets/n4-example-ask-to-open-window-C2U87Wji.webp",
+      "bytes": 23048,
+      "sha256": "72d4a1702a8408f10238972d1213e48ac55937f295c5645c5c323f7cf78273ab"
+    },
+    {
+      "url": "assets/n4-example-boat-in-harbor-C59s2Xxd.js",
+      "bytes": 156,
+      "sha256": "5e1183e9f850a17890488c5dfdf92d9b89aad82058da0bb2cbceb00300b4b8fe"
+    },
+    {
+      "url": "assets/n4-example-boat-in-harbor-wpLnqS6t.webp",
+      "bytes": 29878,
+      "sha256": "4e4269293cac47d8b3a4733f640642a3b1a760affd0f177af545a44bc8a1774e"
+    },
+    {
+      "url": "assets/n4-example-book-hotel-in-advance-DZdFMB4W.js",
+      "bytes": 175,
+      "sha256": "474e3b086b26bf7c89463727510e9265383bf4048d85161d3600197d0c474c7d"
+    },
+    {
+      "url": "assets/n4-example-book-hotel-in-advance-DucnkVEc.webp",
+      "bytes": 32530,
+      "sha256": "a6ca39e628df96859d954e9039d5f4146b357e2c0226f48a8f56b94ae478390a"
+    },
+    {
+      "url": "assets/n4-example-bridge-made-of-stone-Dd4P4ZR2.webp",
+      "bytes": 42522,
+      "sha256": "9ad8ed6e6acbb8345ef666ff7354360f92421693a99a598f5bd8670a13cafb3c"
+    },
+    {
+      "url": "assets/n4-example-bridge-made-of-stone-Ds8uRMlx.js",
+      "bytes": 172,
+      "sha256": "b32e4eb7be461258ef7b2b721fec2221398d23ea5c34e2fc3ba2eaa08216cbba"
+    },
+    {
+      "url": "assets/n4-example-bridge-to-station-C3qcmZDn.webp",
+      "bytes": 38700,
+      "sha256": "993a73e63fd8417bea717530c8021610eee016daa3f2820de35f63f9417371aa"
+    },
+    {
+      "url": "assets/n4-example-bridge-to-station-xzqFt3gt.js",
+      "bytes": 165,
+      "sha256": "ebbe0f75516063b32b99bcf86ead615ccb8e83d70d5edd400f22023aefa1b818"
+    },
+    {
+      "url": "assets/n4-example-brush-teeth-before-bed-CpuWrEti.js",
+      "bytes": 178,
+      "sha256": "61c207971173a64fd538fa818e68594c9abb10a2e8824ccda8eeed545b057146"
+    },
+    {
+      "url": "assets/n4-example-brush-teeth-before-bed-vhlqDDjb.webp",
+      "bytes": 19602,
+      "sha256": "0697e06d0c16082dd00a8b787f167f54fd40210a5ab545f2dd85f2517ce1bfee"
+    },
+    {
+      "url": "assets/n4-example-button-opens-door-04MstJAJ.js",
+      "bytes": 165,
+      "sha256": "50d09fa730514d72c3294a1671868587f4c094fa84c409d6329b083d08f74b35"
+    },
+    {
+      "url": "assets/n4-example-button-opens-door-w4rvZtSI.webp",
+      "bytes": 30458,
+      "sha256": "b967ef08c5f1cc380647cbd5045cd5c7b13f2088a936bc339036ef35ada10507"
+    },
+    {
+      "url": "assets/n4-example-buy-brown-shoes-BOjPHFl3.js",
+      "bytes": 159,
+      "sha256": "ed5de8b99289f990c46994f8b982a39ffe9e72eea883470c725a632ac46c050b"
+    },
+    {
+      "url": "assets/n4-example-buy-brown-shoes-IBglBMES.webp",
+      "bytes": 23840,
+      "sha256": "c17bde41e22c48a15c2ffa112a9b5228669fb0862bf0d4b3e68e660454d84168"
+    },
+    {
+      "url": "assets/n4-example-calendar-already-hung-4PifRN9g.js",
+      "bytes": 177,
+      "sha256": "d3d59d2e03af78321c708358dc8c2f4fdb0122f3cb447b851f67257a79ee6dc1"
+    },
+    {
+      "url": "assets/n4-example-calendar-already-hung-D5aT3mvw.webp",
+      "bytes": 16536,
+      "sha256": "9eb5a2e9d92c0c9847b89f75255d0b53c942110180c0fe9630561db590a26fb3"
+    },
+    {
+      "url": "assets/n4-example-chalk-on-blackboard-CPtnvFl7.webp",
+      "bytes": 14162,
+      "sha256": "27701ab92733b263b9d859a3f1ab0707f27c24fcc46a10399ac45a279e504450"
+    },
+    {
+      "url": "assets/n4-example-chalk-on-blackboard-D4VbpLsu.js",
+      "bytes": 171,
+      "sha256": "9c10bfe345c431cea7b474245bae182f0fffdbfc923d294ac73c1785e03b2575"
+    },
+    {
+      "url": "assets/n4-example-choose-a-travel-date-DD6gRGtC.webp",
+      "bytes": 30700,
+      "sha256": "64214283ac1fdace3407d205478939e65cbb660e7872724159b31729652d7e06"
+    },
+    {
+      "url": "assets/n4-example-choose-a-travel-date-bXNm139x.js",
+      "bytes": 172,
+      "sha256": "9a69f6df19942687ccb4e28139c8e1b7af764731d5e76b30c92f52ec04a25ab8"
+    },
+    {
+      "url": "assets/n4-example-contrast-two-room-views-BmByOawu.js",
+      "bytes": 181,
+      "sha256": "d5f3a1905742364d8f78cbd10cc8aded5a70fcc505ef0c4e3a3e64ec68f8c727"
+    },
+    {
+      "url": "assets/n4-example-contrast-two-room-views-C1WjPzlg.webp",
+      "bytes": 18406,
+      "sha256": "7109e725882649fb657d58527a784d0f1b3e43d17fb35b0304f3ea5b33ca6eec"
+    },
+    {
+      "url": "assets/n4-example-crying-baby-CGFeRBRJ.webp",
+      "bytes": 23878,
+      "sha256": "07d491094ae5b4f3f4e5649dd92fe0681048c10bc4ef69e5dc48f949ba5ca030"
+    },
+    {
+      "url": "assets/n4-example-crying-baby-o3xvvKqN.js",
+      "bytes": 149,
+      "sha256": "78965a9259c5bf7814f07dbedff8abcf80cced3c369978243e92240ac0a91062"
+    },
+    {
+      "url": "assets/n4-example-daily-morning-jog-BEGFVO8T.js",
+      "bytes": 165,
+      "sha256": "0ee2a7dbaf36e9c634dcb6e3d90aa75df5406e6f1630ef07ce65bd3084fe3618"
+    },
+    {
+      "url": "assets/n4-example-daily-morning-jog-BUESMDnD.webp",
+      "bytes": 31228,
+      "sha256": "68b5eba350bbf8c4b87ce6bff514696afe79c5e2a4790db4cb526dacf5b0c9fc"
+    },
+    {
+      "url": "assets/n4-example-delighted-at-zoo-Cdx5lX2t.webp",
+      "bytes": 33252,
+      "sha256": "71c1de91c75c40a3fb649d6a7bab850abbaf66e2c135c87575de5b7b65d9e69b"
+    },
+    {
+      "url": "assets/n4-example-delighted-at-zoo-Cuh4_ii6.js",
+      "bytes": 162,
+      "sha256": "9b1ba991885ff3d605ab68b1d4a218c74486a2bb1981e73dd12121768cc0cb95"
+    },
+    {
+      "url": "assets/n4-example-discover-cafe-2b6vPmtD.js",
+      "bytes": 155,
+      "sha256": "5503ac1cbac2c9defe306d605d4e79e6d134a211ad10a906b5670f7d0cee0d55"
+    },
+    {
+      "url": "assets/n4-example-discover-cafe-C9tGugEb.webp",
+      "bytes": 43194,
+      "sha256": "b0ea7b315fe0087741c9dcff8809a78cbd70f6a4c5311adae15bf4e2d45194fd"
+    },
+    {
+      "url": "assets/n4-example-do-not-touch-0hDpSmsh.js",
+      "bytes": 150,
+      "sha256": "8b915f21f88a222dc97074207f97191016282b5e743f9476f47a63d7cdd83ccc"
+    },
+    {
+      "url": "assets/n4-example-do-not-touch-DZLRD0LQ.webp",
+      "bytes": 17976,
+      "sha256": "8e907fa3916b195af18e482b523fdf03de409770931a95b51b2cb51c23a478e0"
+    },
+    {
+      "url": "assets/n4-example-drawing-an-animal-C8pd0FQH.js",
+      "bytes": 165,
+      "sha256": "54ff0f855dc967bffb22ae851235f79374ebf308be529641141f344d2e205585"
+    },
+    {
+      "url": "assets/n4-example-drawing-an-animal-DGtZtlYy.webp",
+      "bytes": 25428,
+      "sha256": "bb28e53818f8f93bfac6cf932a510c2b2db2f532fb39d213989fbefaa79d48d7"
+    },
+    {
+      "url": "assets/n4-example-dropped-broken-plate-DYTfnDKS.js",
+      "bytes": 174,
+      "sha256": "27e797af2ff28b537081473a6e69f8d74840b402640ce960fc63a34e255d7dc6"
+    },
+    {
+      "url": "assets/n4-example-dropped-broken-plate-DhRquxL-.webp",
+      "bytes": 19760,
+      "sha256": "e7c5c792f970f566c60f128b81c47eaca3f68e9c6882ca13f92ee9b392ff7dd9"
+    },
+    {
+      "url": "assets/n4-example-erase-a-pencil-line-CXqcetMN.js",
+      "bytes": 169,
+      "sha256": "9f13af570db5d46d1b6da0bb3bdb633312dd1b478ea3b70b6c42e278f41007b8"
+    },
+    {
+      "url": "assets/n4-example-erase-a-pencil-line-DAPYgVGW.webp",
+      "bytes": 9444,
+      "sha256": "2ce970d28ad9f998d83d64207556c23cdf46b8db7dd1c7fa22ae22adbb6b862d"
+    },
+    {
+      "url": "assets/n4-example-fell-asleep-during-homework-B77863Gg.js",
+      "bytes": 193,
+      "sha256": "c91d00a2e21ef96d173a73642507781ccb314f72a4a773bfd6571d094fb9d2b5"
+    },
+    {
+      "url": "assets/n4-example-fell-asleep-during-homework-PFvMEzxO.webp",
+      "bytes": 26058,
+      "sha256": "1a126dd2c2fdf517738b28cfeb224553033d8eeb108cadc1ee3ea46fb7d364d1"
+    },
+    {
+      "url": "assets/n4-example-finish-the-marathon-B-jyG9Ox.js",
+      "bytes": 171,
+      "sha256": "0da101a3787c4c85458573890420b7e64e7ba81e829ae66054847bcdb62b83f8"
+    },
+    {
+      "url": "assets/n4-example-finish-the-marathon-DPAkR-NC.webp",
+      "bytes": 32768,
+      "sha256": "20781cb760f37b6dcc4450033cddfe5cee2774519e90cd643af70560e7024c8b"
+    },
+    {
+      "url": "assets/n4-example-five-cows-in-pasture-C6OcSRr-.js",
+      "bytes": 172,
+      "sha256": "5d6fab13de0a9fce54878948d1c8e323027ddef903c23b9a3dafe103e39e5642"
+    },
+    {
+      "url": "assets/n4-example-five-cows-in-pasture-DVG9FfNo.webp",
+      "bytes": 29692,
+      "sha256": "148b9137df82e51858c73538ad10de86c0ddaaefaf69b248c01d49a9ec8448ea"
+    },
+    {
+      "url": "assets/n4-example-five-plates-on-table-DUk0Ek8F.webp",
+      "bytes": 17416,
+      "sha256": "782b0ff2147c888e68a506394d69a94b072fbd1889d849feb135ad246ebcda9f"
+    },
+    {
+      "url": "assets/n4-example-five-plates-on-table-DXVRksI9.js",
+      "bytes": 172,
+      "sha256": "f21033cfe0f66beaa400e99f49c153e9949aed8cd2e3d33e68ac2cec4c609e8d"
+    },
+    {
+      "url": "assets/n4-example-follow-the-instructions-BcJ5XF3d.webp",
+      "bytes": 25542,
+      "sha256": "3d501b57ec6a8eca9f2ae347eba95bf03ec6548bb76997aaa81b4ad54bd04674"
+    },
+    {
+      "url": "assets/n4-example-follow-the-instructions-t44K5SJr.js",
+      "bytes": 183,
+      "sha256": "1642d24426aed76077730eb25955c2500526a4c11fbfa3740fdfb0e5e1148d34"
+    },
+    {
+      "url": "assets/n4-example-foot-stepped-on-train-BSDibQkE.js",
+      "bytes": 175,
+      "sha256": "24e4be97d22daf1f1fa38efec18aa8a12562b7c6125eb293211f3130500538bb"
+    },
+    {
+      "url": "assets/n4-example-foot-stepped-on-train-C6WLt6Rh.webp",
+      "bytes": 28560,
+      "sha256": "a9e88378dfce762d22dc580b634db5b8d309b1b9be9db15f82e8d90fc8907fc6"
+    },
+    {
+      "url": "assets/n4-example-grow-herbs-on-balcony-BFg38aYE.js",
+      "bytes": 175,
+      "sha256": "027560366f456d113aec12fa1361e2fb996c988dc61e001310f627664d551ad4"
+    },
+    {
+      "url": "assets/n4-example-grow-herbs-on-balcony-DdgJ63OZ.webp",
+      "bytes": 32958,
+      "sha256": "bc495c8d41300e3379682dc9806997acfebedfa3aee6d45ebdd6df67bbfb154d"
+    },
+    {
+      "url": "assets/n4-example-hang-picture-on-wall-BaQ317Im.webp",
+      "bytes": 14808,
+      "sha256": "4bfefe49c576ada3672555eaadbc5d0070cbe950cfdf251dd7ebc5258733d644"
+    },
+    {
+      "url": "assets/n4-example-hang-picture-on-wall-y91thk1O.js",
+      "bytes": 172,
+      "sha256": "7c4ee0726b49589fc072c67e4b6c90f3ba650454d29d91d0566cf98cc0143b50"
+    },
+    {
+      "url": "assets/n4-example-join-the-marathon-BpG2-Mcu.js",
+      "bytes": 165,
+      "sha256": "d65bc0dcae114537a2fcccdcc200eda7afae36be8f407b85106a458d12170711"
+    },
+    {
+      "url": "assets/n4-example-join-the-marathon-DT7DUETQ.webp",
+      "bytes": 37218,
+      "sha256": "786bbf06f0c3bb82b5079fd73dd6292cc65c9af001b77e866934e6152279c6f3"
+    },
+    {
+      "url": "assets/n4-example-learn-judo-at-dojo-CBcWxmR6.webp",
+      "bytes": 21832,
+      "sha256": "fc1c27278ef5fb917885f7fa12c065efae61017a39543c8587bf170944513998"
+    },
+    {
+      "url": "assets/n4-example-learn-judo-at-dojo-D9z1xI2b.js",
+      "bytes": 166,
+      "sha256": "59355a61ba03b8c74ae28071a8b5973b79c5d57c1ab2e99f3dae2d8a03320da4"
+    },
+    {
+      "url": "assets/n4-example-learning-the-violin-BHvda_iJ.js",
+      "bytes": 171,
+      "sha256": "1b5b31231b5d024e80eb3ae2d7c9116f1e82bce532710d3513230e55db57a6e5"
+    },
+    {
+      "url": "assets/n4-example-learning-the-violin-D4wnd1iq.webp",
+      "bytes": 25368,
+      "sha256": "a5a0bd4e8e2baa89c2c84b6aeb159f2f5f9a9084119d604f4a62f36e225bac2d"
+    },
+    {
+      "url": "assets/n4-example-listen-to-birdsong-BLZMPxUl.js",
+      "bytes": 168,
+      "sha256": "b3a2128771d781ce633ce10d1a40ff0adfa634253f2eeda7647bbef464c77b3a"
+    },
+    {
+      "url": "assets/n4-example-listen-to-birdsong-DgRSXYmg.webp",
+      "bytes": 29812,
+      "sha256": "90d541f7a7e20619271c20c4e3a1b861e2921e25370e208b3b1df94e460e1783"
+    },
+    {
+      "url": "assets/n4-example-living-in-a-small-village-CVMxPDcL.webp",
+      "bytes": 32194,
+      "sha256": "b8019797b9fb39f17b740d28802764494bf8919ce34d491b6a0871fa288b3662"
+    },
+    {
+      "url": "assets/n4-example-living-in-a-small-village-CoOrm4CA.js",
+      "bytes": 185,
+      "sha256": "7c7a6b2058b5eed0d8611751cd7bc54314011a2eee18fa29b972215f13b28c60"
+    },
+    {
+      "url": "assets/n4-example-made-to-work-overtime-nDfQ5Xec.js",
+      "bytes": 175,
+      "sha256": "59e8191183b6eb386cf3a5604dc0d85557bd0b8f03190a04e70db0011e04f3f0"
+    },
+    {
+      "url": "assets/n4-example-made-to-work-overtime-xdEirsZv.webp",
+      "bytes": 29686,
+      "sha256": "a1100cb80a53a6eb96ec4e2e406983856bbff067fe87f21d096cb23e530f59b0"
+    },
+    {
+      "url": "assets/n4-example-mail-a-postcard-BMRuiFwF.js",
+      "bytes": 159,
+      "sha256": "32e3cf99e780fa85124f29dab4532b12b7914dbb22d42becb7e49dd9b36f20f0"
+    },
+    {
+      "url": "assets/n4-example-mail-a-postcard-DofOFn86.webp",
+      "bytes": 27190,
+      "sha256": "a0860646f41aedc74122aca30b0ce491dcd3b78bade3aa56154eb1b52136b6ce"
+    },
+    {
+      "url": "assets/n4-example-mountain-hiking-C8iEgFmG.webp",
+      "bytes": 34924,
+      "sha256": "1c848c228e1fbff9136d0614941b1622b7accaf2b39243a8b064eb998e057166"
+    },
+    {
+      "url": "assets/n4-example-mountain-hiking-CuUFK1LA.js",
+      "bytes": 161,
+      "sha256": "d451022a41afdbc4e38b3b42ceb3eaa6da458597fc91a955c5f621cc44fb17e9"
+    },
+    {
+      "url": "assets/n4-example-mountain-visible-from-here-0JLf2-6P.js",
+      "bytes": 190,
+      "sha256": "6510bfaf2251ea35bdcef635c4aef9e44fa8163ea8b2821f22baf81d571f4e28"
+    },
+    {
+      "url": "assets/n4-example-mountain-visible-from-here-BQywomJI.webp",
+      "bytes": 28514,
+      "sha256": "0d0f058fefdfe36bd14379de011f2f3a4a789f477a893a8e7dc33b8aeca697a4"
+    },
+    {
+      "url": "assets/n4-example-pack-a-lunch-box-0algqqGL.webp",
+      "bytes": 30004,
+      "sha256": "a43e8b1d33c3223804420fce4bc660c5aa8700a923cd113be7f9b6d581c07625"
+    },
+    {
+      "url": "assets/n4-example-pack-a-lunch-box-B_bhOdyO.js",
+      "bytes": 160,
+      "sha256": "d12e2a62b712105d4c4193e3684d400ea52a75ae7d7a5ea950ca378557cb98c3"
+    },
+    {
+      "url": "assets/n4-example-paper-plane-for-son-Rtt5PCGq.js",
+      "bytes": 169,
+      "sha256": "a204ac4a43e13923f3a1a4b76ddcf4b678844271bcccef24f3e5118fbeeedadb"
+    },
+    {
+      "url": "assets/n4-example-paper-plane-for-son-qrYHdy2h.webp",
+      "bytes": 28238,
+      "sha256": "c26532a2a311c5a62770b7359403ab27ff69f379615b9771486fa7afc2c6ba02"
+    },
+    {
+      "url": "assets/n4-example-parcel-arrival-Bl6De-cA.webp",
+      "bytes": 25688,
+      "sha256": "236a562375fc5ab954977123c0a1427290f516cf4069ebd667e698045e53aa43"
+    },
+    {
+      "url": "assets/n4-example-parcel-arrival-DZ3VdnPN.js",
+      "bytes": 158,
+      "sha256": "94c7ee157df9f6d7a0f471ae571f5f442fefe7f434f8c0d361f8866e7dd99c3a"
+    },
+    {
+      "url": "assets/n4-example-plan-to-build-house-Bk_JERyp.webp",
+      "bytes": 31926,
+      "sha256": "c69a919077667c7a2e6b77723beadf6f6850e4260be790c1f6e158342ebe8184"
+    },
+    {
+      "url": "assets/n4-example-plan-to-build-house-DQ_rCe7Z.js",
+      "bytes": 169,
+      "sha256": "c8767f25c6d75148a845a6d0c9eecc5ff007fb61aab6d1a81406ec84aa0db174"
+    },
+    {
+      "url": "assets/n4-example-pond-in-park--ERBV2te.js",
+      "bytes": 150,
+      "sha256": "cf086684058ee110f76db388ccb94cd72b578efcb581fa7ad0223d19c8617389"
+    },
+    {
+      "url": "assets/n4-example-pond-in-park-CXXHcvos.webp",
+      "bytes": 39248,
+      "sha256": "0ff62c95d65dda2eb40f9e9b81596adffab6b0c6fe8eba2d3d72f003052f87b5"
+    },
+    {
+      "url": "assets/n4-example-praised-by-teacher-CW0ryp0I.webp",
+      "bytes": 23576,
+      "sha256": "8a47beb15210fdc0030d5fb7417c28c2f0395453258f9bde4f79f0e7252ccf15"
+    },
+    {
+      "url": "assets/n4-example-praised-by-teacher-DVe74pHf.js",
+      "bytes": 168,
+      "sha256": "48729ad07a5dfba61d29fead753600419f662242f98bce4ecb07ea850f6ce987"
+    },
+    {
+      "url": "assets/n4-example-press-for-change-BRDSkPQc.js",
+      "bytes": 162,
+      "sha256": "6ca1147ae4e2e8737f1c347409d216c72309b1216861ffaaed159d75df04dc5d"
+    },
+    {
+      "url": "assets/n4-example-press-for-change-CVDAejGC.webp",
+      "bytes": 16094,
+      "sha256": "a4e3c800c127b9086bd7dc76354d6fe65f0044827a6d492472377f0d0bf35746"
+    },
+    {
+      "url": "assets/n4-example-put-on-glove-B0rRXIIN.webp",
+      "bytes": 20434,
+      "sha256": "10c87e1a86f40f647ca089643f513f9c39cf9c0d25b0257e7c5fb403b9f85ab9"
+    },
+    {
+      "url": "assets/n4-example-put-on-glove-BSheoJAk.js",
+      "bytes": 150,
+      "sha256": "01793c28fab314f3f850916721b3ad1a4ff400e619b85436091d0002bf8603b6"
+    },
+    {
+      "url": "assets/n4-example-put-on-hat-and-go-out-B0UacZnk.webp",
+      "bytes": 29180,
+      "sha256": "6c64cbb43543387af4231fc9fe6b0f597b4b007a288f5f3a039be3b5c2c4ecc4"
+    },
+    {
+      "url": "assets/n4-example-put-on-hat-and-go-out-DP6XMUgz.js",
+      "bytes": 171,
+      "sha256": "49381adce6fb05e09a63f04490f6e439bbafb75479e886c5f05222e8dce763e7"
+    },
+    {
+      "url": "assets/n4-example-recommend-a-japanese-book-BHyHqfTc.webp",
+      "bytes": 30246,
+      "sha256": "3162af5f4c9856f90e6349bc69c656ff682948446b55908eb7b46a6d775795f6"
+    },
+    {
+      "url": "assets/n4-example-recommend-a-japanese-book-C8-UqBm9.js",
+      "bytes": 187,
+      "sha256": "056713480b64de1f3fbf1dedd6a33a5f107fd09d7623f6f29b17f44914edabae"
+    },
+    {
+      "url": "assets/n4-example-return-home-at-dusk-BcG7oL2m.webp",
+      "bytes": 26640,
+      "sha256": "b4682cedef66e3b5701422eb0dbf3ca92439294f77e51cf68c64d5a998d0b3ab"
+    },
+    {
+      "url": "assets/n4-example-return-home-at-dusk-H7PcQWqZ.js",
+      "bytes": 169,
+      "sha256": "c0169280a492aec19a32b6ffa9f00d77507c007d65ef5e0ba307d75d5f8ab4a3"
+    },
+    {
+      "url": "assets/n4-example-rooftop-laundry-BFFVvmzh.js",
+      "bytes": 161,
+      "sha256": "7b9cf9ea1a4b76fdaf9355203e60adadd69129dc0e4ae3ebc36c748adfe6e4cf"
+    },
+    {
+      "url": "assets/n4-example-rooftop-laundry-BiuwUSBQ.webp",
+      "bytes": 26600,
+      "sha256": "2bc8051860e0bd7755ddf4f6a1db0f666824368568eda546e9a6d526ed99acea"
+    },
+    {
+      "url": "assets/n4-example-room-with-tatami-DjF8jJpF.js",
+      "bytes": 162,
+      "sha256": "69e77e2daa188e2aaf03f5a585c31f8a776bbad85e943d3aff5ab6e6d9842a69"
+    },
+    {
+      "url": "assets/n4-example-room-with-tatami-DmjOzdJH.webp",
+      "bytes": 18260,
+      "sha256": "59c6a95b5e6167a5e24a7f0cbbb161df210a70c10e86d43b0a43dad57786e1a0"
+    },
+    {
+      "url": "assets/n4-example-run-with-music-ByFRk2v8.js",
+      "bytes": 156,
+      "sha256": "6111dade18db7c008e9e113de9ff03b470e0c5ced834a3b06925dd7eaeb2dea6"
+    },
+    {
+      "url": "assets/n4-example-run-with-music-DGdsday4.webp",
+      "bytes": 30406,
+      "sha256": "354f13194133200e03db4c29013823ed4e46a19330e25eaa2cc5a1a0ee32a80b"
+    },
+    {
+      "url": "assets/n4-example-scared-of-dog-C9BkbVdN.js",
+      "bytes": 153,
+      "sha256": "14c1374ec2c94bd38ac9fbafcf67d52357f4376e2265795c5fe8d0863ddc2e59"
+    },
+    {
+      "url": "assets/n4-example-scared-of-dog-MYkkrX6P.webp",
+      "bytes": 36670,
+      "sha256": "5ac51b646f65eb0e3c74888144ae52ab8cccd1233b12b3e3408864c8a25f7e31"
+    },
+    {
+      "url": "assets/n4-example-school-without-breakfast-BjmIYFYF.js",
+      "bytes": 186,
+      "sha256": "6ee30ef991b8e4ea44927732ed2c91b13d5f3de3f82f7064fcaff8a200ca7619"
+    },
+    {
+      "url": "assets/n4-example-school-without-breakfast-ChAjCKn0.webp",
+      "bytes": 32468,
+      "sha256": "cefe61613dab9fe3e3d6c0dd22f4e5e3e17a0d2255b06de3e3f6e18c32835d34"
+    },
+    {
+      "url": "assets/n4-example-shaping-onigiri-B7R9DYQY.webp",
+      "bytes": 20500,
+      "sha256": "3f51a20c7e85959fbacbafa79f6c573f218ad1f4b2948bea3c5fd4eac2c2ecd4"
+    },
+    {
+      "url": "assets/n4-example-shaping-onigiri-IpnskbQe.js",
+      "bytes": 161,
+      "sha256": "d9732faeccbc08cf3fe52aeac3a30c84346a082b69f488ca47cf318ef8787c7b"
+    },
+    {
+      "url": "assets/n4-example-sit-on-grass-GrzGa7It.webp",
+      "bytes": 32474,
+      "sha256": "aaab17e9cf3ea4d082f792577c2044ea4d3691480d0b484892bad5542cae9a9b"
+    },
+    {
+      "url": "assets/n4-example-sit-on-grass-Tbk7F0eR.js",
+      "bytes": 150,
+      "sha256": "75dc8274e7d810c92b90428c1bc2fba058d67288de768e1c23fec08a77af98f7"
+    },
+    {
+      "url": "assets/n4-example-smell-fresh-bread-DUk_GJtz.webp",
+      "bytes": 31622,
+      "sha256": "7e3da9e7d206160516edd007c259a21b5411fb7f8255d5a661e689e74811858f"
+    },
+    {
+      "url": "assets/n4-example-smell-fresh-bread-cpkGYCK1.js",
+      "bytes": 165,
+      "sha256": "d03912c7a347d1ce563c1e1a3b4353aa81fbabd2638e118d3753a2e0df87b7b5"
+    },
+    {
+      "url": "assets/n4-example-soccer-despite-rain-BRdXF4nx.js",
+      "bytes": 171,
+      "sha256": "d0e67395d123f53cb02e6ab9169dc847aa3ab2294f207d212b95ef35d9238136"
+    },
+    {
+      "url": "assets/n4-example-soccer-despite-rain-DpYQxs-c.webp",
+      "bytes": 35102,
+      "sha256": "88cc2792bbe72287d51aa242fccd0daf012a853c44cc93477f2207d9b86d3b6a"
+    },
+    {
+      "url": "assets/n4-example-sour-lemon-BGtTF8QR.webp",
+      "bytes": 17480,
+      "sha256": "e3a1ff882c5ecc0169f5c89f3412838234560bb7609bd4aa602f825d8f96b15b"
+    },
+    {
+      "url": "assets/n4-example-sour-lemon-BrMvVXb8.js",
+      "bytes": 146,
+      "sha256": "268d20cee3886dc3350efab75b9dd96ee1c4d86e04d6caa7b09030da5bc90793"
+    },
+    {
+      "url": "assets/n4-example-street-traffic-jam-BUtLzGZC.js",
+      "bytes": 168,
+      "sha256": "417594e5f27b4d73eec79c8106c098911a787b00f1732e348f0817821756f116"
+    },
+    {
+      "url": "assets/n4-example-street-traffic-jam-DZw4boL9.webp",
+      "bytes": 29966,
+      "sha256": "294c46bd15bd36d3dfe79f19e5056a25263bd19e65446e2f58266c1e5d63f881"
+    },
+    {
+      "url": "assets/n4-example-study-with-music-BIwOC-4j.js",
+      "bytes": 162,
+      "sha256": "583a698cdb2b0b6c9b7f92b3333973811d1835f76d5fcb4e972ccc8717d4911d"
+    },
+    {
+      "url": "assets/n4-example-study-with-music-CVY4PsVX.webp",
+      "bytes": 26582,
+      "sha256": "3f94ca58c40fe7b1fbc96e417fe8b0e27bb117d170977f8823e7377bbc8707bb"
+    },
+    {
+      "url": "assets/n4-example-take-book-from-shelf-CJTYTtF_.webp",
+      "bytes": 16040,
+      "sha256": "e808fee30631b701969ddb6e60d83af80124ea0f9629b58347cbaed096abfe9d"
+    },
+    {
+      "url": "assets/n4-example-take-book-from-shelf-Ct5zOVhv.js",
+      "bytes": 172,
+      "sha256": "5cd5496bd3d72f86ae5d29c6637d8161d4a3ffe8fa458770c36273684167cba4"
+    },
+    {
+      "url": "assets/n4-example-take-shoes-off-in-genkan-CG6-8IAv.js",
+      "bytes": 182,
+      "sha256": "a49832aecafc04ac4186f197c005f758b4a8d007b00822a2823d24d88f19e870"
+    },
+    {
+      "url": "assets/n4-example-take-shoes-off-in-genkan-CKWitk2n.webp",
+      "bytes": 22190,
+      "sha256": "0b0c1298b7664b417ec0007cf0fa63d6762ce2636cbe369569b5904c7060f030"
+    },
+    {
+      "url": "assets/n4-example-try-on-jacket-BpUXOu48.js",
+      "bytes": 153,
+      "sha256": "bb7f133c9e20b98d871ce89a2e7a8a8308e6367840c90ea995a2626f0e41ada3"
+    },
+    {
+      "url": "assets/n4-example-try-on-jacket-DkAjAOrp.webp",
+      "bytes": 25124,
+      "sha256": "8eafdc370cef0fd50520157f3c110eb81345a34692138b07741b3e6504519b32"
+    },
+    {
+      "url": "assets/n4-example-wait-on-platform-CE-Ifa5J.js",
+      "bytes": 162,
+      "sha256": "d6165ff49011bcb356c2f551c231f069daddb268ffe15722c16c9c7887850a6a"
+    },
+    {
+      "url": "assets/n4-example-wait-on-platform-rFAljxio.webp",
+      "bytes": 34120,
+      "sha256": "bef5191c02d33618567764c5be95c085187fc017542e9934441da84d28c5cdf6"
+    },
+    {
+      "url": "assets/n4-example-walk-along-shore-CAhrLlPL.js",
+      "bytes": 162,
+      "sha256": "15f236df10f64839dbf934032885a2051a8da9fcabac7d764bef027883fd8913"
+    },
+    {
+      "url": "assets/n4-example-walk-along-shore-YRGydEqU.webp",
+      "bytes": 19496,
+      "sha256": "c1d86bf3eafc50089742440398ce1f5716eabcef5c5b14fa670714304b99fc40"
+    },
+    {
+      "url": "assets/n4-example-wants-to-buy-a-game-BRXem16p.js",
+      "bytes": 167,
+      "sha256": "b9055f05ad2cc0645ba1660332ebfb7f0f217ea177f9067d6df990c2d5c538b0"
+    },
+    {
+      "url": "assets/n4-example-wants-to-buy-a-game-CHEI81Vn.webp",
+      "bytes": 31408,
+      "sha256": "c48950cce9d2088231968f11081349e193df30e2e4158c86077c5308993ac738"
+    },
+    {
+      "url": "assets/n4-example-washing-with-soap-BPgNYcTF.js",
+      "bytes": 165,
+      "sha256": "3e02f1bf6e5e17b4d69088b19c84d77d56245191ef158769f67567fd4f279982"
+    },
+    {
+      "url": "assets/n4-example-washing-with-soap-CtOD9cCC.webp",
+      "bytes": 13942,
+      "sha256": "aea362d2b6015273975054bbb1dd0fa5c4ccc563c84f0b7083de555ef7610045"
+    },
+    {
+      "url": "assets/n4-example-which-bus-should-i-take-Cubnbloh.js",
+      "bytes": 179,
+      "sha256": "12739d78348b33c065552bed1580d02b2fe00792b06bc37d51a3b902753f502b"
+    },
+    {
+      "url": "assets/n4-example-which-bus-should-i-take-jHP7nGOk.webp",
+      "bytes": 29772,
+      "sha256": "b5fbc5c82f9a07988dd9dbfdc11489bca719958bfc1603120e3faab40652ef6b"
+    },
+    {
+      "url": "assets/n4-example-windy-day-BizH9nto.webp",
+      "bytes": 32746,
+      "sha256": "3c0633f12c72a6dbbb4c1f9bca84608c485d01f02ccdba11bbecc506ab52f446"
+    },
+    {
+      "url": "assets/n4-example-windy-day-Dhrw7v4Y.js",
+      "bytes": 143,
+      "sha256": "d268c6dabe98d2ed0bb485a59a245b66dc8bc301cdc7538058c89c341f0a2a5f"
+    },
+    {
+      "url": "assets/n4-example-work-at-car-factory-D3ZufRHJ.js",
+      "bytes": 169,
+      "sha256": "b732f8627373b504fdbf7bea6ac3b97548852d41e3bf778291cf83ff050326d4"
+    },
+    {
+      "url": "assets/n4-example-work-at-car-factory-DlMlQQDo.webp",
+      "bytes": 38266,
+      "sha256": "149b804b7fe8ce363d7a04ab4792a72cb03a03608f55150a8ee29a2c37f7bdef"
+    },
+    {
+      "url": "assets/n4-example-write-an-answer-BOiYzb-p.js",
+      "bytes": 159,
+      "sha256": "d58b010215f3b0e609b4ed18be5b181ecafb2712d6187952141090ab7fae3038"
+    },
+    {
+      "url": "assets/n4-example-write-an-answer-BjIPU02m.webp",
+      "bytes": 23368,
+      "sha256": "662d8ff41edf996d375038125e69c1e451a9fde41913cbe0377303aa22bb796a"
+    },
+    {
+      "url": "assets/n4-example-zebra-crossing-ByYJAWC9.webp",
+      "bytes": 32066,
+      "sha256": "8ef4a85770d9c69cc4f01a81f2f06a0381c77cb203e4c1b333575c936558752a"
+    },
+    {
+      "url": "assets/n4-example-zebra-crossing-DjLvjRMW.js",
+      "bytes": 158,
+      "sha256": "f96f1288c7f3b5127e4e68084031468f0d4f58f354a0fafb7a292a49270625cc"
+    },
+    {
+      "url": "assets/n4-reference-illustrations-DgePthd2.js",
+      "bytes": 42962,
+      "sha256": "1a99b2cea4f1f635ee13760e4891382a746d1a26c1467a32563408b31879e3b7"
+    },
+    {
+      "url": "assets/neighbor-lends-umbrella-D8Qml4Uv.webp",
+      "bytes": 29480,
+      "sha256": "dca395308b9d6f8597f93d9981daa068e4da532a794d097fb5e08c93b5d25cf4"
+    },
+    {
+      "url": "assets/no-swimming-BaPFdGOK.webp",
+      "bytes": 39304,
+      "sha256": "c36f5e437e36ec016e4ab5a0535e5a57ca2fef7a8d17cc2d20a0ea4339edb912"
+    },
+    {
+      "url": "assets/offer-to-carry-luggage-LDtS-TVu.webp",
+      "bytes": 29942,
+      "sha256": "24574b172721008e8c6937ff7479e88727c904d3a8944965832f99b359c37a61"
+    },
+    {
+      "url": "assets/pack-in-advance-B35UpAwt.webp",
+      "bytes": 35282,
+      "sha256": "0e3420e2632344289d6cb192f6684bc1936793283e94579dc30acd04b8c827f5"
+    },
+    {
+      "url": "assets/particle-questions-CMIqOCrj.js",
+      "bytes": 42520,
+      "sha256": "9a16f6b5a7b5bfc3d8b90312baf74d5542b3e40b6acf7a79a6d16329c4342e91"
+    },
+    {
+      "url": "assets/passages-n4-C4gYh1pi.js",
+      "bytes": 41051,
+      "sha256": "f2475a4faa1e595aa8c3a0720ebadba31c296ab1979b939764afba41c71512ed"
+    },
+    {
+      "url": "assets/photographing-flowers-BN6wB2Jz.webp",
+      "bytes": 43640,
+      "sha256": "d42689f6a0b82c56956b39ca9236a3e8eb898fb493cf14fb3dcd85848d0b148d"
+    },
+    {
+      "url": "assets/picnic-if-fine-BDDWc96e.webp",
+      "bytes": 43662,
+      "sha256": "1b2130b08b7c2d70236530613b1b1c0afc651f326f3bab784f1f34f9db0d4962"
+    },
+    {
+      "url": "assets/please-do-not-eat-here-BWPNiIaz.webp",
+      "bytes": 33318,
+      "sha256": "d6ccf3394dc5ee560eff010c6db78eecc556854e343bde608b183f01f31cd7ad"
+    },
+    {
+      "url": "assets/practice-header-Cz4jkLjt.webp",
+      "bytes": 66734,
+      "sha256": "3b214fd70fa753f8be142cd6af3ea5bdcae6d1909abf7f25155b7d16a70aabeb"
+    },
+    {
+      "url": "assets/praised-for-essay-DwekfPzu.webp",
+      "bytes": 33662,
+      "sha256": "81d7ce230e7c9775dee4de3e8c98c78a24d634e84c3e7ac2e5d4de113602191e"
+    },
+    {
+      "url": "assets/presentation-BE1Rkvxe.js",
+      "bytes": 2963,
+      "sha256": "f0883bcbae92d785c442207acb54f0260adc17184a5c48517cd4676b042acac0"
+    },
+    {
+      "url": "assets/profile-header-BR3i9Ufw.webp",
+      "bytes": 71730,
+      "sha256": "f4ced138f1df9d0e6d31a4f1c80198f7240b40eb9db649b2a95f053cc4b2e545"
+    },
+    {
+      "url": "assets/puzzle-word-lists-XI4gpXj5.js",
+      "bytes": 5716,
+      "sha256": "05f90db21ca999eaf258ab7d5d78a2af29db4418928ab2b8c728b99e2b8594a7"
+    },
+    {
+      "url": "assets/quest-awakening-Cdr5qZcS.webp",
+      "bytes": 47240,
+      "sha256": "f35642a51622b051da75b361e68e7ef33213b3716070c0c7483cad659b50cfa2"
+    },
+    {
+      "url": "assets/quest-chains-CiwzmCpJ.js",
+      "bytes": 1872,
+      "sha256": "3eeb6a10d6178051e51e13dc779e8bef10cab0f412b113b3d90f7053e7eab59a"
+    },
+    {
+      "url": "assets/quest-first-trial-C505JJER.webp",
+      "bytes": 45106,
+      "sha256": "dc6bf7bcfe38c0d4bc29da24ee2494543b47b1244869094fb6aaf4d77fd4e288"
+    },
+    {
+      "url": "assets/quest-storm-gate-CJdBqf9f.webp",
+      "bytes": 45648,
+      "sha256": "2767043b95cdbe4580322e3cc5d6b5a2e94aa855fb5c401fe228cb692933f946"
+    },
+    {
+      "url": "assets/quiz-CzE1Gv5O.js",
+      "bytes": 20376,
+      "sha256": "0593c9309b416ba1e2714335e880eeb59308d490002bed705d05cc254ad92e95"
+    },
+    {
+      "url": "assets/rain-forecast-C7CmQap2.webp",
+      "bytes": 30464,
+      "sha256": "ef8329e7daabdfea9984fe47ca167400f9c6fc700468ba6a79514cc293180542"
+    },
+    {
+      "url": "assets/rain-indoor-practice-CBW5LlXQ.webp",
+      "bytes": 37152,
+      "sha256": "f7425e25a5da4088c583b8d423be40ca01b68c30b6c4a5da5c17702b164ac962"
+    },
+    {
+      "url": "assets/rarity-tokens-i3-fv4xK.js",
+      "bytes": 1122,
+      "sha256": "f1c1f92cf8218ea5272e54fe5aa0282a89d21db0f78cae9d96b991ecec270a1f"
+    },
+    {
+      "url": "assets/reading-and-walking-on-sunday-DNth38Vj.webp",
+      "bytes": 39968,
+      "sha256": "5c20a4d451a986bd42e6cfb3090e5f3a6ccc4c991918196e36fde66db1278715"
+    },
+    {
+      "url": "assets/reading-passages-xeULex96.js",
+      "bytes": 22106,
+      "sha256": "4d39a681de7d212220e07eebb25d8abf4708972cfa3712beba0478dadbbef13a"
+    },
+    {
+      "url": "assets/reception-over-there-B-LZtuzA.webp",
+      "bytes": 23672,
+      "sha256": "c8700e06bc6aea7b047b8c7ca8ec99710004e196e86623b911e8bbd177698209"
+    },
+    {
+      "url": "assets/reference-ln4-01-esc5AP82.webp",
+      "bytes": 30650,
+      "sha256": "bdc361dbdd1722e69c07791ef7a37cbb37fcde92bfb0842c457f09d01531c497"
+    },
+    {
+      "url": "assets/reference-ln4-02-Cfrvb9tu.webp",
+      "bytes": 28460,
+      "sha256": "938d22f5c09c39499ac0b42e0d90eb23c3fb1162f31d9b03798ee1c05b0a97b7"
+    },
+    {
+      "url": "assets/reference-ln4-03-D64Ps8_p.webp",
+      "bytes": 29400,
+      "sha256": "3d80082507c9efc2f529db774cfb117bffbbfa6a26becd7db6c69c23bdecb5a9"
+    },
+    {
+      "url": "assets/reference-ln4-04-Cf2cgxiH.webp",
+      "bytes": 30738,
+      "sha256": "3d862d78c228aac7ec43bafa9c619ab06165d43713f74d4f68389f4aa11ab168"
+    },
+    {
+      "url": "assets/reference-ln4-05-CHLbKiaT.webp",
+      "bytes": 23164,
+      "sha256": "f90b20ca49e394cc9cacd3eeb23bbd50f432cba646d839f2a8d7f89304b0c0d4"
+    },
+    {
+      "url": "assets/reference-ln4-06-C9QlVrj4.webp",
+      "bytes": 26992,
+      "sha256": "8bac75abe74e2a78023e18c31a2c80988d4d047dfd3fa670269ae93ac67d9960"
+    },
+    {
+      "url": "assets/reference-ln4-07-Yy7SH_eY.webp",
+      "bytes": 32790,
+      "sha256": "129594b5f726b89da079a0d91c9b59cc44cffa1002756dfb2837266a5c3efce9"
+    },
+    {
+      "url": "assets/reference-ln4-08-CngOmwSg.webp",
+      "bytes": 36970,
+      "sha256": "3b1b7c276e07c055f804659a10a50e5614121f0ec23fc63603b7ddea4d11eb94"
+    },
+    {
+      "url": "assets/reference-ln4-09-CGw3rb1y.webp",
+      "bytes": 31514,
+      "sha256": "6bb26241d7109909a7ad1b8bac6679342fe7e17ffe03e9cc9f3d9e5b778e6d20"
+    },
+    {
+      "url": "assets/reference-ln4-10-C-CTpvPN.webp",
+      "bytes": 31700,
+      "sha256": "2322c12ad2634686384bc95e4f0c41fb650e80b9270b65251a57618dc44cfdf2"
+    },
+    {
+      "url": "assets/reference-ln4-11-CbG2XQk9.webp",
+      "bytes": 22740,
+      "sha256": "343fb5616605e2376b3b104630c4b1e096c07c45828a6279312b81a8cbc3cc5c"
+    },
+    {
+      "url": "assets/reference-ln4-12-DUFZawKu.webp",
+      "bytes": 25970,
+      "sha256": "aa7cb20c444b8284db071eebb8dfa955837df6f6ba113d1e196106c78a4c670d"
+    },
+    {
+      "url": "assets/reference-ln4-13-DvWZhFNb.webp",
+      "bytes": 22226,
+      "sha256": "8e3f97d39291456605397649f62992c8506a639bcdbb4ec7216d12c0d3a4558a"
+    },
+    {
+      "url": "assets/reference-ln4-14-BiWkVGW1.webp",
+      "bytes": 32258,
+      "sha256": "184aab8dd1bd487192066fc3f4f0e863e9fefba028d7adc6fce94594ffa8c129"
+    },
+    {
+      "url": "assets/reference-ln4-15-DnM_qOIW.webp",
+      "bytes": 31008,
+      "sha256": "0cef9835337023a0b7bea004984afe487d97ca856b2bb22f368d29eed3e6e4fd"
+    },
+    {
+      "url": "assets/reference-ln4-16-B2TueXOS.webp",
+      "bytes": 23150,
+      "sha256": "7dc0bd86f6117264b6dbd1679c30bbe1f24159cedb16d4301a99eca12bba0e40"
+    },
+    {
+      "url": "assets/reference-ln4-17-BcWgkB_l.webp",
+      "bytes": 34560,
+      "sha256": "906cd547d61150d48b3fcda96d0ceec10549c1037869ae9bfc93db4cbd156c2f"
+    },
+    {
+      "url": "assets/reference-ln4-18-DtD_4j8D.webp",
+      "bytes": 33250,
+      "sha256": "bd4c31d40942b943c1a82872c0148d5399ca89f2e98720eeb3780bb1285ed0bf"
+    },
+    {
+      "url": "assets/reference-ln4-19-Cy1cW9pC.webp",
+      "bytes": 31930,
+      "sha256": "21912820605a38a652c68df6dd30260ab56f9755366dd87067dbd7c03e9763c3"
+    },
+    {
+      "url": "assets/reference-ln4-20-BfoGQqgV.webp",
+      "bytes": 23586,
+      "sha256": "80c55bde033cefe5a873d75c42abb5006bde60c22750848dad7f2b5ccfdba681"
+    },
+    {
+      "url": "assets/reference-ln4-21-BI9opQzc.webp",
+      "bytes": 30100,
+      "sha256": "d76a07d247b9e4a6a64c61e8658625bca114a141702cbb9f01ae606c2c246771"
+    },
+    {
+      "url": "assets/reference-ln4-22-B9WMZphm.webp",
+      "bytes": 26578,
+      "sha256": "1cdab112d030017d7bb8480b092b3d6f61ec8b7c250a487cdebc24b1c53bccd2"
+    },
+    {
+      "url": "assets/reference-ln4-23-Bbcuunq1.webp",
+      "bytes": 32256,
+      "sha256": "a28da25405c05e983b89d4aa77842c440d6b2aee4aaaa577fa47ea566ccbba0b"
+    },
+    {
+      "url": "assets/reference-ln4-24-BD3o4krb.webp",
+      "bytes": 30390,
+      "sha256": "0b7ec65ab5b93442c0dd1033c060b05f59f7369a97bf617936e2a6cebdc68ec6"
+    },
+    {
+      "url": "assets/reference-ln4-25-Dmf2J57B.webp",
+      "bytes": 26652,
+      "sha256": "e4cfffb745a0d55eb92040d44dec33a21d876b6997b95f2c79e77bbc09c19fad"
+    },
+    {
+      "url": "assets/reference-ln4-26-CYllNCxw.webp",
+      "bytes": 31306,
+      "sha256": "8f3366b2da77a873dd2b8daecb4edf7a361d0d3fe0742b71eb46815af6302bf7"
+    },
+    {
+      "url": "assets/reference-ln4-27-DbTY9Dbv.webp",
+      "bytes": 27908,
+      "sha256": "a19777b90f4f0419d05eb045eb9eaf3f06366bc9dea6c51a895d38bc1eb78b9a"
+    },
+    {
+      "url": "assets/reference-ln4-28-Kcz-z-LK.webp",
+      "bytes": 33952,
+      "sha256": "9eb95615ef02210f4ea5ca38ef6c600cc63b8511e37ebf98a95b71fc6e7b5226"
+    },
+    {
+      "url": "assets/reference-ln4-29-3-mMOdgR.webp",
+      "bytes": 31798,
+      "sha256": "8c0cd3db622e372f564ca8dd0d39f095a0c5db60a030bff16410ae14111de6f4"
+    },
+    {
+      "url": "assets/reference-ln4-30-Dz2l3gQc.webp",
+      "bytes": 30462,
+      "sha256": "0bb4e69de152d5a86ea9f4b4414dbc0255231a8f2cb9a4f8456da8f64942ae9d"
+    },
+    {
+      "url": "assets/reference-ln4-31-vIP5pjr7.webp",
+      "bytes": 29854,
+      "sha256": "ec8d79c40c7b64474e78450716f81e9a6bb3446a0dfceea5ceb647eed56d4b7c"
+    },
+    {
+      "url": "assets/reference-ln4-32-CAk3NPm9.webp",
+      "bytes": 28274,
+      "sha256": "06fbf1e142ab60332a8bc8e4ee25cb8a3f0329ea75937babda8d9abae241e8e1"
+    },
+    {
+      "url": "assets/reference-ln4-33--rKA39GU.webp",
+      "bytes": 33426,
+      "sha256": "641a370b6be38a3e4cee943065f3ae5edf3aa6c7ef84d41b06f1f27275f5234b"
+    },
+    {
+      "url": "assets/reference-ln4-34-0leRStZd.webp",
+      "bytes": 36722,
+      "sha256": "82054dd4fe860d50908075fb0c619ec6eed818b642540ffaa070d506e7d37887"
+    },
+    {
+      "url": "assets/reference-ln4-35-Byn9-Qcd.webp",
+      "bytes": 29704,
+      "sha256": "8dbb00ce0486122b4ce6ddf81b73180319e78ebce7a1035648ab4af6eee70285"
+    },
+    {
+      "url": "assets/reference-ln4-36-D98kVxYv.webp",
+      "bytes": 30166,
+      "sha256": "47fc8755f219b0b97472118cf83f3d0ddb700ef4ab0ae8aadc0c73c9e954c372"
+    },
+    {
+      "url": "assets/reference-ln4-37-iikTG0Gs.webp",
+      "bytes": 28224,
+      "sha256": "0a1d528f6207cdae3790f2a6b927d8cf614d74847689a75e621926dd769749ad"
+    },
+    {
+      "url": "assets/reference-ln4-38-P5ciPcXk.webp",
+      "bytes": 28534,
+      "sha256": "45430c0003ea4082169b3a7831fc07e7e7178c43f23b9c23cc238397161c0359"
+    },
+    {
+      "url": "assets/reference-ln4-39-r-Uc3gow.webp",
+      "bytes": 31510,
+      "sha256": "4520022b872274cc58910356742eca524f211fbb29a4f34084b4b2f94c623f2b"
+    },
+    {
+      "url": "assets/reference-ln4-40-HPLmjNmi.webp",
+      "bytes": 27012,
+      "sha256": "8a59c35ae90c77ab84f557839405bb9c4c58a16d87241a4356fdef7e7f7b95ce"
+    },
+    {
+      "url": "assets/reference-ln4-41-DENCPMAr.webp",
+      "bytes": 26444,
+      "sha256": "e73c3e06f4837d20e6893290efaecb0949e37253f7d9033b885def7f1e7145ee"
+    },
+    {
+      "url": "assets/reference-ln4-42-qNk3nTax.webp",
+      "bytes": 30392,
+      "sha256": "d2fadc078eac0c1097ec3d3281888c163d0ed71d515ab875fd376af4da3015d0"
+    },
+    {
+      "url": "assets/reference-ln4-43-BhijyGYH.webp",
+      "bytes": 30446,
+      "sha256": "ddf9621586ff49a8113e872e3488c50e940e969f303adf584b126964340ea93d"
+    },
+    {
+      "url": "assets/reference-ln4-44-Ct8Xs5Ff.webp",
+      "bytes": 34280,
+      "sha256": "155465106ec6651882e6fec2195b466744b7b3048b8ae7aab8650cdbcf563103"
+    },
+    {
+      "url": "assets/reference-ln4-45-BgBtv3rl.webp",
+      "bytes": 29162,
+      "sha256": "1a48edc7e440bf259e486c9e9f92e0b4a93ed9452cbbaa1c97df608cf08d7fc8"
+    },
+    {
+      "url": "assets/reference-ln4-46-BBg1KrDb.webp",
+      "bytes": 28150,
+      "sha256": "c1356db04fa10a206688eac2286c678cffee71524143e478b34c74e85bf52223"
+    },
+    {
+      "url": "assets/reference-ln4-47-pUwPU495.webp",
+      "bytes": 26162,
+      "sha256": "92f6d3d7be61c9a29278728d777c4af69a2cd72a709e8286f4c83e054842c412"
+    },
+    {
+      "url": "assets/reference-ln4-48-C-MJg_yS.webp",
+      "bytes": 27652,
+      "sha256": "230cafb3b95133238d724d68b4cd4d6e8ece958a71514367f6a31e7f81e14055"
+    },
+    {
+      "url": "assets/reference-ln4-49-Ci-gr15y.webp",
+      "bytes": 27046,
+      "sha256": "29d3d42649c414b02bb1a9c6f3b609d171edcb56ed97fda579d63c80bda6a68b"
+    },
+    {
+      "url": "assets/reference-ln4-50-DEKy6ex5.webp",
+      "bytes": 28896,
+      "sha256": "929777d0dcb788fbf87e4d5dc0ff57ac3063e780b99b71548374a8c09b712fa0"
+    },
+    {
+      "url": "assets/reference-ln4-51-C8xCiwNn.webp",
+      "bytes": 25906,
+      "sha256": "34672879166799b284ea97b0e14e5640fdd17a5e760becd38894515e78db9fbe"
+    },
+    {
+      "url": "assets/reference-ln4-52-Cvqq1SlW.webp",
+      "bytes": 28646,
+      "sha256": "d3096baf574d7d522524d948458f7984fd9150d3949cbd3a93ba1486d8d9c5a1"
+    },
+    {
+      "url": "assets/reference-ln4-53-CIFvi5nv.webp",
+      "bytes": 23266,
+      "sha256": "562192ff21a0059f147c11105c46c9bfdc4eec7ef5f3456d00d8ef84b04ac994"
+    },
+    {
+      "url": "assets/reference-ln4-54-DoabHLni.webp",
+      "bytes": 33316,
+      "sha256": "ff66071aabdbb8bf289430bb7364fcbb2ad0b3ab3941db961ab26cfe5fbb312a"
+    },
+    {
+      "url": "assets/reference-ln4-55-CbuzDtiP.webp",
+      "bytes": 32216,
+      "sha256": "02eeb0b862f5bf65200dc3e518af43659cf06a86d397512d058b4e0c314cff91"
+    },
+    {
+      "url": "assets/reference-ln4-56-BUHaf4vw.webp",
+      "bytes": 31964,
+      "sha256": "4bfa8df4604a1079632a29e9dda0309b1dc03dbee9caf910098fec050f87272a"
+    },
+    {
+      "url": "assets/reference-ln4-57-81gwUwk3.webp",
+      "bytes": 21334,
+      "sha256": "a36f8ea241fa0ae01acc6c7adb027ac1a25cd6e17f142ffcdc2e0fb005feb5f8"
+    },
+    {
+      "url": "assets/reference-ln4-58-CyIHr4ge.webp",
+      "bytes": 26408,
+      "sha256": "41a38623a692dc17db5d88729796239cc1f56f5eccdf000ac9fd4ba7da823d4e"
+    },
+    {
+      "url": "assets/reference-ln4-59-BHlKZoVk.webp",
+      "bytes": 33012,
+      "sha256": "fbfbcaba312aaeb9f63465206d99288969b9e46eda8af139078571047934bc58"
+    },
+    {
+      "url": "assets/reference-ln4-60-DhyBLmqA.webp",
+      "bytes": 22664,
+      "sha256": "159e3892f2473484a3b1b63ef65e04d00f29ce4a53ef4d79476436e4699ff358"
+    },
+    {
+      "url": "assets/reference-rn4-01-DNMK_cew.webp",
+      "bytes": 35080,
+      "sha256": "49d1e00c5a1df0902184c81ece2bb5d2fe1400ea34fb702d3a55af29fbdb905a"
+    },
+    {
+      "url": "assets/reference-rn4-02-DbSlZQt8.webp",
+      "bytes": 32332,
+      "sha256": "cba96930c4410b5d9bf6e5db5919841ccf4dec4e5dc0fc098b8ed9bb9d5d6078"
+    },
+    {
+      "url": "assets/reference-rn4-03-WtHVVZLI.webp",
+      "bytes": 31002,
+      "sha256": "227bcd5e1a5ef17adb7318582c3edf96de415fd5e1141ca141529c0024f0c3ee"
+    },
+    {
+      "url": "assets/reference-rn4-04-9dhBhFVQ.webp",
+      "bytes": 27434,
+      "sha256": "6b702f3493c6f1f322823b3cb0ee7ee065c7e4d0835cc8599f88b8d8ccee727a"
+    },
+    {
+      "url": "assets/reference-rn4-05-DR6oa2BN.webp",
+      "bytes": 33358,
+      "sha256": "aa924cfeb0e78b59e9b6265fc156f896ac5c8070314d75901d84309d041db582"
+    },
+    {
+      "url": "assets/reference-rn4-06-RbunLveP.webp",
+      "bytes": 33406,
+      "sha256": "64162e3ed09a1bda131966c4f5ca11cce2ea0f9a4f8ae50178c715ba8f707d69"
+    },
+    {
+      "url": "assets/reference-rn4-07-CxymRBl-.webp",
+      "bytes": 29034,
+      "sha256": "7edd8e007fe418a9ffb84fbf40d5efa907a033af27bdcab417f06bbba4aee755"
+    },
+    {
+      "url": "assets/reference-rn4-08-cnOX-Eyx.webp",
+      "bytes": 47300,
+      "sha256": "6fcaea890a211761bc700da7acef88352c61129660c3c0fd4fec9580bdeab733"
+    },
+    {
+      "url": "assets/reference-rn4-09-Brop-GzP.webp",
+      "bytes": 29772,
+      "sha256": "61644009d1d54ffc0d5ba3a8d580d3e618135c298736270599d9742109dd7e39"
+    },
+    {
+      "url": "assets/reference-rn4-10-DUY4CF83.webp",
+      "bytes": 30522,
+      "sha256": "e08adf3610fbd7ae443cab67afe559832c1c368ed95e19d4dc858fb613a6b0cf"
+    },
+    {
+      "url": "assets/reference-rn4-11-BdKIv5ue.webp",
+      "bytes": 25714,
+      "sha256": "7e1eab5d1e56f69e641f60b1d926bc9cf6d8ea4e71959ae59715cd464fa21886"
+    },
+    {
+      "url": "assets/reference-rn4-12-B7tCA7kn.webp",
+      "bytes": 27272,
+      "sha256": "b65bdea3dc93e886f18da072f0776af05c534d16349cff5621be55541d020282"
+    },
+    {
+      "url": "assets/reference-rn4-13-CYMzrOce.webp",
+      "bytes": 30094,
+      "sha256": "e2e8d4f0f2d93cdd65981033d9ef5afc3adde53eddf55b49a826be5cb447b700"
+    },
+    {
+      "url": "assets/reference-rn4-14-DF0Vdb8k.webp",
+      "bytes": 32274,
+      "sha256": "56ae1425e8199f56de4a0de4e8b79c6b8f72fb69865422950c27e1141f610085"
+    },
+    {
+      "url": "assets/reference-rn4-15-DOcz7JeN.webp",
+      "bytes": 39428,
+      "sha256": "3b07ec5502ac127eb895d9e3b26109747f6b1d674cde6e5ca6097a0d5689b0da"
+    },
+    {
+      "url": "assets/reference-rn4-16-Cjh-i4Cy.webp",
+      "bytes": 43060,
+      "sha256": "8b2d9e7e7920f560a63bae12129617fffa6d364d019b95c40ddfd361de86596c"
+    },
+    {
+      "url": "assets/reference-rn4-17-NsI3Tb3Z.webp",
+      "bytes": 34010,
+      "sha256": "b3a94e713c5f1f0c40f375d8cbb52df016bb7ac78e2754a2663b3d1fad57f548"
+    },
+    {
+      "url": "assets/reference-rn4-18-DMciyExI.webp",
+      "bytes": 42632,
+      "sha256": "c284bbaadf2b490d600959a3f5a61b7b29940325acb952e933d2b4f4274d879d"
+    },
+    {
+      "url": "assets/reference-rn4-19-fCLcTkjv.webp",
+      "bytes": 38280,
+      "sha256": "5385f6af9a78b4efa7dd7b3299a6ccf3e89a94b9978d09012d212714505353fc"
+    },
+    {
+      "url": "assets/reference-rn4-20-DZdT86Hq.webp",
+      "bytes": 30772,
+      "sha256": "7cb3f70186c2eb155ef235660e9c2bbded6d3798fbc6a1821d6805ffa52f849d"
+    },
+    {
+      "url": "assets/reference-rn4-21-CsQIy4n1.webp",
+      "bytes": 38222,
+      "sha256": "77f8b7c11fff2f9f3bbf630092f62aba472d7c9a32fa570ebf8d81af75a9d1fa"
+    },
+    {
+      "url": "assets/reference-rn4-22-BQYfmXlH.webp",
+      "bytes": 29240,
+      "sha256": "1b536d206b11e3eb0de90515ffc18ff1b9830903539012811c01078ea329318b"
+    },
+    {
+      "url": "assets/reference-rn4-23-CJ2dWMby.webp",
+      "bytes": 33592,
+      "sha256": "a7b317bb6297912cdbbc1bf9ac3c0f49b2b906920d1a76d31377ce85ce488580"
+    },
+    {
+      "url": "assets/reference-rn4-24-CKWAE3nE.webp",
+      "bytes": 29442,
+      "sha256": "71e569102f0c6b54b2771b4d6635918eb28b0369ed58085b39d61098a82adc18"
+    },
+    {
+      "url": "assets/reference-rn4-25-DHZuK2lq.webp",
+      "bytes": 36396,
+      "sha256": "effc23457aed780c197f415f9d20fd2450182ccaadb8c5560a2434739a54bffc"
+    },
+    {
+      "url": "assets/reference-rn4-26-B-TV6FhF.webp",
+      "bytes": 28894,
+      "sha256": "6e62f37896d6d8ad1b061f22701b331768d7b817fea245557fc739987e984ce9"
+    },
+    {
+      "url": "assets/reference-rn4-27-Dq5q_MxS.webp",
+      "bytes": 29908,
+      "sha256": "25008e5b51deec64d2ae918be2ce70ba501b9a5eccb69f44f289c67bea2f5142"
+    },
+    {
+      "url": "assets/reference-rn4-28-BIzTAxj1.webp",
+      "bytes": 31936,
+      "sha256": "ecf1b70bab23b217072780333505683a7938a7dcb9ee9adcf5ab678f810b43a3"
+    },
+    {
+      "url": "assets/reference-rn4-29-BuqNqoin.webp",
+      "bytes": 28342,
+      "sha256": "763b06b46ac489c97114957e8ff8d32d7c530b64bcda9c960fe5d045d0acdf17"
+    },
+    {
+      "url": "assets/reference-rn4-30-IQZAY6r-.webp",
+      "bytes": 36190,
+      "sha256": "52765c5a817e1d3d1e45de5da5adf9b969a8fe1666bbc3a7d2ddab2f46da91d8"
+    },
+    {
+      "url": "assets/reference-rn4-31-Wo7YcTQN.webp",
+      "bytes": 30526,
+      "sha256": "562925880403137cb5469b296af7ef93a39a18a674c3bd14f4e6a23b3488a568"
+    },
+    {
+      "url": "assets/reference-rn4-32-PTzj2QHF.webp",
+      "bytes": 31372,
+      "sha256": "ab9e78e07366d3e78a4068d3a8eba1e2c5237d915f67283289ff05135a862601"
+    },
+    {
+      "url": "assets/reference-rn4-33-C3dzO_6i.webp",
+      "bytes": 31432,
+      "sha256": "524fe2a30a807446cac27c0ad638b5781bdde89ced959816db8959e7195a42eb"
+    },
+    {
+      "url": "assets/reference-rn4-34-CkDgIefn.webp",
+      "bytes": 33672,
+      "sha256": "6f9b17dee283178d4a9228ad727b666c6b4e41fd0cb0b192924605d1b30e0128"
+    },
+    {
+      "url": "assets/reference-rn4-35-CFumJx8u.webp",
+      "bytes": 42016,
+      "sha256": "732bf432ab2520f42622fc5f753d0582efc65072aca3953ae9de47d42aa8c460"
+    },
+    {
+      "url": "assets/reference-rn4-36-CfMokmft.webp",
+      "bytes": 32560,
+      "sha256": "5aae3e7e62744a74f2e78a3720259fca91a47d8a1ad6d91305d6946b448caba0"
+    },
+    {
+      "url": "assets/reference-rn4-37-CbEnbAx8.webp",
+      "bytes": 32196,
+      "sha256": "f6462a34e1202806db48a17b893662a62c1c8594b2e95185e3fb60b29f7ab0aa"
+    },
+    {
+      "url": "assets/reference-rn4-38-Bb3FyEhe.webp",
+      "bytes": 32212,
+      "sha256": "6581990d293027d061b3fbc693b2584a1e34e80a9504719c3f7c6a5bcc4b69e9"
+    },
+    {
+      "url": "assets/reference-rn4-39-Dl2tTDwd.webp",
+      "bytes": 27754,
+      "sha256": "b1110c0f2b81b3b840ceb0cfb20c2c1258f5d7bda1a40675b5472ed5251764ab"
+    },
+    {
+      "url": "assets/reference-rn4-40-B6NG-M23.webp",
+      "bytes": 38180,
+      "sha256": "45bbc728c62d1debc21c583fdd48084eeab1bde2f65c4a441422022e7cca8c4e"
+    },
+    {
+      "url": "assets/rent-a-bicycle-Ci8oWamY.webp",
+      "bytes": 45276,
+      "sha256": "e65bf250e0c9c6343e4edf15a0c0ee480a0579165933172de62b39ce7f80ae0f"
+    },
+    {
+      "url": "assets/saving-for-trip-UUIDoYgo.webp",
+      "bytes": 26504,
+      "sha256": "0c428a7d0f856d95f3928d8d0dcbc3f9df23bd343d30aee289705acdd5b1acfe"
+    },
+    {
+      "url": "assets/scripts-n4-D_1UGZYu.js",
+      "bytes": 50386,
+      "sha256": "8b8f64107ffc88b289bcdaa8060303e6020ac841051e41f6254f5f0ba1f63e4a"
+    },
+    {
+      "url": "assets/sfx-catalog-Bf_U5mXX.js",
+      "bytes": 10148,
+      "sha256": "84452deaae4cae9b86e9b357051396a0d54c95b3afc2fa47a0d837ddaefc2058"
+    },
+    {
+      "url": "assets/skill-a-letter-to-host-family-XDDX6swc.webp",
+      "bytes": 32696,
+      "sha256": "7d7a4513729bdb32a960cc51a86505794e8eeeb3e44ef9adfbc2b5b88896bf10"
+    },
+    {
+      "url": "assets/skill-apartment-policy-change-CMM7KRnE.webp",
+      "bytes": 29318,
+      "sha256": "4e75be8e7a94e041ac20fcabee1045713617475ca71ac612f966c9df93d292fc"
+    },
+    {
+      "url": "assets/skill-apartment-resident-guidance-BxejU2h4.webp",
+      "bytes": 27014,
+      "sha256": "ccb56fc889cebddb0d705b11113f4ca02a03f35b1f7da6658790dad686ce9688"
+    },
+    {
+      "url": "assets/skill-birthday-invitation-email-D5-YX9mk.webp",
+      "bytes": 24870,
+      "sha256": "1fa9447354d5a386edac8cbaf6b56ec92b68e179c21ebf20fd258d42de1da701"
+    },
+    {
+      "url": "assets/skill-business-email-with-report-DIcpigxK.webp",
+      "bytes": 26510,
+      "sha256": "aedbe00f4bcdd110712805bd573c88214ac87dbde76ba19b8876c1175849f6a6"
+    },
+    {
+      "url": "assets/skill-cherry-blossom-picnic-chat-BsqDB6Si.webp",
+      "bytes": 46334,
+      "sha256": "1748f8e8a0da6eca2aa07623cfae9d48c780c105a988a725311c9b5ffacb04d4"
+    },
+    {
+      "url": "assets/skill-company-job-interview-Ctv6LU0d.webp",
+      "bytes": 26966,
+      "sha256": "11030aeb70fbca891a8575308dff39910a4ed1915d60f522f003ce267a3fbcaa"
+    },
+    {
+      "url": "assets/skill-conversation-asking-way-to-station-eXnY48Ja.webp",
+      "bytes": 41430,
+      "sha256": "19a4042baed8cfa00c9440d39ab1b74bae521e835d2e670698ec85aea8f6624c"
+    },
+    {
+      "url": "assets/skill-conversation-at-clinic-BQyRh04V.webp",
+      "bytes": 24374,
+      "sha256": "e7c3b075c90727a9bf9c1d58b7e03c78fc5071a10633ea06d6711f861847fffc"
+    },
+    {
+      "url": "assets/skill-conversation-at-ramen-shop-Dh_OE2ON.webp",
+      "bytes": 33868,
+      "sha256": "62c03ce83b434a2fcab58dd5fa5abfe1df16cd349059fba27b9e980642df5eaa"
+    },
+    {
+      "url": "assets/skill-conversation-finding-platform-BrPasmfa.webp",
+      "bytes": 30466,
+      "sha256": "0ae56792eb852e00ca8a53b6c840de7225f26061aa1e30a214fb1c7ad84ff565"
+    },
+    {
+      "url": "assets/skill-conversation-hotel-check-in-BrsFmY5Y.webp",
+      "bytes": 28576,
+      "sha256": "0e0bd6cec757569d4f820d30aa544faa1efffc5e851acdb8441129e360d5e0f3"
+    },
+    {
+      "url": "assets/skill-conversation-making-appointment-by-phone-BB-RmpWv.webp",
+      "bytes": 28084,
+      "sha256": "5f4860e68fdc409806e949874f37ea2edd03e6c6ed49a667e0fa6d6f52123061"
+    },
+    {
+      "url": "assets/skill-conversation-shopping-for-shirt-Cj83z0qD.webp",
+      "bytes": 27420,
+      "sha256": "f29154357b4d150a55c468e25369a530a6cd6dc6816095c2de3c801b8c83420b"
+    },
+    {
+      "url": "assets/skill-conversation-ticket-machine-at-station-BRhGS2IP.webp",
+      "bytes": 27284,
+      "sha256": "a9ec26b16348ea691f26cbabb580e73d6ea1c9764c416679c316737cc9dbd8c9"
+    },
+    {
+      "url": "assets/skill-diary-after-school-B34ygdv3.webp",
+      "bytes": 23890,
+      "sha256": "b7da70138b5bec17560de39a4116850e58a89912a933ff3dabe89ed167977c08"
+    },
+    {
+      "url": "assets/skill-email-to-a-teacher-Ds_QpalR.webp",
+      "bytes": 25418,
+      "sha256": "f37c19e4559a362ed1ffb9c122a2ac9e0bc78bd3fc07fd8cc9b90f5172613121"
+    },
+    {
+      "url": "assets/skill-friends-plan-an-anime-movie-Cq4IySYU.webp",
+      "bytes": 31696,
+      "sha256": "e5be51a90c5a9c3788947212b92b4f6b9c0d6c0e740ad5a7bc44bdc0050bfc3b"
+    },
+    {
+      "url": "assets/skill-group-chat-movie-plan-CvBop7-I.webp",
+      "bytes": 37188,
+      "sha256": "9b902e617490376d618574261c601477a07a044267ea4ddd2999994154d78157"
+    },
+    {
+      "url": "assets/skill-illustrations-CJiX1lpi.js",
+      "bytes": 13859,
+      "sha256": "1e51ba49823702152760ea75fd30a0d0e39744c091f5bfa5670785bf51206fba"
+    },
+    {
+      "url": "assets/skill-japanese-class-notice-DgCvBujk.webp",
+      "bytes": 24494,
+      "sha256": "2151ef62e1007b502c3d4ffd6096e54b025ca57c8a027d92304dc94254a6b877"
+    },
+    {
+      "url": "assets/skill-kyoto-trip-itinerary-qatxS5El.webp",
+      "bytes": 28452,
+      "sha256": "7e65954abdec7669fdd0ab44c85106acba8fc468d1ed86242eb76618973d2308"
+    },
+    {
+      "url": "assets/skill-landscape-photo-hobby-Dx2OhXog.webp",
+      "bytes": 42138,
+      "sha256": "d89cefa8e491ec3f4561f9fba6074ead82ba531b897f59d9e618ec582d8bfc77"
+    },
+    {
+      "url": "assets/skill-language-exam-notice-CouG0Nvt.webp",
+      "bytes": 26514,
+      "sha256": "f5aeba6f6f30e1720b5ae1a79e641fa10d44809b1b8eec07f9c6978b32f88a61"
+    },
+    {
+      "url": "assets/skill-library-hours-notice-wNEgr64A.webp",
+      "bytes": 27354,
+      "sha256": "2dce8f6255e75f77d62e5a6f2aeef36d0ba2421d911919625f921efd0c265ec8"
+    },
+    {
+      "url": "assets/skill-moving-into-a-bright-room-DMD5Ap7O.webp",
+      "bytes": 22430,
+      "sha256": "c6c99446443df3b00033927cc14816c3e86d560eafb7de9c50089ed5bef1e697"
+    },
+    {
+      "url": "assets/skill-new-apartment-email-CxduO_zU.webp",
+      "bytes": 25214,
+      "sha256": "b2c7f7b1a5aac7a6c68d3513066c1564a1605a7effc0024811cb7d796c417276"
+    },
+    {
+      "url": "assets/skill-new-white-kitten-D6X8_Y7H.webp",
+      "bytes": 33966,
+      "sha256": "83c9e3298db6a249c78b773cc451c42bea362ac27281aff61f677ff17d2e1287"
+    },
+    {
+      "url": "assets/skill-office-parking-announcement-CaSAlYq7.webp",
+      "bytes": 29342,
+      "sha256": "15c4492a206c4eb0a3dcaba6edae00ad8886c1369e48fc42d591770815dcde2e"
+    },
+    {
+      "url": "assets/skill-robot-serving-restaurant-B7dOVfDw.webp",
+      "bytes": 30276,
+      "sha256": "fbfa9224e3337da39e42235bd2af6006c0069fbc53fb4e53ca7f47562c469bf0"
+    },
+    {
+      "url": "assets/skill-school-day-breakfast-EadWHemR.webp",
+      "bytes": 33798,
+      "sha256": "9b2031e7a00bf3f966635b3612093189fca6b0a9642acd49b4974f733cef5498"
+    },
+    {
+      "url": "assets/skill-station-during-cherry-festival-DdnGt1zA.webp",
+      "bytes": 39544,
+      "sha256": "3f0327c5961ab1cd0aa1165689e955ff2c9e4e541940a11eb5c17c479fc288ae"
+    },
+    {
+      "url": "assets/skill-supermarket-sale-notice-CgEwPh6K.webp",
+      "bytes": 33820,
+      "sha256": "678566aae05656dd911f02f69f2d047432e147211e3028e3b63b4aaa3120754b"
+    },
+    {
+      "url": "assets/skill-three-lunch-sets-C3pfi4T5.webp",
+      "bytes": 29760,
+      "sha256": "f0007881d6533c8d3bcc167a5f148bce31f7b40a932dca0ad46c81e7807fa9d8"
+    },
+    {
+      "url": "assets/skill-weekend-picnic-language-practice-sLeV75Mn.webp",
+      "bytes": 49606,
+      "sha256": "7156abcd25aac9242c4296b96e8445cc5b86be6bc1374195955844a6062c3b78"
+    },
+    {
+      "url": "assets/snow-on-radio-CdK2Y0A7.js",
+      "bytes": 124,
+      "sha256": "50d81c4a7639f5a2446a022c640a586a31c64e223ad7abde33ec0b42b94f4a31"
+    },
+    {
+      "url": "assets/snow-on-radio-Cfbv_P9h.webp",
+      "bytes": 35732,
+      "sha256": "926bdd2dc67d41d636ce6750b4516c065f3ca0c1cc9c94243db2a3c009525423"
+    },
+    {
+      "url": "assets/sort-post-office-BiQ71INu.webp",
+      "bytes": 150838,
+      "sha256": "9c98be36e25547bbad5710256a86dd3744c88073dd920358df79e05e0fc0cc91"
+    },
+    {
+      "url": "assets/sound-studio-DolRrfsr.webp",
+      "bytes": 109402,
+      "sha256": "e8f0579eefb879956de0d7a0c5c9fd68b51005b985965a5a52874847c613552e"
+    },
+    {
+      "url": "assets/speed-memory-icA1XBnl.js",
+      "bytes": 10701,
+      "sha256": "22da365e9e98e268be29a773bce5fd569e04b1c1f28672895a438e487b252354"
+    },
+    {
+      "url": "assets/station-cover-CCPP5CSl.webp",
+      "bytes": 34550,
+      "sha256": "76b5157f80add00e1ce7743fdaf3f9eef55ba884767687f90ab7f6e0e1accab3"
+    },
+    {
+      "url": "assets/station-cover-gm32Bvxn.js",
+      "bytes": 126,
+      "sha256": "2a1d0efaaf79a9d8714e6fb89f432659e5273bda3d49c86f09777e264d803e67"
+    },
+    {
+      "url": "assets/station-grammar-B0sdhS6d.webp",
+      "bytes": 28498,
+      "sha256": "7e1971056dfd626d48fbb51c15634b4e9aa3fe6fdda59bcb14229acaad751861"
+    },
+    {
+      "url": "assets/station-grammar-DMkzhfmq.js",
+      "bytes": 132,
+      "sha256": "3b6889e2c9b2e8d4528e2d5a08f3211b5d08c7c1111b2220f6fa4c2203e1f808"
+    },
+    {
+      "url": "assets/station-kanji-80j6fWqT.webp",
+      "bytes": 50514,
+      "sha256": "6c4254b922234cc0632c421a30e5b39412c3f128280788dc41a2203823929eb6"
+    },
+    {
+      "url": "assets/story-bank-CvUak9p7.js",
+      "bytes": 117,
+      "sha256": "c3a5174facbdb5fd732d907d9138b65a372c763a3d39fa5c0335e7fd5184eca3"
+    },
+    {
+      "url": "assets/story-bank-gSIRkvUQ.webp",
+      "bytes": 43202,
+      "sha256": "07803ba614908f57acaa946fcdb9277f4340c9c01515f35f5664e5b7f2f94c85"
+    },
+    {
+      "url": "assets/story-convenience-store-Bfljge7g.js",
+      "bytes": 154,
+      "sha256": "f985f02a2ec3b660a6bfa82cfe87d7456ff7810fa8c8975628c33dd08c9fa893"
+    },
+    {
+      "url": "assets/story-convenience-store-qVSzvma4.webp",
+      "bytes": 43814,
+      "sha256": "78b61c739591cb7cf30f820ef69ecfd196f26af07bb4f745e5c705802d665c77"
+    },
+    {
+      "url": "assets/story-lesson-illustrations-BQQQ-wea.js",
+      "bytes": 2331,
+      "sha256": "c7e5d00da036e35392cde6da35a405bfa81f0e055c43f0d31b2272e00aaff760"
+    },
+    {
+      "url": "assets/story-library-B4zVQN0S.js",
+      "bytes": 126,
+      "sha256": "f6337bf0027ae4480941ac19eac234b45bdc2ad8ef4868e756693ea64672cbd6"
+    },
+    {
+      "url": "assets/story-library-BXACZjrG.webp",
+      "bytes": 44692,
+      "sha256": "f9fc50ce0afb3ff93df5820fbbc833fe38877c61689a9a8a7d8711835c20c32d"
+    },
+    {
+      "url": "assets/story-park-Bnb07ERy.webp",
+      "bytes": 59036,
+      "sha256": "7929b803fbcfae3fef7c2ba9d9fc29d73117a0e1daa24b315b63906049671063"
+    },
+    {
+      "url": "assets/story-park-DxEnIz78.js",
+      "bytes": 117,
+      "sha256": "85a8ecdf926d33446f9be3ee42e782f41908f46e4cd6e6b3a8b7149d11c67976"
+    },
+    {
+      "url": "assets/story-post-office-B1pbuMp6.js",
+      "bytes": 136,
+      "sha256": "2deadafb36be3bf0707f589257eb2ef07bd45a083e677189e31d187a84a235e8"
+    },
+    {
+      "url": "assets/story-post-office-DIoSowpd.webp",
+      "bytes": 48560,
+      "sha256": "fd561ae05c7af68008370f52df68a2941a13567470fe75c5a010fe0adc67245a"
+    },
+    {
+      "url": "assets/story-scenarios-DNrL9fkM.js",
+      "bytes": 12939,
+      "sha256": "c166ae59f936aa9a7142f163557523bfb133a9fe9e638242c0de1e32ce9574cc"
+    },
+    {
+      "url": "assets/study-os-CuE3FXdC.css",
+      "bytes": 26460,
+      "sha256": "48ad8d307502cf0b9c2d739f9893074f7e024aa4c2e01d2c1b2ffd5d62ba91bc"
+    },
+    {
+      "url": "assets/study-results--j22vCG4.js",
+      "bytes": 6935,
+      "sha256": "bcb92861ced2623e52b89d6f319798e8c299c03ebe71611d41331732b24874be"
+    },
+    {
+      "url": "assets/study-tools-DpXZG0X4.js",
+      "bytes": 72519,
+      "sha256": "e2206c1c30f92c6106b2fe2f767fd46192be54d25c28f68ac12adc3a0b597ef7"
+    },
+    {
+      "url": "assets/tatoeba-CZ6KL5YP.js",
+      "bytes": 7384,
+      "sha256": "cea87590bbfc8a0511479dee541b56090e8062fa66ff9585c67961160fe3aa22"
+    },
+    {
+      "url": "assets/teacher-has-window-opened-5XUEY1Ff.webp",
+      "bytes": 32156,
+      "sha256": "774435523dc330319935c93f8841af6d91cbdef3b7966a616592f4b446375897"
+    },
+    {
+      "url": "assets/teacher-reads-newspaper-Ttb_-7SL.webp",
+      "bytes": 36116,
+      "sha256": "36bf526a80fb9231ded5f6de13eba8ee069da083401b3cab02ef6968e889f0df"
+    },
+    {
+      "url": "assets/teaching-my-sister-kanji-BRO1CBsg.webp",
+      "bytes": 27398,
+      "sha256": "7c0d9ed06aeb5516c0bc30c7fe9b4ada9de447613370489ba048fdecf3ce9284"
+    },
+    {
+      "url": "assets/this-is-my-dictionary-IPg__EOs.webp",
+      "bytes": 23384,
+      "sha256": "a83a71ea9e0b3e0d167d6e0cc1106425c4e01fc909769bb7cbba8747c8074e01"
+    },
+    {
+      "url": "assets/three-apples-at-the-market-CmQxT-Nr.webp",
+      "bytes": 25930,
+      "sha256": "1c1c6fe1b8cb54a5461cb30cff254be09f52feced3196b2a72dd978f550fef3d"
+    },
+    {
+      "url": "assets/three-apples-at-the-market-QHKU3E68.js",
+      "bytes": 159,
+      "sha256": "ba90abd2b0af86fcf8991d46059f726155caf800ab3be53a40e4690095b0d45c"
+    },
+    {
+      "url": "assets/ticket-vocab-B3duz_Yb.webp",
+      "bytes": 14080,
+      "sha256": "810483d6a8c95cc30fdec2d3bd7f34794e1b86ba1a87812a7f3dd5b1090bef3d"
+    },
+    {
+      "url": "assets/toast-84Mpy_T7.js",
+      "bytes": 833,
+      "sha256": "1de0cbd312fd3af7e45fda56faaee1576c43c3fe091859d929981b9cd96cdb8f"
+    },
+    {
+      "url": "assets/toast-GCW1Wd_t.css",
+      "bytes": 641,
+      "sha256": "3d7733c59729d63ed58fa630ee83190faf79bb8c9322aed21e42c0bfda6ee266"
+    },
+    {
+      "url": "assets/todo-ai-DuAHJjpU.js",
+      "bytes": 27814,
+      "sha256": "5c5dbff40a4b6da7d120a084590fa3506660f9ba78700525b311f716aa090954"
+    },
+    {
+      "url": "assets/todo-analytics-Cwwifq9N.js",
+      "bytes": 21027,
+      "sha256": "fd4d9887a572d5a489810f8367e4f7503b09f5f8d44bf4f0bddb2214606777c5"
+    },
+    {
+      "url": "assets/todo-audio-E47xCOwi.js",
+      "bytes": 27732,
+      "sha256": "40bbabbb31120b63ad6eb5120053a651c990d791d553b2e18722aaf4dd58e6ea"
+    },
+    {
+      "url": "assets/todo-content-yj2y7a2U.js",
+      "bytes": 35180,
+      "sha256": "c9ec044e2e65d040b11fbdbc36238e2f223d5d201938ffad6466d1b4c031a676"
+    },
+    {
+      "url": "assets/todo-culture-bLLvCtxP.js",
+      "bytes": 22843,
+      "sha256": "8489de45e17ee8c7cbc422f1e489f10b4f52a8840e45fde5f73a70a0fae86ba2"
+    },
+    {
+      "url": "assets/todo-daily-CGblpzhK.js",
+      "bytes": 34302,
+      "sha256": "0b684bbe1d383b80ec0967a0d7114e88449ca2b449cd7696a77c8e11c13b4564"
+    },
+    {
+      "url": "assets/todo-extended2-DZisxedx.js",
+      "bytes": 42206,
+      "sha256": "e44da9dd12053faa5cc030b5c4cc8e588e747178b45f592570f7d4a30bf7c8e4"
+    },
+    {
+      "url": "assets/todo-flashcards-BBV3jXAo.js",
+      "bytes": 27373,
+      "sha256": "516c5ee814c974e4161706df6e6dcb95a5d9570ed7bc82521337a9ca5fa808ac"
+    },
+    {
+      "url": "assets/todo-immersion-B1EI5kWP.js",
+      "bytes": 20437,
+      "sha256": "9f58e6f15517494987dc39ea7168fdb9438005094cd1744fe90798240c668162"
+    },
+    {
+      "url": "assets/todo-jlptprep-Bqb--jEk.js",
+      "bytes": 31934,
+      "sha256": "0e6a26b1b99cddf0295853290c2aa46b8d5aa0d526f6e7df0395731db7cd4d8a"
+    },
+    {
+      "url": "assets/todo-reading-kpbtisxK.js",
+      "bytes": 24635,
+      "sha256": "03d61382e614febc4cb1610647a8c77830398eb7ea092eff4e81691bd3db81af"
+    },
+    {
+      "url": "assets/todo-reference-B99Gb5Q1.js",
+      "bytes": 21003,
+      "sha256": "7f97bdae179113da672ce268cf48fccf47189019d659d807a926224e7a2a0add"
+    },
+    {
+      "url": "assets/todo-settings-ByD1b6vP.js",
+      "bytes": 34868,
+      "sha256": "bca1a909f3f1ee0a58173391d514b8957abc2d0bf58147ffefc234b3d3056ef7"
+    },
+    {
+      "url": "assets/todo-sharing-lqKHZvsu.js",
+      "bytes": 19702,
+      "sha256": "bd9ef18b0a2f35eebb7c9691318a521693a71a610bd47718dd94212d70f2d250"
+    },
+    {
+      "url": "assets/todo-smart-BUaGo4v_.js",
+      "bytes": 42647,
+      "sha256": "450b6b439a2feeb71702080d9bbc57fd3bfd27bb0e8d946ff6d4bba2a99fa24b"
+    },
+    {
+      "url": "assets/todo-smart2-CqSel_O-.js",
+      "bytes": 21286,
+      "sha256": "5c330a9a79f08933e185d93b190f7cad09ecb9c913fbd0509526446ee737cf09"
+    },
+    {
+      "url": "assets/todo-ux-D49JbyiH.js",
+      "bytes": 17241,
+      "sha256": "4555919400f0415ed05a7d0b436fa93bd9ca0eed01e18b01aad4077a081ec56d"
+    },
+    {
+      "url": "assets/todo-writing-CT4rMxTq.js",
+      "bytes": 29499,
+      "sha256": "c6a0fe833aaea0b160c667c88ce5dde0b00f8eebbf2dfd40b9af29155dfc8964"
+    },
+    {
+      "url": "assets/train-delay-late-class-CYQ2FNE0.webp",
+      "bytes": 41942,
+      "sha256": "ec0b7d755c6490c57aae8d2cbb27fb1e0b3ee5f8f05831340962d42886265f29"
+    },
+    {
+      "url": "assets/tts-B1BtVQA0.js",
+      "bytes": 1646,
+      "sha256": "65ee3f4acaea425f3789d905aebb69fd6618b1130eb6b14e8450e3ca0b8fa963"
+    },
+    {
+      "url": "assets/umbrella-left-behind-BBM1ZvIs.webp",
+      "bytes": 22018,
+      "sha256": "dcea8aedf49378bbe5b882b76042cddf6ba3015f5f77a3f2a2b7e882637b1e3a"
+    },
+    {
+      "url": "assets/useAIKey-DB4nTcYz.js",
+      "bytes": 417,
+      "sha256": "a75e8376933603f8c5d2cb3c54fbb6fe2a98e92889cd1c10cfc038ea35a7ad35"
+    },
+    {
+      "url": "assets/useDataHelper-DqaD9fuw.js",
+      "bytes": 4091,
+      "sha256": "7c1c2829441b3e4af25270ec3a8a7b6de990dd4efb7ece3b772f00ba7d50da8e"
+    },
+    {
+      "url": "assets/useDialogFocus-DDCOraXF.js",
+      "bytes": 3351,
+      "sha256": "c401557a31c80a2cf72e72f250467cd11e08c143bfa2b3df3fe8d229cc2a728e"
+    },
+    {
+      "url": "assets/useEnsureLegacyDataLoaded-9QrA_p_S.js",
+      "bytes": 2002,
+      "sha256": "75ab98a77794d88c82b81ef45b76d0cfb15c913120167297224b674cedb3eba2"
+    },
+    {
+      "url": "assets/useGameEngine-Daamvn1g.js",
+      "bytes": 2980,
+      "sha256": "fb54c23a4be3d7fff3e241cd201156d5ee8976e7fe01482d4755f24146f4ef17"
+    },
+    {
+      "url": "assets/useGrammarQuiz-DNhz9gk0.js",
+      "bytes": 4426,
+      "sha256": "dad265dd69e1ab5e4e82e61fdf931b96d3b8539abd2df4b925883de049623025"
+    },
+    {
+      "url": "assets/useScoreEngine-JNCEvOjX.js",
+      "bytes": 7099,
+      "sha256": "7c759c9e1f72bc23f731a86e6cbe5fb061c3c4cdcda914c84e246848035f1ede"
+    },
+    {
+      "url": "assets/useStudySession-Cny_8D42.js",
+      "bytes": 2149,
+      "sha256": "093e4b32242e782d5ef85156fab3599590abf6cf0bf7f17be5136692a9866be5"
+    },
+    {
+      "url": "assets/useTodayKey-DgwtiiG2.js",
+      "bytes": 1706,
+      "sha256": "8b7e4c13145bdff1b580dfb4e771fc7eea43d85d0eef1d7481b02a5254f7670a"
+    },
+    {
+      "url": "assets/vendor-icons-C9qbQYEl.js",
+      "bytes": 32997,
+      "sha256": "fbfb0ff1bbbb06693cdce5d8347da2509ee6d393eca8d20425eb3aceefded604"
+    },
+    {
+      "url": "assets/vendor-motion-CRpfP5tD.js",
+      "bytes": 283805,
+      "sha256": "59a3b3ee6726bfe68046a5e0c917a331b5436fe16d12afed412f6b97a8c760d6"
+    },
+    {
+      "url": "assets/vendor-react-DMamQVB4.js",
+      "bytes": 571676,
+      "sha256": "a9724832eeb3e78cd8c6f0bcf2c3b8a3e735a24041f68ab30afd8f9ccf69be40"
+    },
+    {
+      "url": "assets/vendor-router-Cim16nvG.js",
+      "bytes": 87488,
+      "sha256": "e9c183474f9ef6cc8b02f64ffff7fe165231ab27adb575871823780448e3c341"
+    },
+    {
+      "url": "assets/vendor-runtime-BbOs9S9B.js",
+      "bytes": 2656,
+      "sha256": "62c62b73298a65e7a11e5ee4bc4323812bf198b8127b5129f84c5dcf5ee45fe1"
+    },
+    {
+      "url": "assets/vendor-supabase-WVQeR_KI.js",
+      "bytes": 474667,
+      "sha256": "d94b9a5bb71eae366334089c65027c1e929872187bdd55bf578f574bdb904e7f"
+    },
+    {
+      "url": "assets/vendor-three-DqkPfKji.js",
+      "bytes": 1670843,
+      "sha256": "60cdafd01623294e3d1f54594c0fa4128d725484c79ac1f49681b8600fbc5793"
+    },
+    {
+      "url": "assets/vendor-three-webgpu-BRkbFnNI.js",
+      "bytes": 1630574,
+      "sha256": "1af52b2f8c436b60659d37904a39543821348ef63f4cd5b5cf5dd0acb5b1fa1a"
+    },
+    {
+      "url": "assets/vocab-extra-content-pL29sXXI.js",
+      "bytes": 14479,
+      "sha256": "5f60753b8053f865794d89624ea38bca2864ec67cc862f5f5477042bc7c477f5"
+    },
+    {
+      "url": "assets/vocab.v2-BilQu_Iy.js",
+      "bytes": 1549624,
+      "sha256": "e5dfcc03d582f6038117e3aebc5293738ab68123206fcc29a90a1a4ade9e3cee"
+    },
+    {
+      "url": "assets/wake-up-in-the-morning-BtR6Urfq.webp",
+      "bytes": 25624,
+      "sha256": "fc4e0803c8b59095ff0d5f1201d296c9c0a16960f3d2699ec2251284e7fbb1a4"
+    },
+    {
+      "url": "assets/want-a-new-bicycle-B2VvqeR5.webp",
+      "bytes": 39214,
+      "sha256": "754ddfa9d93646ec664be324ff6f59b86b36d4e7fb7c0174d2033cd52f75ee90"
+    },
+    {
+      "url": "assets/wet-commuter-DjKIs4oq.webp",
+      "bytes": 37148,
+      "sha256": "9d21ccbc4f2af159c389d74c06ea806cb268c51e38cb6da23e7502c20bb52d69"
+    },
+    {
+      "url": "assets/write-your-name-CA4Dezh8.webp",
+      "bytes": 26914,
+      "sha256": "4bda3fb0a669f06781739246b10d55d42913bbe64a658e738157635689049500"
+    },
+    {
+      "url": "favicon-16.png",
+      "bytes": 950,
+      "sha256": "34ff7de451c60f419098a02510728372cddc90d084a10aa04b60eb4432846744"
+    },
+    {
+      "url": "favicon-192.png",
+      "bytes": 33920,
+      "sha256": "d2e5171155c05b790f7adb366fba4490281b587a1a01aa4d4c5c6cb4afb3a08f"
+    },
+    {
+      "url": "favicon-32.png",
+      "bytes": 2347,
+      "sha256": "8b3d7ac40854e5752f144f4fd5241a25d71a5ed9387d9c36655de9e7f7e3ea0c"
+    },
+    {
+      "url": "favicon-512.png",
+      "bytes": 136485,
+      "sha256": "7330769f48f1605886e2861b6422bfc12046d1ae2a4a92988126e3a1e5017941"
+    },
+    {
+      "url": "favicon.ico",
+      "bytes": 3383,
+      "sha256": "1fed1cbb37c82a15c0bc2d193c4d4330963a4cd8698060fb7a0ac275a9794f49"
+    },
+    {
+      "url": "favicon.svg",
+      "bytes": 4783,
+      "sha256": "2fd8abd90dd650538afed0802adbe6ed710528b9d4cff954b83ba48c8627004e"
+    },
+    {
+      "url": "game/learning/20359724da6696c7/index.audio.position.worklet.js",
+      "bytes": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "url": "game/learning/20359724da6696c7/index.audio.worklet.js",
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "url": "game/learning/20359724da6696c7/index.html",
+      "bytes": 3058,
+      "sha256": "c2a0cc72cfe66c90d7742313ddd83185cf2fd1f3a92243efb658db4d41070c48"
+    },
+    {
+      "url": "game/learning/20359724da6696c7/index.js",
+      "bytes": 279815,
+      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+    },
+    {
+      "url": "game/learning/20359724da6696c7/index.pck",
+      "bytes": 15803356,
+      "sha256": "cd5f5f45390d3b03374d106c6bedbcbf9e203b361235ff6c2ed3e40fc40411fc"
+    },
+    {
+      "url": "game/learning/20359724da6696c7/index.png",
+      "bytes": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    {
+      "url": "game/learning/20359724da6696c7/index.wasm",
+      "bytes": 39514754,
+      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+    },
+    {
+      "url": "game/world/index.html",
+      "bytes": 450,
+      "sha256": "ea86fad1bc5de53fef0e86b8918b3eae0bb33dbce0a0c3fd7f44a928f5531c24"
+    },
+    {
+      "url": "index.html",
+      "bytes": 2757,
+      "sha256": "71cd7e85e055022a5756a052d8f984418b36eeb141730108833c5c3d70963d5e"
+    },
+    {
+      "url": "manifest.json",
+      "bytes": 448,
+      "sha256": "31b2b2583624ada3fe155dfa027aa208ea1c8d739b11c9da9bc45be2269827ad"
+    },
+    {
+      "url": "world/index.html",
+      "bytes": 444,
+      "sha256": "2500dc8746c48e6010136fec610e650dd7fd668197c3e94a0a2fac3f453f218a"
+    }
+  ],
+  "buildId": "aab85edf0e90f9156a2d55040da1b7e8"
+}

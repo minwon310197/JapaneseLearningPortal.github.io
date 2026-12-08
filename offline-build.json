@@ -1,8 +1,8 @@
 {
-  "buildId": "bc48fedff131b05796dc3bb479d06990",
-  "manifest": "offline-manifest-bc48fedff131b05796dc3bb479d06990.json",
+  "buildId": "aab85edf0e90f9156a2d55040da1b7e8",
+  "manifest": "offline-manifest-aab85edf0e90f9156a2d55040da1b7e8.json",
   "precacheCount": 169,
-  "precacheBytes": 13220754,
+  "precacheBytes": 13227956,
   "knownStaticAssets": 749,
   "bootRoots": [
     "index.html",
