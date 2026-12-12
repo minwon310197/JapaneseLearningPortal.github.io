@@ -1,9 +1,9 @@
 {
-  "buildId": "e90ba69ba7432f7272a9658c991b7029",
-  "manifest": "offline-manifest-e90ba69ba7432f7272a9658c991b7029.json",
-  "precacheCount": 168,
-  "precacheBytes": 12958734,
-  "knownStaticAssets": 777,
+  "buildId": "d6ccd389a68f3c12d2941b4f314c9b0e",
+  "manifest": "offline-manifest-d6ccd389a68f3c12d2941b4f314c9b0e.json",
+  "precacheCount": 167,
+  "precacheBytes": 13023629,
+  "knownStaticAssets": 826,
   "bootRoots": [
     "index.html",
     "src/app/pages/Content.jsx",
@@ -16,6 +16,7 @@
     "src/data/game-content.json"
   ],
   "publicCssAssets": [
+    "assets/game-twilight-DL2shea5.webp",
     "assets/minna-lantern-header-BDnCsfVB.webp",
     "assets/lookup-header-CXCDU28t.webp",
     "assets/learn-header-CwX4W7Ft.webp",
