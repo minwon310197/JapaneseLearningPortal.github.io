@@ -1,0 +1,227 @@
+.v5-reader-pane .v5-reading-tools {
+  flex-wrap: wrap;
+  overflow: visible;
+}
+
+.v5-reader-pane .v5-reading-tools .v5-button {
+  white-space: nowrap;
+}
+
+.v5-reader-pane .v5-reader-pane__heading h1[lang="ja"] {
+  font-size: calc(clamp(1.55rem, 4vw, 2.7rem) * var(--v5-reader-scale, 1));
+}
+
+.v5-reader-pane .v5-reader-pane__heading .n4-lesson-hiragana {
+  margin-block-start: .3em;
+}
+
+.n4-lesson-example {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: .25rem;
+  padding: .35rem .45rem .35rem .6rem;
+  border-radius: .45rem;
+  background: var(--n4-bg-secondary);
+  font-size: calc(1rem * var(--v5-reader-scale, 1));
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.n4-lesson-example__content {
+  min-width: 0;
+  padding-block: .36em;
+}
+
+.n4-lesson-example__jp {
+  font-family: var(--n4-font-jp);
+  font-weight: 600;
+}
+
+.n4-lesson-illustration .n4-lesson-example { padding: 0; background: transparent; }
+.n4-lesson-example-list { display: grid; gap: .4rem; }
+
+.n4-lesson-hiragana,
+.n4-lesson-romaji,
+.n4-lesson-translation {
+  display: block;
+  color: var(--n4-text-secondary);
+  font-size: .86em;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.n4-lesson-hiragana { font-family: var(--n4-font-jp); }
+.n4-lesson-romaji { font-style: italic; }
+
+.n4-lesson-speak {
+  display: inline-grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: .45rem;
+  background: transparent;
+  color: var(--n4-accent);
+  cursor: pointer;
+}
+
+.n4-lesson-speak:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+.n4-lesson-speak:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+
+/* The reader table is a surface containing many independent touch targets.
+   The generic card hover lift must not move every row during a first tap. */
+.n4-card.n4-lesson-word-card,
+.n4-card.n4-lesson-word-card:hover {
+  transform: none;
+  transition-property: background-color, border-color, box-shadow;
+}
+
+.n4-ct-table.n4-lesson-word-table {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.n4-lesson-word-table .n4-ct-td-jp {
+  font-size: calc(1rem * var(--v5-reader-scale, 1));
+}
+
+.v5-reader-pane :is(.n4-ct-grammar-title, .n4-ct-minna-grammar-title) {
+  font-size: calc(1rem * var(--v5-reader-scale, 1));
+  overflow-wrap: anywhere;
+}
+
+.n4-lesson-word-table .n4-ct-td-meaning {
+  font-size: calc(.85rem * var(--v5-reader-scale, 1));
+}
+
+.n4-lesson-word-table .n4-ct-th-tts,
+.n4-lesson-word-table .n4-ct-td-tts {
+  min-width: 44px;
+  padding: 0;
+}
+
+.n4-lesson-word-table .n4-ct-th-tts,
+.n4-lesson-word-table__examples { text-align: center; }
+
+.n4-lesson-word-table__examples { width: 48px; }
+.n4-lesson-word-table__examples button { min-height: 44px; padding-inline: .3rem; }
+.n4-lesson-word-table__expanded { padding: .35rem .5rem; }
+
+.n4-lesson-exam-hints {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem;
+  margin-block: .25rem .65rem;
+}
+
+.n4-lesson-exam-hints button { min-height: 44px; }
+.n4-lesson-exam-hints button[aria-pressed="true"] { border-color: currentColor; }
+.n4-lesson-illustration {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 0 0 1.25rem;
+  padding: 0 0 1rem;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.n4-lesson-illustration img {
+  flex: 1 1 15rem;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+  max-height: 15rem;
+  border-radius: 0.65rem;
+  object-fit: contain;
+}
+
+.n4-lesson-illustration figcaption {
+  flex: 1 1 12rem;
+  min-width: 0;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.n4-lesson-illustration figcaption > * + * {
+  margin-top: 0.45rem;
+}
+
+.n4-lesson-illustration-preview {
+  margin-block: 0.65rem;
+}
+
+.n4-lesson-illustration-preview > summary {
+  min-height: 2.5rem;
+  padding-block: 0.55rem;
+  cursor: pointer;
+}
+
+.n4-lesson-illustration-preview > figure {
+  margin-top: 0.35rem;
+}
+
+.n4-illustrated-scenario {
+  display: grid;
+  gap: 0.5rem;
+  justify-items: start;
+  width: min(100%, 48rem);
+  min-width: 0;
+}
+
+.n4-illustrated-scenario > label {
+  display: grid;
+  gap: 0.25rem;
+  max-width: 100%;
+}
+
+.n4-illustrated-scenario select {
+  min-height: 2.75rem;
+  max-width: 100%;
+}
+
+.n4-illustrated-scenario > .n4-lesson-illustration-preview {
+  width: 100%;
+  margin: 0;
+}
+
+.n4-godot-story-entry > .n4-lesson-illustration-preview {
+  flex-basis: 100%;
+}
+
+.n4-lesson-illustration p {
+  margin: 0;
+}
+
+.n4-lesson-illustration p[lang="ja"] {
+  margin-bottom: 0.3rem;
+  font-weight: 650;
+}
+
+.n4-lesson-example-list > .n4-lesson-illustration {
+  margin: 0;
+  padding: .5rem;
+  gap: .5rem;
+  border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  border-radius: .9rem;
+  background: color-mix(in srgb, currentColor 3%, transparent);
+}
+
+.n4-lesson-example-list > .n4-lesson-illustration img {
+  flex: 0 1 15rem;
+  margin-inline: auto;
+  max-height: 10rem;
+}
+
+.n4-lesson-word-table > caption {
+  padding-block-start: 1.5rem;
+}
+
+.n4-lesson-word-table__examples button {
+  white-space: nowrap;
+  gap: .2rem;
+}
