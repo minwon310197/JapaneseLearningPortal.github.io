@@ -1,0 +1,15 @@
+@layer shell {
+  [data-design-version='v6'] .v6-rail { grid-template-columns: minmax(0, 1fr); overflow-y: auto; }
+  [data-design-version='v6'] .v6-brand { min-width: 0; }
+  [data-design-version='v6'] .v6-brand__copy :where(strong, small) { overflow: visible; text-overflow: clip; white-space: normal; line-height: 1.35; text-wrap: balance; overflow-wrap: anywhere; }
+  [data-design-version='v6'] .v6-brand__seal { flex: none; }
+  @media (min-width: 1024px) and (max-width: 1199px) {
+    [data-design-version='v6'] .v6-rail__brand { justify-content: center; }
+    [data-design-version='v6'] .v6-rail__status { grid-template-columns: 1fr; justify-items: center; }
+  }
+}
+@layer pages {
+  [data-design-version='v6'] .n4-settings-tabs { flex-wrap: wrap; overflow: visible; scroll-snap-type: none; }
+  [data-design-version='v6'] .n4-settings-tab { scroll-snap-align: none; }
+  [data-design-version='v6'] .n4-settings-tab.active { box-shadow: inset 0 0 12px color-mix(in srgb, var(--ui-brand) 16%, transparent); }
+}

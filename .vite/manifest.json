@@ -1190,7 +1190,8 @@
       "src/app/pages/NotFound.jsx"
     ],
     "css": [
-      "assets/index-KZSLVFjF.css"
+      "assets/index-KZSLVFjF.css",
+      "assets/navigation-settings-0c1c217cb57d.css"
     ]
   },
   "src/app/assets/interface-illustrations/learn-header.webp": {
