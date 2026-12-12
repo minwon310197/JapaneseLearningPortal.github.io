@@ -3,7 +3,7 @@
   "short_name": "Japanese Learning Portal",
   "start_url": "./#/content",
   "display": "fullscreen",
-  "orientation": "landscape",
+  "orientation": "any",
   "background_color": "#152627",
   "theme_color": "#152627",
   "icons": [
