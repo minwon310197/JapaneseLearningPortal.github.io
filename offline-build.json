@@ -1,9 +1,9 @@
 {
-  "buildId": "33e1034e1aedf3af70f50ebc866ec574",
-  "manifest": "offline-manifest-33e1034e1aedf3af70f50ebc866ec574.json",
-  "precacheCount": 195,
-  "precacheBytes": 12248249,
-  "knownStaticAssets": 851,
+  "buildId": "4629626668b08c54a892e0c8c16cfcc1",
+  "manifest": "offline-manifest-4629626668b08c54a892e0c8c16cfcc1.json",
+  "precacheCount": 197,
+  "precacheBytes": 12337923,
+  "knownStaticAssets": 853,
   "bootRoots": [
     "index.html",
     "src/app/pages/Content.jsx",
