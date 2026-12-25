@@ -1,0 +1,38 @@
+@layer patterns {
+  .tr-daily-results-page {
+    display: grid;
+    gap: var(--space-4);
+    max-width: 58rem;
+    margin-inline: auto;
+    padding: var(--space-4);
+    color: var(--ui-text);
+    overflow-wrap: anywhere;
+  }
+  .tr-daily-results-page :is(.tr-daily-results-postcard, .tr-daily-results-section, .tr-daily-results-empty-card) {
+    min-width: 0;
+    padding: clamp(var(--space-3), 4vw, var(--space-6));
+    background: var(--ui-surface);
+    border: 1px solid var(--ui-border);
+    border-radius: var(--radius-lg);
+  }
+  .tr-daily-results-postcard, .tr-daily-results-postcard__meta, .tr-daily-results-section__heading, .tr-daily-results-reward__inner, .tr-daily-results-reward__items { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); }
+  .tr-daily-results-page .tr-daily-results-postcard { border-block-start: 3px solid var(--ui-brand); justify-content: space-between; }
+  .tr-daily-results-postcard__left { flex: 1 1 min(100%, 18rem); min-width: 0; }
+  .tr-daily-results-postcard__headline { margin: 0; font: 700 clamp(1.4rem, 6vw, 2.5rem)/1.2 var(--font-editorial); }
+  .tr-daily-results-context { font-size: .875rem; font-weight: 700; color: var(--ui-brand); margin: 0; }
+  .tr-daily-results-postcard__meta { color: var(--ui-text-secondary); font-size: .875rem; margin-block: var(--space-2) 0; }
+  .tr-daily-results-section__heading { justify-content: space-between; }
+  .tr-daily-results-section__heading h2 { margin: 0; font-family: var(--font-editorial); }
+  .tr-daily-results-mastery-list, .tr-daily-results-mistakes-list { display: grid; gap: var(--space-2); margin-block: var(--space-3); list-style: none; padding: 0; }
+  .tr-daily-results-mastery-bar { display: grid; gap: var(--space-1); }
+  .tr-daily-results-mastery-bar__label { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
+  .tr-daily-results-mastery-bar__score { margin-inline-start: auto; font-weight: 700; }
+  .tr-daily-results-mastery-bar__track { height: 8px; background: var(--ui-surface-sunken); border-radius: var(--radius-round); }
+  .tr-daily-results-mastery-bar__track span { display: block; height: 100%; border-radius: inherit; background: var(--ui-brand); }
+  .tr-daily-results-mistake-item { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--space-2); border-block-end: 1px solid var(--ui-border); padding-block: var(--space-2); }
+  .tr-daily-results-mistake-item__content { display: grid; min-width: 0; }
+  .tr-daily-results-mistake-item__content strong { font-family: var(--font-jp); font-size: 1.25rem; }
+  .tr-daily-results-mistake-item__content small { font-size: .875rem; color: var(--ui-text-secondary); }
+  .tr-daily-results-no-mistakes, .tr-daily-results-reward__item { display: flex; gap: var(--space-2); align-items: center; }
+  .tr-daily-results-page :is(.n4-btn, button:not(.n4-recall__card)) { min-height: 44px; white-space: normal; }
+}

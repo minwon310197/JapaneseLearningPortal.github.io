@@ -1,13 +1,13 @@
 {
-  "buildId": "b0410e3f9e5e63569d873fc08f9d9d82",
-  "manifest": "offline-manifest-b0410e3f9e5e63569d873fc08f9d9d82.json",
-  "precacheCount": 281,
-  "precacheBytes": 12857152,
-  "knownStaticAssets": 1219,
+  "buildId": "d4c33b8cfb85dcfeb0b2568e2b338fa9",
+  "manifest": "offline-manifest-d4c33b8cfb85dcfeb0b2568e2b338fa9.json",
+  "precacheCount": 356,
+  "precacheBytes": 14372281,
+  "knownStaticAssets": 1314,
   "bootRoots": [
     "index.html",
     "src/app/services/game-entry.js",
-    "src/app/pages/Content.jsx",
+    "_Content-DOaFjUpD.js",
     "src/data/loader.js",
     "src/data/kanji.v2.json",
     "src/data/vocab.v2.json",
@@ -21,8 +21,6 @@
     "assets/game-twilight-DL2shea5.webp",
     "assets/minna-lantern-header-BDnCsfVB.webp",
     "assets/lookup-header-CXCDU28t.webp",
-    "assets/learn-header-CwX4W7Ft.webp",
-    "assets/practice-header-Cz4jkLjt.webp",
-    "assets/profile-header-BR3i9Ufw.webp"
+    "assets/practice-header-Cz4jkLjt.webp"
   ]
 }

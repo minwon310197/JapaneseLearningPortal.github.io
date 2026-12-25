@@ -1,0 +1,27 @@
+@layer patterns {
+  /* Sits inside the bar above the page, so it has no frame of its own. */
+  .sd-strip { display: flex; align-items: center; gap: 4px; min-inline-size: 0; }
+  .sd-strip select { min-block-size: 44px; padding: 0 2px; border: 0; background: transparent; color: var(--ui-text); font: 700 var(--text-sm) / 1 var(--font-ui); cursor: pointer; }
+  .sd-strip select option { background: var(--ui-surface); color: var(--ui-text); }
+  .sd-strip select:focus-visible { outline: 3px solid var(--ui-focus); border-radius: 6px; }
+  .sd-strip__streak { display: inline-flex; align-items: center; gap: 3px; padding-inline: 4px 8px; color: var(--ui-text-secondary); font: 600 var(--text-sm) / 1 var(--font-ui); font-variant-numeric: tabular-nums; }
+  .sd-strip__streak svg { color: var(--ui-warning); }
+  .sd-strip a { position: relative; display: inline-flex; align-items: center; min-block-size: 44px; padding-inline: 14px; color: var(--ui-text); font: 700 var(--text-sm) / 1 var(--font-ui); text-decoration: none; white-space: nowrap; isolation: isolate; }
+  /* 44px to touch, 34px to look at. */
+  .sd-strip a::before { content: ''; position: absolute; inset: 5px 2px; z-index: -1; border: 1px solid var(--ui-border-strong); border-radius: var(--radius-md); }
+  .sd-strip a:hover::before { background: var(--ui-hover); }
+  .sd-strip .sd-strip__review { color: var(--ui-on-brand); }
+  .sd-strip .sd-strip__review::before, .sd-strip .sd-strip__review:hover::before { border-color: transparent; background: var(--ui-brand); }
+  .sd-strip a:focus-visible { outline: 3px solid var(--ui-focus); outline-offset: -2px; border-radius: var(--radius-md); }
+  .sd-strip__unit { white-space: pre; }
+  @media (max-width: 1199px) { .sd-strip .sd-strip__go { display: none; } }
+  @media (max-width: 767px) { .sd-strip__unit { display: none; } .sd-strip a { padding-inline: 12px; } }
+  @media (max-width: 359px) { .sd-strip__streak { display: none; } }
+
+  .rv-page { display: grid; gap: var(--space-5); inline-size: min(100%, 48rem); margin-inline: auto; padding: clamp(16px, 3vw, 36px); }
+  .rv-page__empty { display: grid; justify-items: center; gap: var(--space-3); text-align: center; }
+  .rv-page__empty img { width: 120px; height: 120px; object-fit: contain; }
+  .rv-page__empty h1 { margin: 0; font: 600 var(--title-sm) / 1.35 var(--font-editorial); }
+  .rv-page__empty p { margin: 0; max-width: 34rem; line-height: 1.6; color: var(--ui-text-secondary); }
+  .rv-page__links { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); }
+}

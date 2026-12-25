@@ -1,0 +1,1 @@
+import{d as s}from"./index-5z0JWqIF.js";const n="server-proxy";function a(){const e=s(r=>r.user),o=!!(e!=null&&e.id);return{aiKey:o?n:null,provider:"server",hasKey:o,isLoggedIn:o,loading:!1}}export{a as u};

@@ -1,0 +1,84 @@
+/* Paper, ink and seals shared by the study pages. Reduced motion shortens the
+   --duration tokens, so transitions below need no rules of their own. */
+@layer patterns {
+  /* ── A strip of paper over an answer ── */
+  .sv-cover { position: relative; display: inline-grid; max-width: 100%; min-width: 4.5rem; vertical-align: middle; }
+  .sv-cover__answer { min-width: 0; transition: opacity var(--duration-fast) var(--ease-standard); }
+  .sv-cover[data-covered] > .sv-cover__answer { opacity: 0; }
+  .sv-cover__strip {
+    position: absolute; inset: -4px -6px; padding: 0; border: 1px solid var(--ui-border-strong); border-radius: 3px 5px 4px 6px;
+    background:
+      repeating-linear-gradient(94deg, transparent 0 9px, color-mix(in srgb, var(--ui-text) 5%, transparent) 9px 10px),
+      var(--ui-surface-sunken);
+    box-shadow: var(--ui-shadow-1); cursor: pointer;
+    clip-path: inset(0 0 0 100%); opacity: 0; pointer-events: none;
+    transition: clip-path var(--duration-normal) cubic-bezier(.22, 1, .36, 1), opacity 0s linear var(--duration-normal);
+  }
+  .sv-cover[data-covered] > .sv-cover__strip { clip-path: inset(0); opacity: 1; pointer-events: auto; transition-delay: 0s; }
+  .sv-cover__strip:hover { background-color: var(--ui-surface-muted); }
+  .sv-cover__strip:focus-visible { outline: 3px solid var(--ui-focus); outline-offset: 2px; }
+  /* The strip can be thin; the touch target is not. */
+  .sv-cover__strip::after { content: ''; position: absolute; inset: 50% 0 auto; height: 44px; transform: translateY(-50%); }
+
+  /* ── The seal of a lesson ── */
+  .sv-hanko { position: relative; display: inline-grid; place-items: center; inline-size: var(--sv-hanko, 72px); aspect-ratio: 1; flex: none; transform: rotate(-4deg); }
+  .sv-hanko[data-size='sm'] { --sv-hanko: 36px; }
+  .sv-hanko[data-size='lg'] { --sv-hanko: 148px; }
+  .sv-hanko > * { grid-area: 1 / 1; }
+  .sv-hanko img { display: block; inline-size: 100%; block-size: 100%; object-fit: contain; }
+  .sv-hanko > span { font: 600 calc(var(--sv-hanko, 72px) * .34) / 1 var(--font-editorial); color: var(--ui-danger); }
+  .sv-hanko[data-rank='1'] > span { color: var(--ui-warning); }
+  .sv-hanko[data-rank='2'] > span { color: var(--ui-info); }
+  .sv-hanko[data-rank='0']:not(:has(img)) { border: 1.5px dashed var(--ui-border-strong); border-radius: 50%; }
+  .sv-hanko[data-press]::after {
+    content: ''; position: absolute; inset: -4%; border-radius: 50%; pointer-events: none; opacity: 0;
+    background: radial-gradient(circle, transparent 58%, color-mix(in srgb, var(--ui-danger) 34%, transparent) 62%, transparent 71%);
+    animation: sv-ink-ring 420ms ease-out 130ms;
+  }
+  @keyframes sv-ink-ring { from { opacity: .9; transform: scale(.92); } to { opacity: 0; transform: scale(1.22); } }
+  [data-reduced-motion='true'] .sv-hanko[data-press]::after { animation: none; }
+
+  /* ── Word parts that join ── */
+  .sv-joint { display: inline-flex; flex-wrap: wrap; align-items: flex-end; font-size: 1.35em; line-height: 1.5; }
+  .sv-joint__piece { position: relative; padding: .1em .28em; border: 1px solid var(--ui-border-strong); background: var(--ui-surface-raised); }
+  .sv-joint__piece + .sv-joint__piece { margin-inline-start: -1px; }
+  .sv-joint__piece + .sv-joint__piece::before {
+    content: ''; position: absolute; inset-block: 22%; inset-inline-start: -3px; width: 5px; border-radius: 1px; background: var(--ui-warning);
+  }
+  .sv-joint__piece[data-role='ending'] { background: var(--ui-warning-soft); }
+  .sv-joint__piece[data-role='pattern'] { background: var(--ui-info-soft); font-weight: 600; }
+
+  /* ── The companion on a row of steps ── */
+  .sv-guide-track { position: relative; display: block; height: 44px; pointer-events: none; }
+  .sv-guide { position: absolute; bottom: 0; left: calc((100% - 44px) * var(--sv-at, 0)); width: 44px; }
+  .sv-guide img { display: block; width: 100%; height: 44px; object-fit: contain; object-position: bottom; }
+
+  /* ── Five stages ── */
+  .sv-stage { display: inline-flex; align-items: center; gap: 6px; font-size: var(--text-sm); color: var(--ui-text-secondary); white-space: nowrap; }
+  .sv-stage i, .sv-mastery__legend i { flex: none; width: 11px; height: 11px; border: 1.5px solid var(--sv-tone); background: var(--sv-fill, var(--sv-tone)); border-radius: 50%; }
+  [data-stage='unseen'] { --sv-tone: var(--ui-border-strong); --sv-fill: transparent; }
+  [data-stage='learning'] { --sv-tone: var(--ui-info); --sv-fill: linear-gradient(to top, var(--ui-info) 50%, transparent 50%); }
+  [data-stage='due'] { --sv-tone: var(--ui-warning); }
+  [data-stage='weak'] { --sv-tone: var(--ui-danger); }
+  [data-stage='mastered'] { --sv-tone: var(--ui-success); }
+  /* Shape repeats what colour says: a square is due, a diamond needs work. */
+  .sv-stage[data-stage='due'] i, .sv-mastery__legend i[data-stage='due'] { border-radius: 2px; }
+  .sv-stage[data-stage='weak'] i, .sv-mastery__legend i[data-stage='weak'] { border-radius: 2px; transform: rotate(45deg) scale(.86); }
+
+  .sv-mastery__bar { display: flex; gap: 2px; height: 8px; border-radius: 4px; overflow: hidden; background: var(--ui-surface-sunken); }
+  .sv-mastery__bar i { flex: var(--sv-share, 1) 1 0; min-width: 4px; background: var(--sv-tone); }
+  .sv-mastery__bar i[data-stage='unseen'] { background: transparent; }
+  .sv-mastery__bar i[data-stage='due'] { background: repeating-linear-gradient(115deg, var(--ui-warning) 0 5px, color-mix(in srgb, var(--ui-warning) 62%, var(--ui-surface)) 5px 8px); }
+  .sv-mastery__legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0 0; padding: 0; list-style: none; font-size: var(--text-sm); color: var(--ui-text-secondary); }
+  .sv-mastery__legend li { display: inline-flex; align-items: center; gap: 6px; }
+
+  /* ── A line that is being read ── */
+  .sv-speech { position: relative; transition: background-color var(--duration-fast) var(--ease-standard); }
+  .sv-speech.is-speaking { background-color: var(--ui-warning-soft); box-shadow: inset 3px 0 0 var(--ui-warning); }
+  .sv-speech.is-speaking::after {
+    content: ''; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+    box-shadow: inset 0 0 18px color-mix(in srgb, var(--ui-warning) 45%, transparent); animation: sv-speech 1.1s ease-in-out infinite alternate;
+  }
+  @keyframes sv-speech { from { opacity: .25; } to { opacity: 1; } }
+  [data-reduced-motion='true'] .sv-speech.is-speaking::after { animation: none; opacity: .6; }
+}

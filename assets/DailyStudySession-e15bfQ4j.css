@@ -1,0 +1,37 @@
+@layer patterns {
+  .tr-session { width: min(calc(100% - 24px), 58rem); margin-inline: auto; padding-block: var(--space-4) var(--space-7); color: var(--ui-text); }
+  .tr-session .tr-session__shell { display: grid; gap: var(--space-4); min-width: 0; }
+  .tr-session :is(.tr-session__header, .tr-session__time, .tr-session__actions, .tr-session__tools, .tr-timeline__heading) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+  }
+  .tr-session :is(.tr-session__header, .tr-timeline__heading, .tr-session__progress-wrap > div:first-child) { justify-content: space-between; }
+  .tr-session .n4-btn { min-height: 44px; white-space: normal; }
+  .tr-session :is(.tr-session__header, .tr-session__note, .tr-timeline__heading > span, .tr-timeline__state) { font-size: .875rem; color: var(--ui-text-secondary); }
+  .tr-session__progress-wrap { display: grid; gap: var(--space-2); }
+  .tr-session__progress-wrap > div:first-child { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .tr-timeline { border-block: 1px solid var(--ui-border); padding-block: var(--space-3); }
+  .tr-timeline__heading h2 { margin: 0; font-family: var(--font-editorial); }
+  .tr-timeline__steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.75rem), 1fr)); gap: var(--space-2); list-style: none; margin: var(--space-3) 0 0; padding: 0; }
+  .tr-timeline__steps button { display: grid; grid-template-columns: auto minmax(0, 1fr); align-content: start; align-items: start; gap: var(--space-1) var(--space-2); width: 100%; height: 100%; min-height: 52px; padding: var(--space-2); border: 1px solid var(--ui-border); border-radius: var(--radius-md); background: var(--ui-surface-muted); color: var(--ui-text); font: inherit; text-align: start; cursor: pointer; }
+  .tr-timeline__steps button:disabled { cursor: default; color: var(--ui-text-secondary); }
+  .tr-timeline__steps button:is([data-selected='true'], [aria-current='step'], :hover:not(:disabled)) { border-color: var(--ui-brand); background: var(--ui-brand-soft); }
+  .tr-timeline__marker, .tr-session__step-marker { display: grid; place-items: center; color: var(--ui-brand); background: var(--ui-surface-sunken); border-radius: var(--radius-md); }
+  .tr-timeline__marker { min-width: 27px; min-height: 27px; }
+  .tr-timeline__copy { display: grid; gap: var(--space-1); overflow-wrap: anywhere; }
+  .tr-timeline__copy small { font-size: .875rem; color: var(--ui-text-secondary); }
+  .tr-timeline__state { grid-column: 2; }
+  .tr-session__focus { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--space-3); min-width: 0; }
+  .tr-session__focus.is-complete { display: grid; gap: var(--space-2); }
+  .tr-session__step-marker { width: 48px; height: 48px; }
+  .tr-session__focus-content { flex: 1 1 min(100%, 17rem); min-width: 0; }
+  .tr-session__focus h1 { font-family: var(--font-editorial); margin: 0; font-size: clamp(1.4rem, 6vw, 2.25rem); overflow-wrap: anywhere; }
+  .tr-session__context { margin: 0; color: var(--ui-brand); font-size: .875rem; font-weight: 700; }
+  .tr-session__reason { margin-block: var(--space-2) var(--space-3); color: var(--ui-text-secondary); }
+  .tr-session__tools > span { padding: var(--space-1) var(--space-2); background: var(--ui-surface-muted); border-radius: var(--radius-sm); font-size: .875rem; }
+  .tr-session__items { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); list-style: none; padding: 0; color: var(--ui-text); font-family: var(--font-jp); font-size: 1.2rem; }
+  .tr-session__items li { overflow-wrap: anywhere; min-width: 0; }
+  .tr-session__focus-content .tr-session__actions { margin-block-start: var(--space-4); }
+}

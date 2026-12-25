@@ -1,4 +1,0 @@
-const n4ExampleStudyWithMusic = "" + new URL("n4-example-study-with-music-D_WyJIPD.webp", import.meta.url).href;
-export {
-  n4ExampleStudyWithMusic as default
-};
