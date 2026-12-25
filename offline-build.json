@@ -1,9 +1,9 @@
 {
-  "buildId": "2c3903be9298757184ccc46629dee367",
-  "manifest": "offline-manifest-2c3903be9298757184ccc46629dee367.json",
-  "precacheCount": 199,
-  "precacheBytes": 12360986,
-  "knownStaticAssets": 866,
+  "buildId": "b0410e3f9e5e63569d873fc08f9d9d82",
+  "manifest": "offline-manifest-b0410e3f9e5e63569d873fc08f9d9d82.json",
+  "precacheCount": 281,
+  "precacheBytes": 12857152,
+  "knownStaticAssets": 1219,
   "bootRoots": [
     "index.html",
     "src/app/services/game-entry.js",
@@ -17,6 +17,7 @@
     "src/data/game-content.json"
   ],
   "publicCssAssets": [
+    "assets/village-DczUXoCM.webp",
     "assets/game-twilight-DL2shea5.webp",
     "assets/minna-lantern-header-BDnCsfVB.webp",
     "assets/lookup-header-CXCDU28t.webp",

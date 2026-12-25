@@ -1,0 +1,1 @@
+const e=[{id:"n4-mock-01",level:"N4",timeLimitSec:7500,passingScore:90},{id:"n4-mock-02",level:"N4",timeLimitSec:7500,passingScore:90},{id:"n4-mock-03",level:"N4",timeLimitSec:7500,passingScore:90},{id:"n4-mock-04",level:"N4",timeLimitSec:7500,passingScore:90}],i={mocks:e};export{i as default,e as mocks};
