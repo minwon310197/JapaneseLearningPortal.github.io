@@ -1,1 +1,0 @@
-const e=""+new URL("n4-example-button-opens-door-BUh_rtyk.webp",import.meta.url).href;export{e as default};

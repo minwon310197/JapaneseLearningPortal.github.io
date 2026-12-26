@@ -1,0 +1,23 @@
+@layer patterns {
+  .rp { display: grid; gap: var(--space-3); min-width: 0; }
+  .rp__bar, .rp__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+  .rp__bar { justify-content: space-between; }
+  .rp__start { display: grid; justify-items: start; gap: var(--space-2); }
+  .rp__start p, .rp__turn p, .rp__cue, .rp__note { margin: 0; line-height: 1.6; }
+  .rp__lines { display: grid; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+  .rp__line { display: grid; gap: 2px; width: fit-content; max-width: min(100%, 38rem); padding: var(--space-2) var(--space-3); border: 1px solid var(--ui-border); border-radius: var(--radius-md); background: var(--ui-surface-raised); }
+  .rp__line[data-own] { justify-self: end; background: var(--ui-brand-soft); }
+  .rp__line[data-now] { border-color: var(--ui-brand); }
+  .rp__who { font: 600 var(--text-sm) / 1.4 var(--font-jp); color: var(--ui-text-secondary); }
+  .rp__cue { font-size: 1rem; }
+  .rp__turn { display: grid; gap: var(--space-2); padding: var(--space-3); border: 1px solid var(--ui-border-strong); border-radius: var(--radius-md); background: var(--ui-surface); }
+  .rp__turn:focus { outline: none; }
+  .rp__turn p { display: flex; gap: var(--space-2); align-items: baseline; color: var(--ui-text-secondary); }
+  .rp__record[data-recording] { border-color: var(--ui-danger); background: var(--ui-danger-soft); color: var(--ui-text); }
+  .rp__note { min-height: 1.5em; font-size: var(--text-sm); color: var(--ui-text-secondary); }
+  .rp__note:empty { min-height: 0; }
+  @media (max-width: 479px) {
+    .rp__turn .rp__actions { display: grid; grid-template-columns: 1fr 1fr; }
+    .rp__turn .rp__actions > * { white-space: normal; }
+  }
+}

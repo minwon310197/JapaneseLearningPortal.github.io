@@ -1,0 +1,382 @@
+.n4-practice-library { display: grid; gap: .625rem; min-width: 0; }
+.n4-practice-library__controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem .75rem; min-width: 0; }
+.n4-practice-scope { flex: 0 1 14rem; display: grid; min-width: 0; font-size: .875rem; line-height: 1.4; font-weight: 600; }
+.n4-practice-scope select { max-width: 100%; min-height: 44px; padding: .45rem .65rem; border: 1px solid var(--ui-border-strong); border-radius: .65rem; background: var(--ui-surface); color: var(--ui-text); font: inherit; }
+.n4-practice-filters { order: -1; display: flex; gap: .4rem; min-width: 0; overflow-x: auto; scrollbar-width: none; overscroll-behavior-inline: contain; padding: 3px; margin: -3px; }
+.n4-practice-filters button { flex: none; min-height: 44px; padding: .45rem .75rem; border: 1px solid var(--ui-border); border-radius: 2rem; background: var(--ui-surface); color: var(--ui-text); font: inherit; font-size: .875rem; cursor: pointer; }
+.n4-practice-filters button[aria-pressed="true"] { color: var(--ui-surface); background: var(--ui-text); border-color: var(--ui-text); }
+.n4-practice-filters button:focus-visible, .n4-practice-scope select:focus-visible { outline: 2px solid var(--ui-brand); outline-offset: 2px; }
+.n4-practice-scope-note { margin: 0; font-size: .875rem; color: var(--ui-text-secondary); }
+.n4-practice-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; min-width: 0; }
+.n4-practice-grid > .n4-practice-card-launcher { display: flex; min-width: 0; margin: 0; }
+.n4-practice-grid > .n4-practice-card-launcher > button { width: 100%; }
+.n4-practice-grid .n4-subject-arcade__card { width: 100%; height: 100%; grid-template-rows: auto 1fr; text-decoration: none; }
+.n4-practice-grid .n4-subject-arcade__card > img, .n4-practice-grid .n4-practice-card__art { height: clamp(6.5rem, 21vw, 9rem); max-height: none; aspect-ratio: auto; }
+.n4-practice-card__art { display: grid; width: 100%; place-items: center; font: 700 2rem var(--font-jp); color: var(--ui-brand); background: var(--ui-brand-soft); }
+.n4-practice-grid .n4-subject-arcade__copy { grid-template-rows: auto 1fr auto; align-content: stretch; gap: .35rem; min-width: 0; height: 100%; box-sizing: border-box; padding: .7rem; }
+.n4-practice-grid .n4-subject-arcade__copy strong { font-size: 1rem; }
+.n4-practice-grid .n4-subject-arcade__copy small { display: flex; align-items: center; align-self: end; min-height: 44px; opacity: .8; font-size: .75rem; line-height: 1.4; }
+@media (min-width: 48rem) { .n4-practice-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr)); } }
+
+div[data-practice-entry="compact"].n4-practice-hub {
+  width: min(calc(100% - 32px), 1520px);
+  gap: .625rem;
+  padding-block: 10px 16px;
+}
+
+/* One line: what to do today on the left, the way there on the right. */
+div[data-practice-entry="compact"] .n4-practice-ticket {
+  display: flex;
+  align-items: center;
+  gap: .25rem 1rem;
+  padding: .5rem .5rem .5rem 1rem;
+  color: var(--ui-text);
+  background:
+    linear-gradient(90deg, var(--ui-surface) 52%, transparent 100%),
+    var(--ui-surface) url('./practice-header-Cz4jkLjt.webp') right 58% / 46% auto no-repeat;
+  border-color: var(--ui-border);
+  border-radius: var(--radius-lg);
+  box-shadow: none;
+}
+div[data-practice-entry="compact"] .n4-practice-ticket__content { flex: 1 1 0; }
+
+div[data-practice-entry="compact"] .n4-practice-ticket__eyebrow {
+  color: var(--ui-brand);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+div[data-practice-entry="compact"] .n4-practice-ticket__eyebrow > span:first-child {
+  display: inline;
+  width: auto;
+  aspect-ratio: auto;
+  color: inherit;
+  background: none;
+  font: inherit;
+}
+
+div[data-practice-entry="compact"] .n4-practice-ticket__content h2 {
+  margin: 0;
+  color: var(--ui-text);
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+div[data-practice-entry="compact"] .n4-practice-ticket__actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: .4rem;
+}
+
+/* On its own paper, so the words never lie on the picture. */
+div[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-practice-ticket__cta {
+  padding-inline: .9rem;
+  border: 1px solid var(--ui-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--ui-surface);
+  font-weight: 700;
+  font-size: .875rem;
+  text-decoration: none;
+}
+div[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-practice-ticket__cta:hover { background: var(--ui-hover); }
+
+div[data-practice-entry="compact"] .n4-practice-ticket__cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  white-space: normal;
+  color: var(--ui-brand);
+  text-underline-offset: .2em;
+}
+
+div[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-btn {
+  min-width: 0;
+  min-height: 44px;
+  padding-inline: .65rem;
+  white-space: normal;
+  text-align: center;
+  font-size: .875rem;
+  line-height: 1.3;
+  box-shadow: none;
+}
+
+div[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-btn-ghost {
+  border: 1px solid var(--ui-border-strong);
+  background: var(--ui-surface);
+  color: var(--ui-brand);
+}
+
+div[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-btn-ghost:hover:not(:disabled) {
+  background: var(--ui-brand-soft);
+}
+
+div[data-practice-entry="compact"] .n4-practice-ticket .n4-practice-ticket__status {
+  margin: 0;
+  color: var(--ui-text-secondary);
+  font-size: .875rem;
+}
+
+div[data-practice-entry="compact"] :is(.n4-practice-more, .n4-godot-advanced) {
+  min-width: 0;
+  border: 1px solid var(--ui-border);
+  border-radius: 12px;
+  background: var(--ui-surface);
+}
+
+div[data-practice-entry="compact"] :is(.n4-practice-more, .n4-godot-advanced) > summary {
+  min-height: 44px;
+  padding: .75rem 1rem;
+  color: var(--ui-text);
+  font-size: .875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.n4-godot-advanced__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  padding: 0 .85rem .85rem;
+}
+
+div[data-practice-entry="compact"] .n4-practice-more__body {
+  display: block;
+  padding: 0 1rem 1rem;
+  border: 0;
+  background: none;
+}
+
+div[data-practice-entry="compact"] .n4-practice-catalog__group + .n4-practice-catalog__group {
+  border-top: 1px solid var(--ui-border);
+}
+
+div[data-practice-entry="compact"] .n4-practice-catalog__group > summary {
+  min-height: 44px;
+  padding: .7rem .1rem;
+  color: var(--ui-text);
+  font-size: .875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+div[data-practice-entry="compact"] .n4-practice-catalog__group > summary span {
+  font-weight: 400;
+}
+
+div[data-practice-entry="compact"] .n4-practice-catalog__group > nav {
+  padding: 0 0 .75rem;
+}
+
+div[data-practice-entry="compact"] .n4-practice-more__body > p {
+  margin: 0 0 .75rem;
+}
+
+div[data-practice-entry="compact"] .n4-practice-ticket__facts {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  margin: 0;
+}
+
+div[data-practice-entry="compact"] .n4-practice-record .n4-today-card {
+  box-shadow: none;
+}
+
+@media (max-width: 767px) {
+  div[data-practice-entry="compact"].n4-practice-hub {
+    width: 100%;
+    gap: .5rem;
+    padding: 8px 10px 12px;
+  }
+
+  div[data-practice-entry="compact"] .n4-practice-ticket { flex-wrap: wrap; padding-inline-start: .75rem; background-image: none; }
+  div[data-practice-entry="compact"] .n4-practice-ticket__content { flex-basis: 7rem; }
+  div[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-practice-ticket__cta { max-width: 9.5rem; line-height: 1.3; }
+  div[data-practice-entry="compact"] .n4-practice-ticket__eyebrow { display: none; }
+  div[data-practice-entry="compact"] .n4-practice-ticket__content h2 { font-size: 1rem; }
+  .n4-practice-library__controls { flex-wrap: nowrap; }
+  .n4-practice-scope { flex: 0 0 8.75rem; order: -2; }
+}
+
+@media (max-width: 374px) {
+  div[data-practice-entry="compact"] .n4-practice-ticket__actions .n4-practice-ticket__cta { max-width: 7.5rem; line-height: 1.3; }
+}
+
+@media (forced-colors: active) {
+  div[data-practice-entry="compact"] .n4-practice-ticket { background-image: none; }
+}
+[data-theme-family="high-contrast"] div[data-practice-entry="compact"] .n4-practice-ticket { background-image: none; }
+
+.n4-practice-shortcuts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .5rem;
+}
+
+.n4-practice-shortcuts a {
+  display: grid;
+  align-content: center;
+  min-height: 4rem;
+  padding: .55rem .85rem;
+  color: var(--ui-text);
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: .9rem;
+  text-decoration: none;
+}
+
+.n4-practice-shortcuts span { font-size: .8125rem; color: var(--ui-text-secondary); }
+.n4-practice-shortcuts a:is(:hover, :focus-visible) strong { text-decoration: underline; }
+.n4-practice-shortcuts a:active { background: var(--ui-brand-soft); }
+
+[data-design-version] div[data-practice-entry] .n4-practice-ticket__eyebrow {
+  justify-self: start;
+  justify-content: start;
+  text-align: start;
+}
+.n4-practice-grid .practice-trainer {
+  position: relative;
+  min-width: 0;
+}
+.practice-trainer:has(> .practice-trainer__modes) .n4-subject-arcade__copy small {
+  padding-inline-end: 7.5em;
+}
+.practice-trainer__modes {
+  position: absolute;
+  inset-inline-end: .7rem;
+  inset-block-end: .7rem;
+  z-index: 1;
+}
+.practice-trainer__modes[open] { z-index: 2; }
+.practice-trainer__modes summary {
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: .65rem .6rem;
+  background: var(--ui-surface);
+  color: var(--ui-text);
+  border: 1px solid var(--ui-border);
+  border-radius: var(--radius-sm);
+  font-size: .875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.practice-trainer__modes summary:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.practice-trainer__modes nav {
+  position: absolute;
+  inset-block-end: calc(100% + .25rem);
+  inset-inline-end: 0;
+  width: 12rem;
+  max-width: calc(100vw - 2rem);
+  display: grid;
+  max-height: min(18rem, 55vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--ui-border);
+  border-radius: var(--radius-sm);
+  background: var(--ui-surface);
+  box-shadow: var(--ui-shadow-2);
+}
+.practice-trainer__modes a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .35rem .75rem;
+  color: var(--ui-text);
+  overflow-wrap: anywhere;
+}
+.practice-trainer__modes a + a { border-block-start: 1px solid var(--ui-border); }
+.practice-trainer__modes a:is(:hover, :focus-visible) { text-decoration: underline; }
+.practice-trainer__modes a:focus-visible { outline: 2px solid var(--practice-focus); outline-offset: -3px; }
+
+.n4-practice-filters button[aria-pressed="true"]::before { content: "✓ "; }
+.n4-practice-grid .n4-subject-arcade__copy small { opacity: 1; font-size: .875rem; }
+.n4-practice-grid .n4-subject-arcade__card:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+@media (max-width: 30rem) {
+  .n4-practice-grid { grid-template-columns: minmax(0, 1fr); }
+  .n4-practice-grid .n4-subject-arcade__card {
+    grid-template-columns: 30% minmax(0, 1fr);
+    grid-template-rows: auto;
+    align-items: center;
+  }
+  .n4-practice-grid .n4-subject-arcade__card > img,
+  .n4-practice-grid .n4-practice-card__art { width: 100%; height: 100%; min-height: 7rem; }
+  .n4-practice-grid .n4-subject-arcade__play { display: none; }
+}
+
+div[data-practice-entry] {
+  --practice-focus: var(--ui-focus, var(--ui-brand));
+  --practice-action: var(--ui-brand);
+  --practice-action-soft: var(--ui-brand-soft);
+  --practice-radius: 14px;
+  --practice-gap: 12px;
+  --practice-icon: 20px;
+  --practice-touch: 44px;
+}
+div[data-practice-entry] .n4-practice-grid { gap: var(--practice-gap); }
+div[data-practice-entry] .n4-subject-arcade__card { border-radius: var(--practice-radius); }
+div[data-practice-entry] .n4-subject-arcade__copy { font-size: .9375rem; line-height: 1.45; }
+div[data-practice-entry] .n4-subject-arcade__play svg { width: var(--practice-icon); height: var(--practice-icon); }
+div[data-practice-entry] .n4-practice-filters button { min-width: var(--practice-touch); min-height: var(--practice-touch); }
+div[data-practice-entry] .n4-practice-filters button[aria-pressed="true"] {
+  color: var(--practice-action);
+  background: var(--practice-action-soft);
+  border-color: var(--practice-action);
+}
+div[data-practice-entry] :is(.n4-subject-arcade__card, .n4-practice-filters button, summary):focus-visible {
+  outline: 3px solid var(--practice-focus);
+  outline-offset: 3px;
+}
+
+@layer patterns {
+  div[data-practice-entry] .n4-practice-ticket__facts dt { font-size: .875rem; }
+  div[data-practice-entry] .n4-practice-ticket__content h2 { font-family: var(--font-editorial); }
+  div[data-practice-entry] .n4-pins__slots { grid-template-columns: repeat(auto-fit, minmax(44px, 1fr)) !important; }
+  @media (max-width: 480px) {
+    div[data-practice-entry] .practice-trainer:has(> .practice-trainer__modes) .n4-subject-arcade__copy small {
+      padding-inline-end: 0;
+      margin-block-end: calc(2.75rem + 12px);
+    }
+  }
+}
+
+/* Only a card with its own list of modes keeps a line free for that button. */
+.n4-practice-grid > .n4-subject-arcade__card .n4-subject-arcade__copy small { min-height: 0; }
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .n4-practice-grid .n4-subject-arcade__card > img { height: 6rem; }
+}
+/* ── TodayJourneyCard empty-state compaction ────────────────────────
+   Scoped to .n4-today-card.is-empty only — nonempty, loading, error
+   and unavailable states are untouched. Spacing/sizing with existing
+   tokens so light and dark keep working. ─────────────────────────── */
+
+.n4-today-card.is-empty {
+  padding: var(--space-4, 16px) var(--space-4, 16px);
+}
+
+.n4-today-card.is-empty .n4-today-card__title {
+  margin: 2px 0 0;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.n4-today-card.is-empty .n4-today-card__sources {
+  margin-top: 8px;
+}
+
+.n4-today-card.is-empty .n4-today-card__sources-summary {
+  cursor: pointer;
+  padding: 6px 0;
+  font-size: .8125rem;
+  font-weight: 600;
+  color: var(--ui-text-muted, var(--n4-text-muted, inherit));
+  min-height: 32px;
+}
+
+.n4-today-card.is-empty .n4-today-card__sources[open] .n4-today-card__sources-summary {
+  padding-bottom: 2px;
+}
+
+.n4-today-card.is-empty .n4-today-card__sources .n4-today-card__grid {
+  margin-top: 6px;
+}

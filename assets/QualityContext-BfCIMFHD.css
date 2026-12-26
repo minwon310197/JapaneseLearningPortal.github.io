@@ -1,0 +1,71 @@
+@layer patterns {
+  .tr-shell { min-width: 0; color: var(--ui-text); }
+  .tr-shell .n4-gameshell-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-3);
+    background: var(--ui-surface);
+    border: 1px solid var(--ui-border);
+    border-block-start: 3px solid var(--tr-edge, var(--ui-brand));
+    border-radius: var(--radius-md);
+    box-shadow: none;
+  }
+  .tr-shell :is(.n4-gameshell-head-left, .n4-gameshell-head-right) { display: flex; align-items: center; gap: var(--space-2); min-width: 0; }
+  .tr-shell .n4-gameshell-head-left { flex: 1 1 min(100%, 12rem); }
+  .tr-shell .n4-gameshell-head-right { margin-inline-start: auto; }
+  .tr-shell .n4-gameshell-title { font-family: var(--font-editorial); font-size: 1.125rem; overflow-wrap: anywhere; }
+  .tr-shell .n4-gameshell-icon { display: inline-flex; color: var(--ui-brand); }
+  .tr-shell .n4-gameshell-head .n4-btn { min-width: 44px; min-height: 44px; flex-shrink: 0; }
+  .tr-shell .n4-gameshell-body { min-width: 0; }
+  .tr-shell .n4-gameshell-2d-slot { min-width: 0; }
+  .tr-shell .n4-rr-texts summary { min-height: 44px; align-content: center; }
+  .tr-shell :is(.neural-time-btn, .forge-key, .forge-tab, .forge-speak-btn, .n4-btn) { min-width: 44px; min-height: 44px; }
+  .tr-shell .forge-key { font-size: 1rem; }
+  /* The older mode stylesheets are unlayered and take precedence over patterns. */
+  .tr-shell :is(.forge-hud-center, .forge-heat-text, .n4-hp-bar-label, .pd-progress-label, .pd-level-tag) { font-size: .875rem !important; }
+  .tr-shell .n4-conj-quiz { box-shadow: none !important; animation: none !important; }
+  .tr-particle-controls { display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-3); padding-block: var(--space-3); border-bottom: 1px solid var(--ui-border); }
+  .tr-particle-controls label { display: grid; gap: var(--space-1); flex: 1 1 8rem; min-width: 0; color: var(--ui-text); font-size: .875rem; }
+  .tr-particle-controls .n4-input { min-width: 0; min-height: 44px; width: 100%; background: var(--ui-surface); color: var(--ui-text); border: 1px solid var(--ui-border-strong); font: inherit; }
+  .tr-particle-controls > span { align-self: center; font-size: .875rem; color: var(--ui-text-secondary); }
+  .tr-shell:has(.tr-particle-controls) {
+    --pd-primary: var(--ui-brand);
+    --pd-primary-glow: transparent;
+    --pd-accent: var(--ui-brand);
+    --pd-text: var(--ui-text);
+    --pd-text-dim: var(--ui-text-secondary);
+    --pd-correct: var(--ui-success);
+    --pd-wrong: var(--ui-danger);
+    --pd-timeout: var(--ui-warning);
+    --pd-surface: var(--ui-surface);
+    --pd-surface-2: var(--ui-surface-muted);
+    --pd-border: var(--ui-border-strong);
+    --pd-shadow: none;
+  }
+  .tr-shell .pd-level-badge { flex-wrap: wrap; justify-content: center; font-size: .875rem !important; text-transform: none !important; }
+  .tr-shell .pd-level-badge-icon { display: none; }
+  .tr-shell .pd-level-tag { color: var(--ui-text-secondary) !important; background: var(--ui-surface-muted) !important; }
+  .tr-shell .pd-fill-drop { padding-inline: 0 !important; }
+  /* Keep the response below the choices when the sentence gets graded. */
+  .tr-shell .pd-fill-drop .pd-card { display: contents !important; }
+  .tr-shell .pd-fill-drop :is(.pd-card-grammar, .pd-feedback-panel) { order: 2; width: 100%; }
+  .tr-shell .pd-fill-drop .pd-sentence-row { width: 100%; padding: var(--space-3); border: 1px solid var(--ui-border); border-radius: var(--radius-md); background: var(--ui-surface); }
+  .tr-shell .pd-sentence { font-family: var(--font-jp); font-size: 1.25rem !important; min-width: 0; overflow-wrap: anywhere; }
+  .tr-shell .pd-sentence-blank { min-width: 3.5em !important; }
+  .tr-shell .pd-card-vi { font-size: 1rem !important; }
+  .tr-shell .pd-chip { min-width: 52px; min-height: 52px; font-family: var(--font-jp); }
+  .tr-shell .pd-continue-btn { min-height: 44px; background: var(--ui-brand) !important; color: var(--ui-on-brand) !important; }
+  .tr-shell .n4-gameshell-foot:empty { display: none; }
+  .tr-shell :is(.n4-pause-menu-card, .n4-hotkey-help-card) { background: var(--ui-surface); color: var(--ui-text); border: 1px solid var(--ui-border); box-shadow: var(--ui-shadow-2); }
+  .tr-shell .n4-pause-menu .n4-btn { min-height: 44px; }
+
+  .n4-trainer-guidance.tr-guidance { display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--space-2); background: var(--ui-surface-muted); border-color: var(--ui-border); }
+  .tr-guidance :is(strong, p) { font-size: .875rem; }
+  .n4-game-toolbar { flex-wrap: wrap; gap: var(--space-1); background: var(--ui-surface-muted); border-color: var(--ui-border); backdrop-filter: none; }
+  .n4-game-toolbar .n4-game-toolbar__btn { min-height: 44px; min-width: 44px; border-color: var(--ui-border); background: var(--ui-surface); color: var(--ui-text); box-shadow: none; }
+  .n4-game-toolbar .n4-game-toolbar__btn:hover, .n4-game-toolbar .n4-game-toolbar__btn.is-on { background: var(--ui-brand-soft); border-color: var(--ui-brand); color: var(--ui-text); }
+  .n4-game-toolbar__kbd { margin-inline-start: var(--space-1); color: var(--ui-text-secondary); }
+}
