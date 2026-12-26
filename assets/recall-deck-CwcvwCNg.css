@@ -1,0 +1,41 @@
+.n4-recall { margin-block: 1rem; }
+.n4-recall button { cursor: pointer; }
+.n4-recall__cover, .n4-recall__card {
+  width: 100%; border: 1px solid #ab8852; border-radius: .75rem; font: inherit;
+  padding: .9rem; display: grid; gap: .2rem; line-height: 1.45;
+}
+.n4-recall__cover {
+  text-align: left; background: #15334b center / cover; color: #fff;
+  min-height: clamp(80px, 14vw, 110px); align-content: center; text-shadow: 0 1px 3px #131b28;
+}
+.n4-recall__cover[data-plain] {
+  position: relative; padding-inline-end: 96px; background: var(--ui-surface-raised); color: var(--ui-text);
+  border-color: var(--ui-border-strong); text-shadow: none;
+}
+.n4-recall__cover[data-plain] strong { color: var(--ui-text); }
+.n4-recall__cover[data-plain] img { position: absolute; inset-block-end: 6px; inset-inline-end: 12px; object-fit: contain; }
+.n4-recall__cover strong { color: #fff5ca; font-size: 1.16rem; }
+.n4-recall__cover span { font-size: .88rem; }
+.n4-recall__bar { display: flex; align-items: center; gap: .5rem; justify-content: space-between; margin-block: .5rem; flex-wrap: wrap; }
+.n4-recall__card {
+  color: #28201b; background: #fffaf1; min-height: 8rem; word-break: normal; overflow-wrap: anywhere;
+  align-content: center; text-align: center; box-shadow: 0 3px 0 #d1b493;
+}
+.n4-recall__card[aria-pressed=true] { background: #e8f2e6; color: #164638; border-color: #457c6a; }
+.n4-recall__card span { display: grid; gap: .35rem; }
+.n4-recall__card strong { font-size: 1.24rem; }
+.n4-recall__more { display: flex; flex-wrap: wrap; align-items: start; gap: .25rem .75rem; margin-block-start: .5rem; }
+.n4-recall__more .idt-fold { flex: 1; }
+.n4-recall__card small { margin-top: .6rem; }
+.n4-recall button:disabled { cursor: default; opacity: .55; }
+.n4-recall button:focus-visible { outline: 3px solid #ab5918; outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) {
+  .n4-recall__card > span { animation: recall-turn .25s ease-out; }
+  @keyframes recall-turn { from { opacity: .2; transform: perspective(400px) rotateY(-65deg); } }
+}
+
+/* Long answers can grow after a flip. Keep both sets of actions in document flow. */
+.n4-world-result__sheet:has(.n4-recall__cover[aria-expanded="true"]) .n4-world-result__actions {
+  position: static;
+  margin-block-start: .5rem;
+}
