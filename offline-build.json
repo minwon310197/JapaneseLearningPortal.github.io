@@ -1,13 +1,13 @@
 {
-  "buildId": "2b2c740acc6e2394319e8b89bd8edbe0",
-  "manifest": "offline-manifest-2b2c740acc6e2394319e8b89bd8edbe0.json",
-  "precacheCount": 316,
-  "precacheBytes": 13672456,
-  "knownStaticAssets": 1797,
+  "buildId": "83efe6eb426c46d5b69761a44f20f1b3",
+  "manifest": "offline-manifest-83efe6eb426c46d5b69761a44f20f1b3.json",
+  "precacheCount": 341,
+  "precacheBytes": 13524990,
+  "knownStaticAssets": 1918,
   "bootRoots": [
     "index.html",
     "src/app/services/game-entry.js",
-    "_Content-BuALPbUd.js",
+    "_Content-BCzK2ouW.js",
     "index.html",
     "src/data/kanji.v2.json",
     "src/data/vocab.v2.json",
@@ -17,7 +17,7 @@
     "src/data/game-content.json"
   ],
   "publicCssAssets": [
-    "assets/village-DczUXoCM.webp",
+    "assets/village-tGdenYA3.webp",
     "assets/game-twilight-DL2shea5.webp",
     "assets/minna-lantern-header-BDnCsfVB.webp",
     "fonts/be-vietnam-pro-400.woff2",
