@@ -1,13 +1,13 @@
 {
-  "buildId": "970a509d1820f7f1e762196e8a1033b7",
-  "manifest": "offline-manifest-970a509d1820f7f1e762196e8a1033b7.json",
+  "buildId": "09de0f2236a93973cdc2ced8beb0c4fa",
+  "manifest": "offline-manifest-09de0f2236a93973cdc2ced8beb0c4fa.json",
   "precacheCount": 346,
-  "precacheBytes": 13537238,
-  "knownStaticAssets": 2143,
+  "precacheBytes": 13452853,
+  "knownStaticAssets": 2142,
   "bootRoots": [
     "index.html",
     "src/app/services/game-entry.js",
-    "_Content-DmNZJ9O5.js",
+    "_Content-C4XjJHgy.js",
     "index.html",
     "src/data/kanji.v2.json",
     "src/data/vocab.v2.json",
