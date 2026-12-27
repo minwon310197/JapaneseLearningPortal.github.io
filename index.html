@@ -21,13 +21,13 @@
 <link rel="apple-touch-icon" href="./favicon-192.png">
 <link rel="manifest" href="./manifest.json">
 <meta name="theme-color" content="#16353b">
-  <script type="module" crossorigin src="./assets/index-Iq7GUK89.js"></script>
+  <script type="module" crossorigin src="./assets/index-B1w7Vc4I.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/vendor-react-CABji7rU.js">
   <link rel="modulepreload" crossorigin href="./assets/vendor-supabase-DmOYvptW.js">
   <link rel="modulepreload" crossorigin href="./assets/vendor-runtime-Dp1pzeXC.js">
   <link rel="modulepreload" crossorigin href="./assets/vendor-router-Cn-L2-5Z.js">
   <link rel="modulepreload" crossorigin href="./assets/vendor-icons-D9-x9fmR.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BP7e7c_A.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-DgyWDyRm.css">
   <link rel="modulepreload" href="./assets/godot-learning-web-CwKK1_30.js">
   <script type="module" async src="./assets/game-entry-rNgszf5M.js"></script>
 </head>
@@ -43,7 +43,14 @@
 </svg>
 
 <!-- ==================== REACT APP ROOT ==================== -->
-<div id="react-root"></div>
+<div id="react-root">
+  <!-- React replaces this first paint with StartupScreen or the ready app. -->
+  <main class="startup-screen">
+    <h1>Học tiếng Nhật</h1>
+    <p role="status">Đang mở ứng dụng…</p>
+    <span class="startup-screen__loader" aria-hidden="true"><i></i><i></i><i></i></span>
+  </main>
+</div>
 
 </body>
 </html>
