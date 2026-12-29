@@ -1,1 +1,0 @@
-import{j as m}from"./vendor-react-CABji7rU.js";function i({text:s,query:t}){const n=t==null?void 0:t.trim();if(!n||typeof s!="string")return s;const e=n.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");return s.split(new RegExp("("+e+")","iu")).map((a,c)=>c%2?m.jsx("mark",{className:"n4-match",children:a},c):a)}export{i as M};
