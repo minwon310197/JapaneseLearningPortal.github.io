@@ -1,13 +1,13 @@
 {
-  "buildId": "063366d78b0deb13f1b07a534bf493a9",
-  "manifest": "offline-manifest-063366d78b0deb13f1b07a534bf493a9.json",
-  "precacheCount": 360,
-  "precacheBytes": 12947775,
-  "knownStaticAssets": 3809,
+  "buildId": "894e8919f89a1ea0f603554802c3b4f5",
+  "manifest": "offline-manifest-894e8919f89a1ea0f603554802c3b4f5.json",
+  "precacheCount": 364,
+  "precacheBytes": 13018754,
+  "knownStaticAssets": 3812,
   "bootRoots": [
     "index.html",
     "src/app/services/game-entry.js",
-    "_Content-B4dTPpzW.js",
+    "_Content-BQshcDik.js",
     "index.html",
     "src/data/kanji.v2.json",
     "src/data/vocab.v2.json",
@@ -67,7 +67,6 @@
     "assets/celadon-studio-dark-KnJu1Nid.webp",
     "assets/moon-dunes-light-B2wmo8Ii.webp",
     "assets/moon-dunes-dark-D6NB8IJ2.webp",
-    "assets/lookup-header-CXCDU28t.webp",
     "assets/practice-header-Cz4jkLjt.webp"
   ]
 }
