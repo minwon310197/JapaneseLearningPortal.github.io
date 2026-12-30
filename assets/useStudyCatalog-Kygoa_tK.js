@@ -1,1 +1,0 @@
-import{u as s}from"./useEnsureLegacyDataLoaded-92Od4Djc.js";import{b as r,j as n}from"./index-qRLQ4TKn.js";function m(){const e=r(o=>o.loaded),t=r(o=>o.error),d=r(o=>o.errorKind),a=r(o=>o.loadFromLegacy);return s(e,a),{loaded:e,error:t,retry:()=>d==="module_load"?n(window):Promise.resolve(a()).catch(()=>{})}}export{m as u};
