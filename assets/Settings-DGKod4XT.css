@@ -1,0 +1,1 @@
+@layer patterns{.pf-offline{margin-block:1rem;padding:1rem;background:var(--ui-surface);border:1px solid var(--ui-border);border-radius:var(--radius-md);overflow-wrap:anywhere}.pf-offline h2{margin:0;font:600 1.2rem/1.4 var(--font-editorial)}.pf-offline progress{width:100%;accent-color:var(--ui-brand)}.pf-offline summary{cursor:pointer;min-height:44px}}
